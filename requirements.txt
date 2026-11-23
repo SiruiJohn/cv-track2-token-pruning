@@ -1,0 +1,31 @@
+# Core dependencies for the GPU evaluation environment (A800 / CUDA 12.4)
+# and the local CPU analysis environment. Reproduce with:
+#   conda create -y -n cvtz python=3.11
+#   pip install -r requirements.txt
+# Full resolved snapshots: environment.yml (local CPU env, conda export).
+
+# --- pinned (behavior-critical) ---
+transformers==4.49.0        # VisionZip port is written against 4.49; 5.x breaks it
+# torch / torchvision: install from the PyTorch index for your CUDA version, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# Recorded runtime versions: A800 (GPU) torch 2.6.0+cu124, torchvision 0.21;
+# local CPU env torch 2.11.0+cu128 (see environment.yml).
+
+# --- evaluation harness ---
+lmms-eval                   # official OCRBench / MME / ChartQA scorers
+qwen-vl-utils
+decord
+datasets
+accelerate
+
+# --- analysis (CPU-only scripts) ---
+numpy
+scipy                       # Hungarian assignment in the routing heads
+matplotlib
+pandas
+
+# --- remote GPU orchestration (scripts/remote/) ---
+paramiko
+
+# --- optional: the patched VisionZip port in third_party/VisionZip is used via
+# VZ_CODE_DIR (see README); upstream package install is NOT required.

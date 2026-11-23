@@ -1,0 +1,33 @@
+# ---- data (never commit datasets, model weights, or caches) ----
+data/
+necessity/
+features/*.pt
+hf_cache/
+
+# ---- large regenerable artifacts ----
+# feature tensors: rebuild with scripts/extract_features.py
+eval_results/**/*.pt
+# trained routing heads live in models/ (kept); anything else .pt stays out
+*.pt
+!models/*.pt
+
+# ---- course-material snapshots not part of the code release ----
+Track 1/
+Track 2/
+handbook.pdf
+report_archive/
+report/main_before_figure_revision.pdf
+cv_code.tgz
+
+# ---- tooling and scratch ----
+.zcode/
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- LaTeX build byproducts ----
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
