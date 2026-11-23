@@ -1,0 +1,27 @@
+{
+ "task": "ocrbench",
+ "model": "visionzip",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "max_pixels": 1048576,
+ "n": 1000,
+ "latency_s": {
+  "mean": 1.0455994856479773,
+  "median": 0.7514319100009743
+ },
+ "peak_gib": 11.421272277832031,
+ "final_score_of_1000": 733,
+ "per_category": {
+  "Regular Text Recognition": 48,
+  "Irregular Text Recognition": 45,
+  "Artistic Text Recognition": 46,
+  "Handwriting Recognition": 37,
+  "Digit String Recognition": 38,
+  "Non-Semantic Text Recognition": 41,
+  "Scene Text-centric VQA": 159,
+  "Doc-oriented VQA": 129,
+  "Key Information Extraction": 156,
+  "Handwritten Mathematical Expression Recognition": 34
+ }
+}

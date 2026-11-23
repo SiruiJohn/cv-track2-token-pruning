@@ -1,0 +1,35 @@
+{
+ "task": "mme",
+ "model": "visionzip",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "max_pixels": 1048576,
+ "n": 2374,
+ "latency_s": {
+  "mean": 0.46071048831465977,
+  "median": 0.28987135500005934
+ },
+ "peak_gib": 11.408300876617432,
+ "mme_perception": 1462.25,
+ "mme_cognition": 519.64,
+ "mme_total": 1981.89,
+ "raw_acc_pct": 82.01,
+ "pairs_skipped": 0,
+ "per_category": {
+  "code_reasoning": 117.5,
+  "artwork": 129.75,
+  "celebrity": 133.24,
+  "numerical_calculation": 85.0,
+  "text_translation": 170.0,
+  "count": 145.0,
+  "color": 155.0,
+  "commonsense_reasoning": 147.14,
+  "position": 158.33,
+  "OCR": 62.5,
+  "landmark": 176.5,
+  "scene": 154.0,
+  "existence": 185.0,
+  "posters": 162.93
+ }
+}

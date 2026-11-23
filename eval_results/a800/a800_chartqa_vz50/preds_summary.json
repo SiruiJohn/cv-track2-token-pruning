@@ -1,0 +1,17 @@
+{
+ "task": "chartqa",
+ "model": "visionzip",
+ "dominant": 0.45,
+ "contextual": 0.05,
+ "attn": "eager",
+ "max_pixels": 1048576,
+ "n": 2500,
+ "latency_s": {
+  "mean": 0.4136697585576046,
+  "median": 0.41709608000019216
+ },
+ "peak_gib": 11.408966064453125,
+ "relaxed_overall_pct": 70.72,
+ "relaxed_human_pct": 56.16,
+ "relaxed_augmented_pct": 85.28
+}

@@ -1,0 +1,20 @@
+{"idx": 0, "latency_s": 1.52, "pred": "13", "relaxed_overall": 0.0, "split": "human"}
+{"idx": 1, "latency_s": 0.24, "pred": "Yes", "relaxed_overall": 0.0, "split": "human"}
+{"idx": 2, "latency_s": 0.87, "pred": "Mexico", "relaxed_overall": 1.0, "split": "human"}
+{"idx": 3, "latency_s": 1.14, "pred": "2005, 2014", "relaxed_overall": 0.0, "split": "human"}
+{"idx": 4, "latency_s": 0.26, "pred": "64", "relaxed_overall": 0.0, "split": "human"}
+{"idx": 5, "latency_s": 0.71, "pred": "3", "relaxed_overall": 1.0, "split": "human"}
+{"idx": 6, "latency_s": 0.82, "pred": "1.45", "relaxed_overall": 1.0, "split": "human"}
+{"idx": 7, "latency_s": 0.77, "pred": "52", "relaxed_overall": 1.0, "split": "human"}
+{"idx": 8, "latency_s": 0.82, "pred": "66.8", "relaxed_overall": 1.0, "split": "human"}
+{"idx": 9, "latency_s": 0.81, "pred": "2019", "relaxed_overall": 1.0, "split": "human"}
+{"idx": 10, "latency_s": 0.75, "pred": "47", "relaxed_overall": 1.0, "split": "augmented"}
+{"idx": 11, "latency_s": 0.78, "pred": "24", "relaxed_overall": 1.0, "split": "augmented"}
+{"idx": 12, "latency_s": 0.85, "pred": "54.62", "relaxed_overall": 1.0, "split": "augmented"}
+{"idx": 13, "latency_s": 1.03, "pred": "146.35", "relaxed_overall": 1.0, "split": "augmented"}
+{"idx": 14, "latency_s": 0.83, "pred": "5014", "relaxed_overall": 0.0, "split": "augmented"}
+{"idx": 15, "latency_s": 0.81, "pred": "3.38", "relaxed_overall": 1.0, "split": "augmented"}
+{"idx": 16, "latency_s": 0.75, "pred": "21", "relaxed_overall": 1.0, "split": "augmented"}
+{"idx": 17, "latency_s": 1.04, "pred": "Glencore", "relaxed_overall": 1.0, "split": "augmented"}
+{"idx": 18, "latency_s": 1.21, "pred": "Schitt's Creek", "relaxed_overall": 1.0, "split": "augmented"}
+{"idx": 19, "latency_s": 0.86, "pred": "846.3", "relaxed_overall": 1.0, "split": "augmented"}

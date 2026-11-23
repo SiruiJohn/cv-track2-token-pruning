@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "protocol": {
+    "question": "does the P1 routing benefit persist when thresholds are fixed numbers calibrated on Smart-Val instead of per-target score quantiles?",
+    "calibration_rule": "thresholds = 0.42/0.70 quantiles (linear) of the rule's scores on the Smart-Val holdout partition; applied unchanged to every target benchmark",
+    "nominal_tier_fractions_on_calibration": {
+      "50": 0.42,
+      "70": 0.27999999999999997,
+      "100": 0.30000000000000004
+    },
+    "nominal_design_retention": 0.706,
+    "rule_direction": "higher rule score -> higher budget tier; thresholds are rule-score quantiles on the calibration partition",
+    "disclosure": "the calibration partition is the original seed-0 208-item holdout; the same partition selected the training epoch (stored test_auc), so it is not fully independent of the checkpoint. No target-benchmark scores were used for calibration.",
+    "random_control": "exact-count permutations of each realized tier assignment, 200 draws, seed = first 8 bytes of SHA-256 of '1234:fixed_threshold:<bench>:<rule>'",
+    "paired_ci": "10000 paired percentile bootstrap draws on the saved logs; exploratory, unadjusted for multiplicity",
+    "mme_unit_note": "MME composition is reported as correct-item counts; question pairs may straddle tiers, so the official pair-based total is not defined for a composed route (straddle counts reported)",
+    "retention_identity": "retained = int(dominant_ratio * n_vis) + max(int(0.05 * n_vis), 1) per tier; vanilla = n_vis",
+    "numpy_version": "2.4.6",
+    "torch_version": "2.11.0+cu128"
+  },
+  "calibration": {
+    "labels_n": 1036,
+    "n": 1036,
+    "train_n": 828,
+    "calib_n": 208,
+    "calib_positives": 105,
+    "calib_auc": 0.8374,
+    "stored_test_auc": 0.8374,
+    "thresholds": {
+      "p1": [
+        -0.725853,
+        1.212287
+      ],
+      "s_mean": [
+        0.009086,
+        0.017082
+      ],
+      "n_vis": [
+        402.28,
+        580.0
+      ]
+    },
+    "source_paths": {
+      "labels": "eval_results/smartval_precheck/per_sample.jsonl",
+      "features": "features/smartval.{jsonl,pt}",
+      "checkpoint": "models/budget_head.pt"
+    }
+  },
+  "benchmarks": {
+    "ocrbench": {
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_vz50_ocrbench/preds.jsonl",
+          "sha256": "bf9f7b0a132d67f1259a7e6dfcaf3e2c810af18d2a8ef0b85d67c98dfb34f5fc"
+        },
+        {
+          "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+          "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590"
+        },
+        {
+          "path": "eval_results/a800/a800_vanilla_ocrbench/preds.jsonl",
+          "sha256": "1819b7a0a9a2eb52c962759037d7212a2535806b96a1c94dc6b3717e4d3b2897"
+        }
+      ],
+      "fixed_totals": {
+        "50": 665,
+        "70": 709,
+        "100": 807
+      },
+      "rules": {
+        "p1": {
+          "thresholds_applied": [
+            -0.725853,
+            1.212287
+          ],
+          "tier_counts": {
+            "50": 587,
+            "70": 243,
+            "100": 170
+          },
+          "tier_fractions": {
+            "50": 0.587,
+            "70": 0.243,
+            "100": 0.17
+          },
+          "realized_mean_retained_fraction": 0.6323,
+          "realized_mean_retained_tokens": 388.6,
+          "composed_score": 730.0,
+          "random_control_exact_counts": {
+            "mean": 700.14,
+            "sd": 5.91,
+            "draws": 200,
+            "seed": "16460655428547444083"
+          },
+          "ci_vs_fixed70": {
+            "diff": 21.0,
+            "ci95": [
+              4.0,
+              39.0
+            ],
+            "seed": "7251366692568344436"
+          },
+          "ci_vs_transductive": {
+            "diff": -16.0,
+            "ci95": [
+              -30.0,
+              -3.0
+            ],
+            "seed": "12398781622179137446"
+          }
+        },
+        "transductive_p1": {
+          "thresholds_on_target": [
+            -1.988918,
+            0.085402
+          ],
+          "tier_counts": {
+            "50": 420,
+            "70": 280,
+            "100": 300
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "composed_score": 746.0,
+          "random_control_exact_counts": {
+            "mean": 720.14,
+            "sd": 6.78,
+            "draws": 200,
+            "seed": "902158913715783946"
+          }
+        },
+        "s_mean": {
+          "thresholds_applied": [
+            0.009086,
+            0.017082
+          ],
+          "tier_counts": {
+            "50": 653,
+            "70": 164,
+            "100": 183
+          },
+          "tier_fractions": {
+            "50": 0.653,
+            "70": 0.164,
+            "100": 0.183
+          },
+          "realized_mean_retained_fraction": 0.6229,
+          "realized_mean_retained_tokens": 399.9,
+          "composed_score": 727.0,
+          "random_control_exact_counts": {
+            "mean": 698.9,
+            "sd": 6.02,
+            "draws": 200,
+            "seed": "10190630408620656999"
+          },
+          "ci_vs_fixed70": {
+            "diff": 18.0,
+            "ci95": [
+              0.0,
+              36.0
+            ],
+            "seed": "6054798735538305099"
+          }
+        },
+        "n_vis": {
+          "thresholds_applied": [
+            402.28,
+            580.0
+          ],
+          "tier_counts": {
+            "50": 597,
+            "70": 19,
+            "100": 384
+          },
+          "tier_fractions": {
+            "50": 0.597,
+            "70": 0.019,
+            "100": 0.384
+          },
+          "realized_mean_retained_fraction": 0.6945,
+          "realized_mean_retained_tokens": 502.4,
+          "composed_score": 755.0,
+          "random_control_exact_counts": {
+            "mean": 721.17,
+            "sd": 6.03,
+            "draws": 200,
+            "seed": "17973359276834697308"
+          },
+          "ci_vs_fixed70": {
+            "diff": 46.0,
+            "ci95": [
+              24.0,
+              68.0
+            ],
+            "seed": "2052106160112148775"
+          }
+        }
+      },
+      "routes": {
+        "path": "routes_ocrbench.jsonl",
+        "sha256": "1e1d92d2412b66df0cb544deedf0369a6148d2e1e82a68568ca34eaba1c61bfd"
+      }
+    },
+    "chartqa": {
+      "n": 2500,
+      "unit": "ChartQA percentage points",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_chartqa_vz50/preds.jsonl",
+          "sha256": "147ea25a1a700fac7a0d6b7fdd22208a2b600762718072e0375482c54517ee29"
+        },
+        {
+          "path": "eval_results/a800/a800_chartqa_vz70/preds.jsonl",
+          "sha256": "35b5613414a5011e06a5589f7bb66afb3ae86b24c56f36751daa89a50fcb9c35"
+        },
+        {
+          "path": "eval_results/a800/a800_chartqa_vanilla/preds.jsonl",
+          "sha256": "b135814924d733ba7b4cbee5f7e0f60057bfffcebc480c013c4d341b64b8c650"
+        }
+      ],
+      "fixed_totals": {
+        "50": 1768,
+        "70": 1859,
+        "100": 2088
+      },
+      "rules": {
+        "p1": {
+          "thresholds_applied": [
+            -0.725853,
+            1.212287
+          ],
+          "tier_counts": {
+            "50": 837,
+            "70": 815,
+            "100": 848
+          },
+          "tier_fractions": {
+            "50": 0.3348,
+            "70": 0.326,
+            "100": 0.3392
+          },
+          "realized_mean_retained_fraction": 0.7345,
+          "realized_mean_retained_tokens": 431.8,
+          "composed_score": 77.72,
+          "random_control_exact_counts": {
+            "mean": 76.26,
+            "sd": 0.4,
+            "draws": 200,
+            "seed": "9555383686110561567"
+          },
+          "ci_vs_fixed70": {
+            "diff": 3.36,
+            "ci95": [
+              2.2,
+              4.56
+            ],
+            "seed": "4310681862849372215"
+          },
+          "ci_vs_transductive": {
+            "diff": 0.76,
+            "ci95": [
+              0.32,
+              1.24
+            ],
+            "seed": "18176709977706499154"
+          }
+        },
+        "transductive_p1": {
+          "thresholds_on_target": [
+            -0.232192,
+            1.476962
+          ],
+          "tier_counts": {
+            "50": 1050,
+            "70": 700,
+            "100": 750
+          },
+          "realized_mean_retained_fraction": 0.7057,
+          "composed_score": 76.96,
+          "random_control_exact_counts": {
+            "mean": 75.52,
+            "sd": 0.43,
+            "draws": 200,
+            "seed": "11135535601675920190"
+          }
+        },
+        "s_mean": {
+          "thresholds_applied": [
+            0.009086,
+            0.017082
+          ],
+          "tier_counts": {
+            "50": 463,
+            "70": 868,
+            "100": 1169
+          },
+          "tier_fractions": {
+            "50": 0.1852,
+            "70": 0.3472,
+            "100": 0.4676
+          },
+          "realized_mean_retained_fraction": 0.803,
+          "realized_mean_retained_tokens": 474.7,
+          "composed_score": 77.96,
+          "random_control_exact_counts": {
+            "mean": 78.02,
+            "sd": 0.45,
+            "draws": 200,
+            "seed": "2970915809130055262"
+          },
+          "ci_vs_fixed70": {
+            "diff": 3.6,
+            "ci95": [
+              2.4,
+              4.8
+            ],
+            "seed": "9597341679263031668"
+          }
+        },
+        "n_vis": {
+          "thresholds_applied": [
+            402.28,
+            580.0
+          ],
+          "tier_counts": {
+            "50": 202,
+            "70": 86,
+            "100": 2212
+          },
+          "tier_fractions": {
+            "50": 0.0808,
+            "70": 0.0344,
+            "100": 0.8848
+          },
+          "realized_mean_retained_fraction": 0.949,
+          "realized_mean_retained_tokens": 580.0,
+          "composed_score": 81.48,
+          "random_control_exact_counts": {
+            "mean": 82.16,
+            "sd": 0.27,
+            "draws": 200,
+            "seed": "9323190584619666054"
+          },
+          "ci_vs_fixed70": {
+            "diff": 7.12,
+            "ci95": [
+              5.76,
+              8.48
+            ],
+            "seed": "10778089559585450498"
+          }
+        }
+      },
+      "routes": {
+        "path": "routes_chartqa.jsonl",
+        "sha256": "b8a5d476a679faf3ae57c5a0bc8f51680a71809d2528283f50e97ad9e88d7930"
+      }
+    },
+    "mme": {
+      "n": 2374,
+      "unit": "MME correct items (out of 2374)",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_mme_vz50/preds.jsonl",
+          "sha256": "93a42d91fa2f489d3f2401e5b86183e66acde685f3120893a09a252e49c03e51"
+        },
+        {
+          "path": "eval_results/a800/a800_mme_vz70/preds.jsonl",
+          "sha256": "9e04bc8befa3e45a7ad082dacc5e377208ce8607ad8162167674f1b2dbc1ab5e"
+        },
+        {
+          "path": "eval_results/a800/a800_mme_vanilla/preds.jsonl",
+          "sha256": "fec6be06834eee577ea14550613540ba59b648628bd710acf8b69bcf2cf22fef"
+        }
+      ],
+      "fixed_totals": {
+        "50": {
+          "correct_items": 1945,
+          "mme_total": 1966.85
+        },
+        "70": {
+          "correct_items": 1951,
+          "mme_total": 1997.75
+        },
+        "100": {
+          "correct_items": 2027,
+          "mme_total": 2231.58
+        }
+      },
+      "rules": {
+        "p1": {
+          "thresholds_applied": [
+            -0.725853,
+            1.212287
+          ],
+          "tier_counts": {
+            "50": 2320,
+            "70": 54,
+            "100": 0
+          },
+          "tier_fractions": {
+            "50": 0.9773,
+            "70": 0.0227,
+            "100": 0.0
+          },
+          "realized_mean_retained_fraction": 0.5029,
+          "realized_mean_retained_tokens": 371.8,
+          "composed_score": 1946.0,
+          "random_control_exact_counts": {
+            "mean": 1945.18,
+            "sd": 1.52,
+            "draws": 200,
+            "seed": "15586730977284035818"
+          },
+          "ci_vs_fixed70": {
+            "diff": -5.0,
+            "ci95": [
+              -24.0,
+              14.0
+            ],
+            "seed": "14517200781235750933"
+          },
+          "pairs_straddling_tiers": 12,
+          "pairs_total": 1187,
+          "ci_vs_transductive": {
+            "diff": -18.0,
+            "ci95": [
+              -41.0,
+              6.0
+            ],
+            "seed": "3158616027050709276"
+          }
+        },
+        "transductive_p1": {
+          "thresholds_on_target": [
+            -4.372923,
+            -2.832276
+          ],
+          "tier_counts": {
+            "50": 997,
+            "70": 665,
+            "100": 712
+          },
+          "realized_mean_retained_fraction": 0.7051,
+          "composed_score": 1964.0,
+          "random_control_exact_counts": {
+            "mean": 1970.37,
+            "sd": 9.03,
+            "draws": 200,
+            "seed": "12098907598304106535"
+          },
+          "pairs_straddling_tiers": 147,
+          "pairs_total": 1187
+        },
+        "s_mean": {
+          "thresholds_applied": [
+            0.009086,
+            0.017082
+          ],
+          "tier_counts": {
+            "50": 1917,
+            "70": 349,
+            "100": 108
+          },
+          "tier_fractions": {
+            "50": 0.8075,
+            "70": 0.147,
+            "100": 0.0455
+          },
+          "realized_mean_retained_fraction": 0.5507,
+          "realized_mean_retained_tokens": 393.7,
+          "composed_score": 1964.0,
+          "random_control_exact_counts": {
+            "mean": 1949.01,
+            "sd": 5.41,
+            "draws": 200,
+            "seed": "3181135668151447912"
+          },
+          "ci_vs_fixed70": {
+            "diff": 13.0,
+            "ci95": [
+              -7.0,
+              32.0
+            ],
+            "seed": "6583709759286255897"
+          },
+          "pairs_straddling_tiers": 134,
+          "pairs_total": 1187
+        },
+        "n_vis": {
+          "thresholds_applied": [
+            402.28,
+            580.0
+          ],
+          "tier_counts": {
+            "50": 830,
+            "70": 448,
+            "100": 1096
+          },
+          "tier_fractions": {
+            "50": 0.3496,
+            "70": 0.1887,
+            "100": 0.4617
+          },
+          "realized_mean_retained_fraction": 0.7672,
+          "realized_mean_retained_tokens": 652.4,
+          "composed_score": 1969.0,
+          "random_control_exact_counts": {
+            "mean": 1984.9,
+            "sd": 8.13,
+            "draws": 200,
+            "seed": "8257115591018101940"
+          },
+          "ci_vs_fixed70": {
+            "diff": 18.0,
+            "ci95": [
+              -9.0,
+              45.0
+            ],
+            "seed": "10199806859241680208"
+          },
+          "pairs_straddling_tiers": 0,
+          "pairs_total": 1187
+        }
+      },
+      "routes": {
+        "path": "routes_mme.jsonl",
+        "sha256": "4f9cd2ff940072e55582a244b2c1a04456ce47e25d2afc81a1f93922ee41709b"
+      }
+    }
+  }
+}

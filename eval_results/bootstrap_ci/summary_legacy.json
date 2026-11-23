@@ -1,0 +1,242 @@
+[
+ {
+  "comparison": "ocrbench_vz70_vs_rand70",
+  "a": "a800_vz70_ocrbench",
+  "b": "a800_b2rand70_ocrbench",
+  "n": 1000,
+  "diff": 45.0,
+  "ci95": [
+   26.0,
+   64.0
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "chartqa_vz70_vs_rand70",
+  "a": "a800_chartqa_vz70",
+  "b": "a800_chartqa_b2rand70",
+  "n": 2500,
+  "diff": 2.84,
+  "ci95": [
+   1.6,
+   4.08
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "mme_vz70_vs_rand70",
+  "a": "a800_mme_vz70",
+  "b": "a800_mme_b2rand70",
+  "n": 1187,
+  "diff": 0.64,
+  "ci95": [
+   -0.21,
+   1.52
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "ocrbench_learned70_vs_vz70",
+  "a": "a800_learned70_ocrbench",
+  "b": "a800_vz70_ocrbench",
+  "n": 1000,
+  "diff": 24.0,
+  "ci95": [
+   -5.0,
+   52.0
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "chartqa_learned70_vs_vz70",
+  "a": "a800_chartqa_learned70",
+  "b": "a800_chartqa_vz70",
+  "n": 2500,
+  "diff": 0.52,
+  "ci95": [
+   -0.8,
+   1.8
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "mme_learned70_vs_vz70",
+  "a": "a800_mme_learned70",
+  "b": "a800_mme_vz70",
+  "n": 1187,
+  "diff": -0.26,
+  "ci95": [
+   -1.08,
+   0.54
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "ocrbench_learned70v2_vs_vz70",
+  "a": "a800_learned70v2_ocrbench",
+  "b": "a800_vz70_ocrbench",
+  "n": 1000,
+  "diff": -54.0,
+  "ci95": [
+   -74.0,
+   -33.0
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "ocrbench_learned70v2_vs_rand70",
+  "a": "a800_learned70v2_ocrbench",
+  "b": "a800_b2rand70_ocrbench",
+  "n": 1000,
+  "diff": -9.0,
+  "ci95": [
+   -31.0,
+   13.0
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "ocrbench_learned50v2_vs_vz50",
+  "a": "a800_learned50v2_ocrbench",
+  "b": "a800_vz50_ocrbench",
+  "n": 1000,
+  "diff": -68.0,
+  "ci95": [
+   -94.0,
+   -42.0
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "ocrbench_vz50_vs_rand50",
+  "a": "a800_vz50_ocrbench",
+  "b": "a800_b2rand50_ocrbench",
+  "n": 1000,
+  "diff": 50.0,
+  "ci95": [
+   24.0,
+   76.0
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "ocrbench_rand50_vs_rand70",
+  "a": "a800_b2rand50_ocrbench",
+  "b": "a800_b2rand70_ocrbench",
+  "n": 1000,
+  "diff": -49.0,
+  "ci95": [
+   -73.0,
+   -25.0
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "ocrbench_learned50v2_vs_rand50",
+  "a": "a800_learned50v2_ocrbench",
+  "b": "a800_b2rand50_ocrbench",
+  "n": 1000,
+  "diff": -18.0,
+  "ci95": [
+   -46.0,
+   9.0
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "r1_null50_vs_uniform50(vz50)",
+  "a": "null50_ocrbench",
+  "b": "a800_vz50_ocrbench",
+  "n": 1000,
+  "diff": -0.6,
+  "ci95": [
+   -1.8,
+   0.5
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "r1_r1b25_50_vs_null50",
+  "a": "r1b25_ocrbench",
+  "b": "null50_ocrbench",
+  "n": 1000,
+  "diff": 0.3,
+  "ci95": [
+   -0.7,
+   1.3
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "r1_r1b50_50_vs_null50",
+  "a": "r1b50_ocrbench",
+  "b": "null50_ocrbench",
+  "n": 1000,
+  "diff": -0.3,
+  "ci95": [
+   -1.9,
+   1.4
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "r1_null70_vs_vz70",
+  "a": "null70_ocrbench",
+  "b": "a800_vz70_ocrbench",
+  "n": 1000,
+  "diff": -0.2,
+  "ci95": [
+   -1.1,
+   0.7
+  ],
+  "significant": false
+ },
+ {
+  "comparison": "r1_r1b70_vs_null70",
+  "a": "r1b70_ocrbench",
+  "b": "null70_ocrbench",
+  "n": 1000,
+  "diff": -2.1,
+  "ci95": [
+   -3.8,
+   -0.5
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "r1_r1b70_vs_vz70",
+  "a": "r1b70_ocrbench",
+  "b": "a800_vz70_ocrbench",
+  "n": 1000,
+  "diff": -2.3,
+  "ci95": [
+   -3.9,
+   -0.7
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "methodA_a10_vs_attention768",
+  "a": "methodA_a10",
+  "b": "visionzip70_ocrbench",
+  "n": 300,
+  "diff": -11.33,
+  "ci95": [
+   -18.33,
+   -4.33
+  ],
+  "significant": true
+ },
+ {
+  "comparison": "methodA_purerel_vs_random768",
+  "a": "methodA_rel",
+  "b": "b2random70_ocrbench",
+  "n": 300,
+  "diff": -16.0,
+  "ci95": [
+   -23.0,
+   -9.0
+  ],
+  "significant": true
+ }
+]

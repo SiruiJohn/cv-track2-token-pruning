@@ -1,0 +1,19 @@
+{
+ "model": "visionzip",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "max_pixels": 589824,
+ "n": 20,
+ "final_score_of_1000": 19,
+ "per_category": {
+  "Regular Text Recognition": 19
+ },
+ "latency_s": {
+  "mean": 3.1047724650023154,
+  "median": 3.5523836000065785,
+  "p95": 6.650795800000196,
+  "max": 6.650795800000196
+ },
+ "peak_gib": 8.50806999206543
+}

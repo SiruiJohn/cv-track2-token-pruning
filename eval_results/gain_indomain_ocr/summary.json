@@ -1,0 +1,1539 @@
+{
+  "schema_version": 1,
+  "protocol": {
+    "question": "does in-domain gain supervision beat the fixed-threshold P1 baseline on held-out OCRBench items?",
+    "corpus": "OCRBench v1 has exactly 1,000 items, all already measured at three tiers by the benchmark runs (vanilla 807 / vz70 709 / vz50 665), so no new GPU data is collected; dev/eval are stratified splits of those outcomes",
+    "splits": "3 split seeds; per split 700 dev / 300 eval stratified by question_type (recognition 35/15, VQA 140/60, HME 70/30); an item may be dev in one split and eval in another -- each split's eval is unseen by its models",
+    "quota": {
+      "50": 126,
+      "70": 84,
+      "100": 90
+    },
+    "models": "identical to eval_gain_indomain.py (3-prob v3 and direct-delta, seeds 0/1/2)",
+    "headline": "per split, seed 0; pooled mean over splits; all CIs exploratory",
+    "xbench_reuse": "ckpt_ocrbench_seed0 with reconstructed ChartQA+MME pool normalization, verified by reproducing the frozen 751 route",
+    "numpy_version": "2.4.6",
+    "torch_version": "2.11.0+cu128"
+  },
+  "inputs": [
+    {
+      "path": "eval_results/a800/a800_vz50_ocrbench/preds.jsonl",
+      "sha256": "bf9f7b0a132d67f1259a7e6dfcaf3e2c810af18d2a8ef0b85d67c98dfb34f5fc"
+    },
+    {
+      "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+      "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590"
+    },
+    {
+      "path": "eval_results/a800/a800_vanilla_ocrbench/preds.jsonl",
+      "sha256": "1819b7a0a9a2eb52c962759037d7212a2535806b96a1c94dc6b3717e4d3b2897"
+    }
+  ],
+  "pooled": {
+    "p1_transductive_dev": {
+      "scores": [
+        232.0,
+        217.0,
+        215.0
+      ],
+      "mean": 221.33,
+      "sd_across_splits": 7.59
+    },
+    "p1_fixed": {
+      "scores": [
+        228.0,
+        216.0,
+        213.0
+      ],
+      "mean": 219.0,
+      "sd_across_splits": 6.48
+    },
+    "nvis_fixed": {
+      "scores": [
+        229.0,
+        227.0,
+        232.0
+      ],
+      "mean": 229.33,
+      "sd_across_splits": 2.05
+    },
+    "xbench_v3_seed0": {
+      "scores": [
+        228.0,
+        224.0,
+        226.0
+      ],
+      "mean": 226.0,
+      "sd_across_splits": 1.63
+    },
+    "indomain_v3_seed0": {
+      "scores": [
+        231.0,
+        222.0,
+        229.0
+      ],
+      "mean": 227.33,
+      "sd_across_splits": 3.86
+    },
+    "indomain_delta_seed0": {
+      "scores": [
+        236.0,
+        225.0,
+        229.0
+      ],
+      "mean": 230.0,
+      "sd_across_splits": 4.55
+    },
+    "indomain_v3_seed1": {
+      "scores": [
+        231.0,
+        227.0,
+        228.0
+      ],
+      "mean": 228.67,
+      "sd_across_splits": 1.7
+    },
+    "indomain_delta_seed1": {
+      "scores": [
+        234.0,
+        225.0,
+        232.0
+      ],
+      "mean": 230.33,
+      "sd_across_splits": 3.86
+    },
+    "indomain_v3_seed2": {
+      "scores": [
+        232.0,
+        226.0,
+        226.0
+      ],
+      "mean": 228.0,
+      "sd_across_splits": 2.83
+    },
+    "indomain_delta_seed2": {
+      "scores": [
+        231.0,
+        225.0,
+        232.0
+      ],
+      "mean": 229.33,
+      "sd_across_splits": 3.09
+    },
+    "oracle": {
+      "scores": [
+        253.0,
+        249.0,
+        250.0
+      ],
+      "mean": 250.67,
+      "sd_across_splits": 1.7
+    }
+  },
+  "pooled_diff_vs_p1_fixed": {
+    "p1_transductive_dev": [
+      4.0,
+      1.0,
+      2.0
+    ],
+    "nvis_fixed": [
+      1.0,
+      11.0,
+      19.0
+    ],
+    "xbench_v3_seed0": [
+      0.0,
+      8.0,
+      13.0
+    ],
+    "indomain_v3_seed0": [
+      3.0,
+      6.0,
+      16.0
+    ],
+    "indomain_delta_seed0": [
+      8.0,
+      9.0,
+      16.0
+    ],
+    "indomain_v3_seed1": [
+      3.0,
+      11.0,
+      15.0
+    ],
+    "indomain_delta_seed1": [
+      6.0,
+      9.0,
+      19.0
+    ],
+    "indomain_v3_seed2": [
+      4.0,
+      10.0,
+      13.0
+    ],
+    "indomain_delta_seed2": [
+      3.0,
+      9.0,
+      19.0
+    ],
+    "oracle": [
+      25.0,
+      33.0,
+      37.0
+    ]
+  },
+  "pooled_diff_vs_p1_transductive_dev": {
+    "nvis_fixed": [
+      -3.0,
+      10.0,
+      17.0
+    ],
+    "xbench_v3_seed0": [
+      -4.0,
+      7.0,
+      11.0
+    ],
+    "indomain_v3_seed0": [
+      -1.0,
+      5.0,
+      14.0
+    ],
+    "indomain_delta_seed0": [
+      4.0,
+      8.0,
+      14.0
+    ],
+    "indomain_v3_seed1": [
+      -1.0,
+      10.0,
+      13.0
+    ],
+    "indomain_delta_seed1": [
+      2.0,
+      8.0,
+      17.0
+    ],
+    "indomain_v3_seed2": [
+      0.0,
+      9.0,
+      11.0
+    ],
+    "indomain_delta_seed2": [
+      -1.0,
+      8.0,
+      17.0
+    ],
+    "oracle": [
+      21.0,
+      32.0,
+      35.0
+    ]
+  },
+  "splits": [
+    {
+      "split_seed": 0,
+      "dev_n": 700,
+      "eval_n": 300,
+      "dev_indices_sha": "d589e1e6d3e549f1",
+      "eval_indices_sha": "3e8ad731f6388737",
+      "routes": {
+        "path": "routes_split0.jsonl",
+        "sha256": "a43d59f140236a3cc56aa69022b2c6be68c3e3b5cd65cfb3b57017cef0c63d45"
+      },
+      "methods": {
+        "p1_transductive_dev": {
+          "composed_score": 232.0,
+          "tier_counts": {
+            "50": 121,
+            "70": 89,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7081,
+          "thresholds_on_dev": [
+            -2.010365,
+            0.087449
+          ],
+          "note": "quantiles on dev features only; realized counts on eval drift",
+          "ci_vs_p1_fixed": {
+            "diff": 4.0,
+            "ci95": [
+              -3.0,
+              11.0
+            ],
+            "seed": "1853965632293917990"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "seed": "5345869800232916579"
+          }
+        },
+        "p1_fixed": {
+          "composed_score": 228.0,
+          "tier_counts": {
+            "50": 171,
+            "70": 78,
+            "100": 51
+          },
+          "realized_mean_retained_fraction": 0.6356,
+          "thresholds_applied": [
+            -0.725853,
+            1.212287
+          ]
+        },
+        "nvis_fixed": {
+          "composed_score": 229.0,
+          "tier_counts": {
+            "50": 184,
+            "70": 4,
+            "100": 112
+          },
+          "realized_mean_retained_fraction": 0.6879,
+          "thresholds_applied": [
+            402.28,
+            580.0
+          ],
+          "ci_vs_p1_fixed": {
+            "diff": 1.0,
+            "ci95": [
+              -11.0,
+              12.0
+            ],
+            "seed": "8080525058269524509"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": -3.0,
+            "ci95": [
+              -14.0,
+              8.0
+            ],
+            "seed": "11359739652494417654"
+          }
+        },
+        "xbench_v3_seed0": {
+          "composed_score": 228.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "note": "gain_head ckpt_ocrbench_seed0 (ChartQA+MME supervision)",
+          "ci_vs_p1_fixed": {
+            "diff": 0.0,
+            "ci95": [
+              -10.0,
+              10.0
+            ],
+            "seed": "16887429460315116305"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": -4.0,
+            "ci95": [
+              -14.0,
+              6.0
+            ],
+            "seed": "15361759263055807367"
+          }
+        },
+        "indomain_v3_seed0": {
+          "composed_score": 231.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "val_loss": 0.50302,
+          "epochs": 24,
+          "ci_vs_p1_fixed": {
+            "diff": 3.0,
+            "ci95": [
+              -8.0,
+              14.0
+            ],
+            "seed": "1309772908548892006"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": -1.0,
+            "ci95": [
+              -11.0,
+              9.0
+            ],
+            "seed": "970448520890889677"
+          }
+        },
+        "indomain_delta_seed0": {
+          "composed_score": 236.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.825293,
+          "epochs": 21,
+          "ci_vs_p1_fixed": {
+            "diff": 8.0,
+            "ci95": [
+              -2.0,
+              18.0
+            ],
+            "seed": "11771147996643729066"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 4.0,
+            "ci95": [
+              -6.0,
+              14.0
+            ],
+            "seed": "13989384391320744923"
+          }
+        },
+        "indomain_v3_seed1": {
+          "composed_score": 231.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.556592,
+          "epochs": 23,
+          "ci_vs_p1_fixed": {
+            "diff": 3.0,
+            "ci95": [
+              -7.0,
+              13.0
+            ],
+            "seed": "15994533384945359432"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": -1.0,
+            "ci95": [
+              -11.0,
+              9.0
+            ],
+            "seed": "4079541977644876476"
+          }
+        },
+        "indomain_delta_seed1": {
+          "composed_score": 234.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.805277,
+          "epochs": 22,
+          "ci_vs_p1_fixed": {
+            "diff": 6.0,
+            "ci95": [
+              -5.0,
+              17.0
+            ],
+            "seed": "6462839799290300619"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 2.0,
+            "ci95": [
+              -9.0,
+              13.0
+            ],
+            "seed": "11102398792789424990"
+          }
+        },
+        "indomain_v3_seed2": {
+          "composed_score": 232.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "val_loss": 0.539027,
+          "epochs": 23,
+          "ci_vs_p1_fixed": {
+            "diff": 4.0,
+            "ci95": [
+              -6.0,
+              14.0
+            ],
+            "seed": "17803774176345290815"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 0.0,
+            "ci95": [
+              -10.0,
+              10.0
+            ],
+            "seed": "9041051480585741638"
+          }
+        },
+        "indomain_delta_seed2": {
+          "composed_score": 231.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.926405,
+          "epochs": 24,
+          "ci_vs_p1_fixed": {
+            "diff": 3.0,
+            "ci95": [
+              -7.0,
+              13.0
+            ],
+            "seed": "10968792280178468424"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": -1.0,
+            "ci95": [
+              -11.0,
+              8.0
+            ],
+            "seed": "3107219903413660758"
+          }
+        },
+        "oracle": {
+          "composed_score": 253.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "note": "Hungarian on true outcomes; upper bound",
+          "ci_vs_p1_fixed": {
+            "diff": 25.0,
+            "ci95": [
+              16.0,
+              35.0
+            ],
+            "seed": "9918260073851391017"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 21.0,
+            "ci95": [
+              13.0,
+              30.0
+            ],
+            "seed": "2386549218140987377"
+          }
+        }
+      },
+      "random_control_exact_counts": {
+        "mean": 216.14,
+        "sd": 3.31,
+        "draws": 200,
+        "seed": "2743183061960612945"
+      },
+      "random_control_quota": {
+        "mean": 221.62,
+        "sd": 3.33,
+        "draws": 200,
+        "seed": "3660419236554755385"
+      },
+      "margin_auc": {
+        "p1_fixed": {
+          "50->70": {
+            "n_up": 23,
+            "n_down": 9,
+            "auc_vs_all": 0.7307,
+            "auc_among_flips": 0.628
+          },
+          "70->100": {
+            "n_up": 32,
+            "n_down": 7,
+            "auc_vs_all": 0.6692,
+            "auc_among_flips": 0.6027
+          },
+          "50->100": {
+            "n_up": 43,
+            "n_down": 4,
+            "auc_vs_all": 0.729,
+            "auc_among_flips": 0.8721
+          }
+        },
+        "xbench_v3_seed0": {
+          "50->70": {
+            "n_up": 23,
+            "n_down": 9,
+            "auc_vs_all": 0.4883,
+            "auc_among_flips": 0.4348
+          },
+          "70->100": {
+            "n_up": 32,
+            "n_down": 7,
+            "auc_vs_all": 0.6816,
+            "auc_among_flips": 0.4375
+          },
+          "50->100": {
+            "n_up": 43,
+            "n_down": 4,
+            "auc_vs_all": 0.5801,
+            "auc_among_flips": 0.5756
+          }
+        },
+        "indomain_v3_seed0": {
+          "50->70": {
+            "n_up": 23,
+            "n_down": 9,
+            "auc_vs_all": 0.6224,
+            "auc_among_flips": 0.4589
+          },
+          "70->100": {
+            "n_up": 32,
+            "n_down": 7,
+            "auc_vs_all": 0.7867,
+            "auc_among_flips": 0.7188
+          },
+          "50->100": {
+            "n_up": 43,
+            "n_down": 4,
+            "auc_vs_all": 0.6799,
+            "auc_among_flips": 0.5581
+          }
+        },
+        "indomain_delta_seed0": {
+          "50->70": {
+            "n_up": 23,
+            "n_down": 9,
+            "auc_vs_all": 0.5533,
+            "auc_among_flips": 0.57
+          },
+          "70->100": {
+            "n_up": 32,
+            "n_down": 7,
+            "auc_vs_all": 0.7515,
+            "auc_among_flips": 0.5268
+          },
+          "50->100": {
+            "n_up": 43,
+            "n_down": 4,
+            "auc_vs_all": 0.726,
+            "auc_among_flips": 0.4767
+          }
+        }
+      },
+      "category_delta_v3_seed0_vs_p1": {
+        "Artistic Text Recognition": {
+          "v3_seed0": 15,
+          "p1": 14
+        },
+        "Digit String Recognition": {
+          "v3_seed0": 7,
+          "p1": 7
+        },
+        "Doc-oriented VQA": {
+          "v3_seed0": 43,
+          "p1": 39
+        },
+        "Handwriting Recognition": {
+          "v3_seed0": 7,
+          "p1": 7
+        },
+        "Handwritten Mathematical Expression Recognition": {
+          "v3_seed0": 18,
+          "p1": 18
+        },
+        "Irregular Text Recognition": {
+          "v3_seed0": 14,
+          "p1": 14
+        },
+        "Key Information Extraction": {
+          "v3_seed0": 48,
+          "p1": 45
+        },
+        "Non-Semantic Text Recognition": {
+          "v3_seed0": 14,
+          "p1": 14
+        },
+        "Regular Text Recognition": {
+          "v3_seed0": 13,
+          "p1": 13
+        },
+        "Scene Text-centric VQA": {
+          "v3_seed0": 52,
+          "p1": 57
+        }
+      }
+    },
+    {
+      "split_seed": 1,
+      "dev_n": 700,
+      "eval_n": 300,
+      "dev_indices_sha": "b5d490d7043ec5b9",
+      "eval_indices_sha": "339e9573bc5a12b5",
+      "routes": {
+        "path": "routes_split1.jsonl",
+        "sha256": "46594aa450dea50dfb7322249bf0d08c7a8380678e63eefdd3cbfee7ba7c9593"
+      },
+      "methods": {
+        "p1_transductive_dev": {
+          "composed_score": 217.0,
+          "tier_counts": {
+            "50": 131,
+            "70": 86,
+            "100": 83
+          },
+          "realized_mean_retained_fraction": 0.6944,
+          "thresholds_on_dev": [
+            -1.967939,
+            0.135689
+          ],
+          "note": "quantiles on dev features only; realized counts on eval drift",
+          "ci_vs_p1_fixed": {
+            "diff": 1.0,
+            "ci95": [
+              -7.0,
+              9.0
+            ],
+            "seed": "666496625491630546"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "seed": "7356222949417474371"
+          }
+        },
+        "p1_fixed": {
+          "composed_score": 216.0,
+          "tier_counts": {
+            "50": 179,
+            "70": 76,
+            "100": 45
+          },
+          "realized_mean_retained_fraction": 0.6243,
+          "thresholds_applied": [
+            -0.725853,
+            1.212287
+          ]
+        },
+        "nvis_fixed": {
+          "composed_score": 227.0,
+          "tier_counts": {
+            "50": 175,
+            "70": 3,
+            "100": 122
+          },
+          "realized_mean_retained_fraction": 0.7041,
+          "thresholds_applied": [
+            402.28,
+            580.0
+          ],
+          "ci_vs_p1_fixed": {
+            "diff": 11.0,
+            "ci95": [
+              -1.0,
+              23.0
+            ],
+            "seed": "17036527104153391596"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 10.0,
+            "ci95": [
+              0.0,
+              20.0
+            ],
+            "seed": "1861888367692794883"
+          }
+        },
+        "xbench_v3_seed0": {
+          "composed_score": 224.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "note": "gain_head ckpt_ocrbench_seed0 (ChartQA+MME supervision)",
+          "ci_vs_p1_fixed": {
+            "diff": 8.0,
+            "ci95": [
+              -1.0,
+              18.0
+            ],
+            "seed": "8229221143495829770"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 7.0,
+            "ci95": [
+              -3.0,
+              17.0
+            ],
+            "seed": "3102060110467049693"
+          }
+        },
+        "indomain_v3_seed0": {
+          "composed_score": 222.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.495892,
+          "epochs": 23,
+          "ci_vs_p1_fixed": {
+            "diff": 6.0,
+            "ci95": [
+              -4.0,
+              16.0
+            ],
+            "seed": "14653352231749198541"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 5.0,
+            "ci95": [
+              -5.0,
+              15.0
+            ],
+            "seed": "3076085544999728427"
+          }
+        },
+        "indomain_delta_seed0": {
+          "composed_score": 225.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.719279,
+          "epochs": 22,
+          "ci_vs_p1_fixed": {
+            "diff": 9.0,
+            "ci95": [
+              -1.0,
+              19.0
+            ],
+            "seed": "7200952660691983246"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 8.0,
+            "ci95": [
+              -2.0,
+              18.0
+            ],
+            "seed": "15415992994440377523"
+          }
+        },
+        "indomain_v3_seed1": {
+          "composed_score": 227.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7046,
+          "val_loss": 0.49176,
+          "epochs": 24,
+          "ci_vs_p1_fixed": {
+            "diff": 11.0,
+            "ci95": [
+              2.0,
+              20.0
+            ],
+            "seed": "3803227382142693841"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 10.0,
+            "ci95": [
+              2.0,
+              18.0
+            ],
+            "seed": "9927769711981139468"
+          }
+        },
+        "indomain_delta_seed1": {
+          "composed_score": 225.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.831743,
+          "epochs": 23,
+          "ci_vs_p1_fixed": {
+            "diff": 9.0,
+            "ci95": [
+              -1.0,
+              20.0
+            ],
+            "seed": "7528218928431229697"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 8.0,
+            "ci95": [
+              -2.0,
+              18.0
+            ],
+            "seed": "2339768753489550242"
+          }
+        },
+        "indomain_v3_seed2": {
+          "composed_score": 226.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.516886,
+          "epochs": 22,
+          "ci_vs_p1_fixed": {
+            "diff": 10.0,
+            "ci95": [
+              -1.0,
+              21.0
+            ],
+            "seed": "10836159394709937305"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 9.0,
+            "ci95": [
+              -1.0,
+              20.0
+            ],
+            "seed": "18361573872203087547"
+          }
+        },
+        "indomain_delta_seed2": {
+          "composed_score": 225.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.841014,
+          "epochs": 22,
+          "ci_vs_p1_fixed": {
+            "diff": 9.0,
+            "ci95": [
+              -1.0,
+              19.0
+            ],
+            "seed": "12802600157923043312"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 8.0,
+            "ci95": [
+              -2.0,
+              18.0
+            ],
+            "seed": "10459651859821995771"
+          }
+        },
+        "oracle": {
+          "composed_score": 249.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7049,
+          "note": "Hungarian on true outcomes; upper bound",
+          "ci_vs_p1_fixed": {
+            "diff": 33.0,
+            "ci95": [
+              23.0,
+              44.0
+            ],
+            "seed": "2279678604101803217"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 32.0,
+            "ci95": [
+              22.0,
+              43.0
+            ],
+            "seed": "9376889517885882794"
+          }
+        }
+      },
+      "random_control_exact_counts": {
+        "mean": 208.74,
+        "sd": 3.61,
+        "draws": 200,
+        "seed": "9344754709109360929"
+      },
+      "random_control_quota": {
+        "mean": 215.22,
+        "sd": 3.72,
+        "draws": 200,
+        "seed": "1390660357851641719"
+      },
+      "margin_auc": {
+        "p1_fixed": {
+          "50->70": {
+            "n_up": 28,
+            "n_down": 11,
+            "auc_vs_all": 0.6174,
+            "auc_among_flips": 0.4773
+          },
+          "70->100": {
+            "n_up": 32,
+            "n_down": 7,
+            "auc_vs_all": 0.6426,
+            "auc_among_flips": 0.5179
+          },
+          "50->100": {
+            "n_up": 47,
+            "n_down": 5,
+            "auc_vs_all": 0.6185,
+            "auc_among_flips": 0.6766
+          }
+        },
+        "xbench_v3_seed0": {
+          "50->70": {
+            "n_up": 28,
+            "n_down": 11,
+            "auc_vs_all": 0.442,
+            "auc_among_flips": 0.4188
+          },
+          "70->100": {
+            "n_up": 32,
+            "n_down": 7,
+            "auc_vs_all": 0.6644,
+            "auc_among_flips": 0.4732
+          },
+          "50->100": {
+            "n_up": 47,
+            "n_down": 5,
+            "auc_vs_all": 0.5744,
+            "auc_among_flips": 0.6596
+          }
+        },
+        "indomain_v3_seed0": {
+          "50->70": {
+            "n_up": 28,
+            "n_down": 11,
+            "auc_vs_all": 0.5701,
+            "auc_among_flips": 0.3539
+          },
+          "70->100": {
+            "n_up": 32,
+            "n_down": 7,
+            "auc_vs_all": 0.5696,
+            "auc_among_flips": 0.5357
+          },
+          "50->100": {
+            "n_up": 47,
+            "n_down": 5,
+            "auc_vs_all": 0.7235,
+            "auc_among_flips": 0.7021
+          }
+        },
+        "indomain_delta_seed0": {
+          "50->70": {
+            "n_up": 28,
+            "n_down": 11,
+            "auc_vs_all": 0.6337,
+            "auc_among_flips": 0.3766
+          },
+          "70->100": {
+            "n_up": 32,
+            "n_down": 7,
+            "auc_vs_all": 0.6992,
+            "auc_among_flips": 0.5759
+          },
+          "50->100": {
+            "n_up": 47,
+            "n_down": 5,
+            "auc_vs_all": 0.7228,
+            "auc_among_flips": 0.6426
+          }
+        }
+      },
+      "category_delta_v3_seed0_vs_p1": {
+        "Artistic Text Recognition": {
+          "v3_seed0": 14,
+          "p1": 14
+        },
+        "Digit String Recognition": {
+          "v3_seed0": 9,
+          "p1": 9
+        },
+        "Doc-oriented VQA": {
+          "v3_seed0": 40,
+          "p1": 36
+        },
+        "Handwriting Recognition": {
+          "v3_seed0": 7,
+          "p1": 7
+        },
+        "Handwritten Mathematical Expression Recognition": {
+          "v3_seed0": 16,
+          "p1": 14
+        },
+        "Irregular Text Recognition": {
+          "v3_seed0": 15,
+          "p1": 15
+        },
+        "Key Information Extraction": {
+          "v3_seed0": 44,
+          "p1": 43
+        },
+        "Non-Semantic Text Recognition": {
+          "v3_seed0": 12,
+          "p1": 12
+        },
+        "Regular Text Recognition": {
+          "v3_seed0": 14,
+          "p1": 14
+        },
+        "Scene Text-centric VQA": {
+          "v3_seed0": 51,
+          "p1": 52
+        }
+      }
+    },
+    {
+      "split_seed": 2,
+      "dev_n": 700,
+      "eval_n": 300,
+      "dev_indices_sha": "c80ffcb072d175c9",
+      "eval_indices_sha": "2518abe38485a80c",
+      "routes": {
+        "path": "routes_split2.jsonl",
+        "sha256": "a382a545322e58fc45073f150ef04b4889ec0310dfe8db4daebe811f6cbe5527"
+      },
+      "methods": {
+        "p1_transductive_dev": {
+          "composed_score": 215.0,
+          "tier_counts": {
+            "50": 133,
+            "70": 89,
+            "100": 78
+          },
+          "realized_mean_retained_fraction": 0.6881,
+          "thresholds_on_dev": [
+            -1.957915,
+            0.188918
+          ],
+          "note": "quantiles on dev features only; realized counts on eval drift",
+          "ci_vs_p1_fixed": {
+            "diff": 2.0,
+            "ci95": [
+              -6.0,
+              10.0
+            ],
+            "seed": "6043852804238823334"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "seed": "9820300124121535301"
+          }
+        },
+        "p1_fixed": {
+          "composed_score": 213.0,
+          "tier_counts": {
+            "50": 181,
+            "70": 76,
+            "100": 43
+          },
+          "realized_mean_retained_fraction": 0.621,
+          "thresholds_applied": [
+            -0.725853,
+            1.212287
+          ]
+        },
+        "nvis_fixed": {
+          "composed_score": 232.0,
+          "tier_counts": {
+            "50": 177,
+            "70": 1,
+            "100": 122
+          },
+          "realized_mean_retained_fraction": 0.7027,
+          "thresholds_applied": [
+            402.28,
+            580.0
+          ],
+          "ci_vs_p1_fixed": {
+            "diff": 19.0,
+            "ci95": [
+              8.0,
+              31.0
+            ],
+            "seed": "11191131742362128511"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 17.0,
+            "ci95": [
+              5.0,
+              29.0
+            ],
+            "seed": "1078390813707573738"
+          }
+        },
+        "xbench_v3_seed0": {
+          "composed_score": 226.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "note": "gain_head ckpt_ocrbench_seed0 (ChartQA+MME supervision)",
+          "ci_vs_p1_fixed": {
+            "diff": 13.0,
+            "ci95": [
+              3.0,
+              23.0
+            ],
+            "seed": "11581463975855209232"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 11.0,
+            "ci95": [
+              1.0,
+              21.0
+            ],
+            "seed": "12463052441181495732"
+          }
+        },
+        "indomain_v3_seed0": {
+          "composed_score": 229.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.579307,
+          "epochs": 22,
+          "ci_vs_p1_fixed": {
+            "diff": 16.0,
+            "ci95": [
+              6.0,
+              27.0
+            ],
+            "seed": "13982980122790130951"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 14.0,
+            "ci95": [
+              4.0,
+              25.0
+            ],
+            "seed": "4404090812388579460"
+          }
+        },
+        "indomain_delta_seed0": {
+          "composed_score": 229.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "val_loss": 0.824997,
+          "epochs": 24,
+          "ci_vs_p1_fixed": {
+            "diff": 16.0,
+            "ci95": [
+              6.0,
+              26.0
+            ],
+            "seed": "5813406085815805070"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 14.0,
+            "ci95": [
+              5.0,
+              24.0
+            ],
+            "seed": "5995301582870931282"
+          }
+        },
+        "indomain_v3_seed1": {
+          "composed_score": 228.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "val_loss": 0.639662,
+          "epochs": 24,
+          "ci_vs_p1_fixed": {
+            "diff": 15.0,
+            "ci95": [
+              4.0,
+              27.0
+            ],
+            "seed": "11924934455135187330"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 13.0,
+            "ci95": [
+              2.0,
+              24.0
+            ],
+            "seed": "7698111041640804817"
+          }
+        },
+        "indomain_delta_seed1": {
+          "composed_score": 232.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "val_loss": 0.897025,
+          "epochs": 27,
+          "ci_vs_p1_fixed": {
+            "diff": 19.0,
+            "ci95": [
+              9.0,
+              29.0
+            ],
+            "seed": "5805178764101148121"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 17.0,
+            "ci95": [
+              7.0,
+              28.0
+            ],
+            "seed": "14606052858868881962"
+          }
+        },
+        "indomain_v3_seed2": {
+          "composed_score": 226.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7048,
+          "val_loss": 0.557953,
+          "epochs": 21,
+          "ci_vs_p1_fixed": {
+            "diff": 13.0,
+            "ci95": [
+              3.0,
+              24.0
+            ],
+            "seed": "10491059922621160777"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 11.0,
+            "ci95": [
+              2.0,
+              20.0
+            ],
+            "seed": "10145170341313347311"
+          }
+        },
+        "indomain_delta_seed2": {
+          "composed_score": 232.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7047,
+          "val_loss": 0.854021,
+          "epochs": 22,
+          "ci_vs_p1_fixed": {
+            "diff": 19.0,
+            "ci95": [
+              8.0,
+              30.0
+            ],
+            "seed": "2168984173686117256"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 17.0,
+            "ci95": [
+              7.0,
+              28.0
+            ],
+            "seed": "3889742824347783517"
+          }
+        },
+        "oracle": {
+          "composed_score": 250.0,
+          "tier_counts": {
+            "50": 126,
+            "70": 84,
+            "100": 90
+          },
+          "realized_mean_retained_fraction": 0.7049,
+          "note": "Hungarian on true outcomes; upper bound",
+          "ci_vs_p1_fixed": {
+            "diff": 37.0,
+            "ci95": [
+              26.0,
+              48.0
+            ],
+            "seed": "17993732999963546508"
+          },
+          "ci_vs_p1_transductive_dev": {
+            "diff": 35.0,
+            "ci95": [
+              24.0,
+              46.0
+            ],
+            "seed": "1090270538841080766"
+          }
+        }
+      },
+      "random_control_exact_counts": {
+        "mean": 205.31,
+        "sd": 3.91,
+        "draws": 200,
+        "seed": "15877067551711188510"
+      },
+      "random_control_quota": {
+        "mean": 213.28,
+        "sd": 4.16,
+        "draws": 200,
+        "seed": "5942105621959311572"
+      },
+      "margin_auc": {
+        "p1_fixed": {
+          "50->70": {
+            "n_up": 27,
+            "n_down": 17,
+            "auc_vs_all": 0.6317,
+            "auc_among_flips": 0.4619
+          },
+          "70->100": {
+            "n_up": 42,
+            "n_down": 3,
+            "auc_vs_all": 0.6697,
+            "auc_among_flips": 0.4286
+          },
+          "50->100": {
+            "n_up": 53,
+            "n_down": 4,
+            "auc_vs_all": 0.653,
+            "auc_among_flips": 0.5849
+          }
+        },
+        "xbench_v3_seed0": {
+          "50->70": {
+            "n_up": 27,
+            "n_down": 17,
+            "auc_vs_all": 0.3833,
+            "auc_among_flips": 0.3747
+          },
+          "70->100": {
+            "n_up": 42,
+            "n_down": 3,
+            "auc_vs_all": 0.6748,
+            "auc_among_flips": 0.7698
+          },
+          "50->100": {
+            "n_up": 53,
+            "n_down": 4,
+            "auc_vs_all": 0.6611,
+            "auc_among_flips": 0.7736
+          }
+        },
+        "indomain_v3_seed0": {
+          "50->70": {
+            "n_up": 27,
+            "n_down": 17,
+            "auc_vs_all": 0.6642,
+            "auc_among_flips": 0.5294
+          },
+          "70->100": {
+            "n_up": 42,
+            "n_down": 3,
+            "auc_vs_all": 0.7328,
+            "auc_among_flips": 0.6349
+          },
+          "50->100": {
+            "n_up": 53,
+            "n_down": 4,
+            "auc_vs_all": 0.7419,
+            "auc_among_flips": 0.6179
+          }
+        },
+        "indomain_delta_seed0": {
+          "50->70": {
+            "n_up": 27,
+            "n_down": 17,
+            "auc_vs_all": 0.6015,
+            "auc_among_flips": 0.5708
+          },
+          "70->100": {
+            "n_up": 42,
+            "n_down": 3,
+            "auc_vs_all": 0.7301,
+            "auc_among_flips": 0.7937
+          },
+          "50->100": {
+            "n_up": 53,
+            "n_down": 4,
+            "auc_vs_all": 0.7042,
+            "auc_among_flips": 0.5896
+          }
+        }
+      },
+      "category_delta_v3_seed0_vs_p1": {
+        "Artistic Text Recognition": {
+          "v3_seed0": 13,
+          "p1": 13
+        },
+        "Digit String Recognition": {
+          "v3_seed0": 9,
+          "p1": 9
+        },
+        "Doc-oriented VQA": {
+          "v3_seed0": 47,
+          "p1": 37
+        },
+        "Handwriting Recognition": {
+          "v3_seed0": 7,
+          "p1": 7
+        },
+        "Handwritten Mathematical Expression Recognition": {
+          "v3_seed0": 12,
+          "p1": 12
+        },
+        "Irregular Text Recognition": {
+          "v3_seed0": 11,
+          "p1": 12
+        },
+        "Key Information Extraction": {
+          "v3_seed0": 53,
+          "p1": 45
+        },
+        "Non-Semantic Text Recognition": {
+          "v3_seed0": 15,
+          "p1": 15
+        },
+        "Regular Text Recognition": {
+          "v3_seed0": 13,
+          "p1": 13
+        },
+        "Scene Text-centric VQA": {
+          "v3_seed0": 49,
+          "p1": 50
+        }
+      }
+    }
+  ]
+}

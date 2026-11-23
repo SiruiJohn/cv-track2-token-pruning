@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "benchmark": "OCRBench",
+  "n": 1000,
+  "unit": "OCRBench score points (out of 1000)",
+  "numpy_version": "2.4.6",
+  "torch_version": "2.11.0+cu128",
+  "inputs": {
+    "head": {
+      "path": "models/budget_head.pt",
+      "sha256": "3a89a8ff08a84527265cb36076df03b4820bdf864921dbd78dfb06f7b8a2d598"
+    },
+    "features": [
+      {
+        "path": "features/ocrbench.jsonl",
+        "sha256": "a600098d432bd1e727099f552427207c1b7fdf1e37e40f65e89019efcb7175ba"
+      },
+      {
+        "path": "features/ocrbench.pt",
+        "sha256": "70f63798d21c6f5bffe954618d8daa1a216d9cbb03b8e2c542ab6fbaabc31bd2"
+      }
+    ],
+    "predictions": {
+      "50": {
+        "path": "eval_results/a800/a800_vz50_ocrbench/preds.jsonl",
+        "sha256": "bf9f7b0a132d67f1259a7e6dfcaf3e2c810af18d2a8ef0b85d67c98dfb34f5fc",
+        "verified_identity_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ],
+        "fixed_score": 665
+      },
+      "100": {
+        "path": "eval_results/a800/a800_vanilla_ocrbench/preds.jsonl",
+        "sha256": "1819b7a0a9a2eb52c962759037d7212a2535806b96a1c94dc6b3717e4d3b2897",
+        "verified_identity_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ],
+        "fixed_score": 807
+      },
+      "p1_visionzip": {
+        "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+        "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590",
+        "verified_identity_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ],
+        "fixed_score": 709
+      },
+      "p1_learned_v2": {
+        "path": "eval_results/a800/a800_learned70v2_ocrbench/preds.jsonl",
+        "sha256": "77b3d6ec436dff567b9a8e66bc67bbe4d3e24046261070994c7ae98a89d82417",
+        "verified_identity_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ],
+        "fixed_score": 655
+      },
+      "p1_learned_historical": {
+        "path": "eval_results/a800/a800_learned70_ocrbench/preds.jsonl",
+        "sha256": "866abfdabcb6e93e50928824d24680a3cc3218460da311967c638f2d7ff1a351",
+        "verified_identity_fields": [
+          "question_type"
+        ],
+        "fixed_score": 733
+      }
+    }
+  },
+  "routing": {
+    "protocol": "target-benchmark score quantiles (transductive offline routing)",
+    "feature_alignment": "native dataset order, verified contiguous feature indices and tensor shapes",
+    "quantiles": [
+      0.42,
+      0.7
+    ],
+    "quantile_method": "linear",
+    "thresholds": [
+      -1.9889179372787475,
+      0.0854015350341793
+    ],
+    "tier_rule": "50 at score <= low, 100 at score >= high, 70 otherwise",
+    "tier_counts": {
+      "100": 300,
+      "70": 280,
+      "50": 420
+    },
+    "nominal_mean_retention": 0.706,
+    "retained_token_counts": "unavailable in evaluated prediction logs"
+  },
+  "random_controls": {
+    "seed": 1234,
+    "draws": 200,
+    "rng": "NumPy PCG64",
+    "sd_ddof": 0,
+    "historical_iid": "independent item routes, tier counts matched in expectation",
+    "exact_tier_counts": "permutations of the realized routes, matching tier counts and nominal mean retention"
+  },
+  "paired_ci": "10000 paired percentile bootstrap draws on fixed routes; exploratory",
+  "routes": {
+    "path": "routes.jsonl",
+    "sha256": "6a21bc9ebf7b01408b0ab361f709590fd003a62815fcc7399d2a9902a08d1abc"
+  },
+  "results": {
+    "p1_visionzip": {
+      "score": 746,
+      "historical_iid": {
+        "mean": 719.495,
+        "sd": 6.101637075408533
+      },
+      "exact_tier_counts": {
+        "mean": 719.49,
+        "sd": 6.556668361294476
+      }
+    },
+    "p1_learned_v2": {
+      "score": 729,
+      "historical_iid": {
+        "mean": 704.635,
+        "sd": 6.884168431989444
+      },
+      "exact_tier_counts": {
+        "mean": 704.285,
+        "sd": 6.584358359020262
+      },
+      "vs_p1_visionzip": {
+        "diff": -17.0,
+        "ci95": [
+          -28.0,
+          -6.0
+        ],
+        "seed": "3585920798688345468"
+      }
+    },
+    "p1_learned_historical": {
+      "score": 766,
+      "historical_iid": {
+        "mean": 726.16,
+        "sd": 7.715205765240483
+      },
+      "exact_tier_counts": {
+        "mean": 725.69,
+        "sd": 7.585769572034206
+      },
+      "vs_p1_visionzip": {
+        "diff": 20.0,
+        "ci95": [
+          6.0,
+          34.0
+        ],
+        "seed": "1008278507735383991"
+      }
+    }
+  }
+}

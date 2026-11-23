@@ -1,0 +1,29 @@
+{
+ "task": "mme",
+ "model": "vanilla",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "sdpa",
+ "max_pixels": 589824,
+ "n": 20,
+ "latency_s": {
+  "mean": 0.6624035449989606,
+  "median": 0.5637673999881372
+ },
+ "peak_gib": 8.470190525054932,
+ "mme_perception": 0.0,
+ "mme_cognition": 0.0,
+ "mme_total": 0.0,
+ "per_category": {
+  "code_reasoning": 0.0,
+  "artwork": 0.0,
+  "celebrity": 0.0,
+  "text_translation": 0.0,
+  "color": 0.0,
+  "commonsense_reasoning": 0.0,
+  "OCR": 0.0,
+  "landmark": 0.0,
+  "scene": 0.0,
+  "posters": 0.0
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "final_score_of_1000": 707,
+ "per_category": {
+  "Regular Text Recognition": 46,
+  "Irregular Text Recognition": 43,
+  "Artistic Text Recognition": 43,
+  "Handwriting Recognition": 27,
+  "Digit String Recognition": 28,
+  "Non-Semantic Text Recognition": 41,
+  "Scene Text-centric VQA": 173,
+  "Doc-oriented VQA": 127,
+  "Key Information Extraction": 129,
+  "Handwritten Mathematical Expression Recognition": 50
+ },
+ "recovery": "null",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "n": 1000,
+ "latency_s_mean": 1.2936995541969774,
+ "peak_gib": 11.532551765441895
+}

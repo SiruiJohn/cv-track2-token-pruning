@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "protocol": {
+    "question": "does in-domain gain supervision beat the fixed-threshold P1 baseline on held-out ChartQA-train items?",
+    "corpus": "HuggingFaceM4/ChartQA official train split; dev = 1,000 items supervise the heads, eval = 800 held-out items never used for training or selection; the 2,500-item benchmark test set is untouched",
+    "outcomes": "relaxed_overall at attention VisionZip 50/70% and vanilla, max_pixels 1048576, min_pixels 3136 (matches benchmark protocol)",
+    "features": "extract_features.py at min_pixels 262144 (matches P1 feature protocol)",
+    "quota": {
+      "50": 336,
+      "70": 224,
+      "100": 240
+    },
+    "models": {
+      "indomain_v3": "3-output P(correct|tier), BCE; Linear(4104,256)-ReLU-Dropout-Linear(256,3)",
+      "indomain_delta": "direct-delta: two 3-way softmaxes over (down,stay,up) for 50->70 and 70->100; route values [0, m1, m1+m2] where m = P(up) - P(down)"
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "headline_seed": 0,
+    "disclosure": "early stopping on a 100-item dev split (rng 0); no seed or model selected on eval rows; all CIs exploratory and unadjusted for multiplicity",
+    "random_control": "200 exact-count permutations, seed = SHA-256 '1234:gain_indomain_chartqa'",
+    "xbench_reuse": "ckpt_chartqa_seed0 from eval_results/gain_head with reconstructed pool normalization; verified by reproducing the frozen 77.04 route",
+    "numpy_version": "2.4.6",
+    "torch_version": "2.11.0+cu128"
+  },
+  "inputs": [
+    {
+      "path": "eval_results/chartqa_dev/vz50/preds.jsonl",
+      "sha256": "ef73eccfcf99b6c7f76b4f5ebedbd7a37c053c2a669bbbb5312ff47c12227bc2"
+    },
+    {
+      "path": "eval_results/chartqa_dev/vz70/preds.jsonl",
+      "sha256": "bb8e534c47b958325cd5df08c5f69a746cf325e962c182a386a4345a3e68089d"
+    },
+    {
+      "path": "eval_results/chartqa_dev/vanilla/preds.jsonl",
+      "sha256": "380327ba95983a20c272621e3430c4b650e45e0b24561b8dd412a4325b0d0da3"
+    },
+    {
+      "path": "eval_results/chartqa_dev/manifest.json",
+      "sha256": "d64b60dfef40bab595fac9fce39d4231d5847e5394a4f7d0a7093548aa571198"
+    }
+  ],
+  "routes": {
+    "path": "routes_eval.jsonl",
+    "sha256": "ad322e4b59ef20f31b2140dbbdb8713554fa738c160976d0f9fd1637beec28c0"
+  },
+  "methods": {
+    "p1_fixed": {
+      "composed_score": 80.12,
+      "tier_counts": {
+        "50": 300,
+        "70": 270,
+        "100": 230
+      },
+      "realized_mean_retained_fraction": 0.711,
+      "thresholds_applied": [
+        -0.725853,
+        1.212287
+      ],
+      "source": "Smart-Val holdout calibration"
+    },
+    "nvis_fixed": {
+      "composed_score": 83.88,
+      "tier_counts": {
+        "50": 60,
+        "70": 8,
+        "100": 732
+      },
+      "realized_mean_retained_fraction": 0.9593,
+      "thresholds_applied": [
+        402.28,
+        580.0
+      ],
+      "ci_vs_p1_fixed": {
+        "diff": 3.75,
+        "ci95": [
+          1.5,
+          6.0
+        ],
+        "seed": "9205528358334393740"
+      }
+    },
+    "p1_transductive": {
+      "composed_score": 80.38,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7058,
+      "thresholds_on_target": [
+        -0.470453,
+        1.162368
+      ],
+      "ci_vs_p1_fixed": {
+        "diff": 0.25,
+        "ci95": [
+          -0.25,
+          0.75
+        ],
+        "seed": "12710681119850293601"
+      }
+    },
+    "xbench_v3_seed0": {
+      "composed_score": 80.25,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7058,
+      "note": "gain_head ckpt_chartqa_seed0 (OCR+MME supervision), reused normalization verified",
+      "ci_vs_p1_fixed": {
+        "diff": 0.12,
+        "ci95": [
+          -1.62,
+          1.88
+        ],
+        "seed": "12571794877653413444"
+      }
+    },
+    "indomain_v3_seed0": {
+      "composed_score": 82.0,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7058,
+      "val_loss": 0.455584,
+      "epochs": 23,
+      "ci_vs_p1_fixed": {
+        "diff": 1.88,
+        "ci95": [
+          0.0,
+          3.75
+        ],
+        "seed": "6376630526482127069"
+      }
+    },
+    "indomain_v3_seed1": {
+      "composed_score": 81.5,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7059,
+      "val_loss": 0.485548,
+      "epochs": 23,
+      "ci_vs_p1_fixed": {
+        "diff": 1.38,
+        "ci95": [
+          -0.5,
+          3.25
+        ],
+        "seed": "1749197076752970383"
+      }
+    },
+    "indomain_v3_seed2": {
+      "composed_score": 80.25,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7058,
+      "val_loss": 0.447928,
+      "epochs": 22,
+      "ci_vs_p1_fixed": {
+        "diff": 0.12,
+        "ci95": [
+          -1.75,
+          2.0
+        ],
+        "seed": "10526210696230643839"
+      }
+    },
+    "indomain_delta_seed0": {
+      "composed_score": 81.75,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7059,
+      "val_loss": 1.219194,
+      "epochs": 23,
+      "ci_vs_p1_fixed": {
+        "diff": 1.62,
+        "ci95": [
+          -0.25,
+          3.38
+        ],
+        "seed": "12408716974361738799"
+      }
+    },
+    "indomain_delta_seed1": {
+      "composed_score": 81.88,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7059,
+      "val_loss": 1.231122,
+      "epochs": 21,
+      "ci_vs_p1_fixed": {
+        "diff": 1.75,
+        "ci95": [
+          0.0,
+          3.5
+        ],
+        "seed": "16435478023153960668"
+      }
+    },
+    "indomain_delta_seed2": {
+      "composed_score": 81.0,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7058,
+      "val_loss": 1.171964,
+      "epochs": 24,
+      "ci_vs_p1_fixed": {
+        "diff": 0.88,
+        "ci95": [
+          -1.12,
+          2.88
+        ],
+        "seed": "9294699427629939823"
+      }
+    },
+    "oracle": {
+      "composed_score": 88.5,
+      "tier_counts": {
+        "50": 336,
+        "70": 224,
+        "100": 240
+      },
+      "realized_mean_retained_fraction": 0.7057,
+      "note": "Hungarian on true outcomes; upper bound",
+      "ci_vs_p1_fixed": {
+        "diff": 8.38,
+        "ci95": [
+          6.5,
+          10.38
+        ],
+        "seed": "7762308316522208177"
+      }
+    }
+  },
+  "random_control_exact_counts": {
+    "mean": 79.06,
+    "sd": 0.72,
+    "draws": 200,
+    "seed": "5261466389072267708"
+  },
+  "margin_auc": {
+    "p1_fixed": {
+      "50->70": {
+        "n_up": 49,
+        "n_down": 20,
+        "auc_vs_all": 0.5645,
+        "auc_among_flips": 0.502
+      },
+      "70->100": {
+        "n_up": 76,
+        "n_down": 12,
+        "auc_vs_all": 0.6514,
+        "auc_among_flips": 0.5164
+      },
+      "50->100": {
+        "n_up": 107,
+        "n_down": 14,
+        "auc_vs_all": 0.6253,
+        "auc_among_flips": 0.5601
+      }
+    },
+    "xbench_v3_seed0": {
+      "50->70": {
+        "n_up": 49,
+        "n_down": 20,
+        "auc_vs_all": 0.5663,
+        "auc_among_flips": 0.4194
+      },
+      "70->100": {
+        "n_up": 76,
+        "n_down": 12,
+        "auc_vs_all": 0.5313,
+        "auc_among_flips": 0.7094
+      },
+      "50->100": {
+        "n_up": 107,
+        "n_down": 14,
+        "auc_vs_all": 0.6129,
+        "auc_among_flips": 0.5521
+      }
+    },
+    "indomain_v3_seed0": {
+      "50->70": {
+        "n_up": 49,
+        "n_down": 20,
+        "auc_vs_all": 0.579,
+        "auc_among_flips": 0.4459
+      },
+      "70->100": {
+        "n_up": 76,
+        "n_down": 12,
+        "auc_vs_all": 0.6199,
+        "auc_among_flips": 0.5373
+      },
+      "50->100": {
+        "n_up": 107,
+        "n_down": 14,
+        "auc_vs_all": 0.6558,
+        "auc_among_flips": 0.5394
+      }
+    },
+    "indomain_delta_seed0": {
+      "50->70": {
+        "n_up": 49,
+        "n_down": 20,
+        "auc_vs_all": 0.6613,
+        "auc_among_flips": 0.5235
+      },
+      "70->100": {
+        "n_up": 76,
+        "n_down": 12,
+        "auc_vs_all": 0.6778,
+        "auc_among_flips": 0.58
+      },
+      "50->100": {
+        "n_up": 107,
+        "n_down": 14,
+        "auc_vs_all": 0.6602,
+        "auc_among_flips": 0.5708
+      }
+    }
+  },
+  "delta_class_counts": {
+    "50->70": {
+      "down": 28,
+      "stay": 908,
+      "up": 64
+    },
+    "70->100": {
+      "down": 15,
+      "stay": 875,
+      "up": 110
+    }
+  }
+}

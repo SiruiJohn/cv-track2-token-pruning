@@ -1,0 +1,775 @@
+{
+  "schema_version": 2,
+  "protocol": {
+    "interval": "paired percentile bootstrap 95%; exploratory, unadjusted for multiplicity",
+    "n_resamples": 10000,
+    "numpy_version": "2.4.6",
+    "rng": "NumPy PCG64",
+    "seed_rule": "first 8 bytes (big-endian) of SHA-256 of UTF-8 '1234:<comparison>'",
+    "mme_aggregation": "sum two-decimal category means of 50 * correct + 100 * both_correct"
+  },
+  "comparisons": [
+    {
+      "comparison": "ocrbench_vz70_vs_rand70",
+      "benchmark": "ocrbench",
+      "a": "a800_vz70_ocrbench",
+      "b": "a800_b2rand70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+          "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590"
+        },
+        {
+          "path": "eval_results/a800/a800_b2rand70_ocrbench/preds.jsonl",
+          "sha256": "d3e4bcdd927b2de34b16a79b5eb959f8d81f04d78058d57c73559f5af53ae541"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 709.0,
+      "score_b": 664.0,
+      "diff": 45.0,
+      "ci95": [
+        25.0,
+        64.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "5620665704646202194"
+    },
+    {
+      "comparison": "chartqa_vz70_vs_rand70",
+      "benchmark": "chartqa",
+      "a": "a800_chartqa_vz70",
+      "b": "a800_chartqa_b2rand70",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_chartqa_vz70/preds.jsonl",
+          "sha256": "35b5613414a5011e06a5589f7bb66afb3ae86b24c56f36751daa89a50fcb9c35"
+        },
+        {
+          "path": "eval_results/a800/a800_chartqa_b2rand70/preds.jsonl",
+          "sha256": "e51e6ef655a3668f38f41091c8811fb858debd530386fc058be74c90c4e3a0da"
+        }
+      ],
+      "n": 2500,
+      "unit": "ChartQA percentage points",
+      "score_a": 74.36,
+      "score_b": 71.52,
+      "diff": 2.84,
+      "ci95": [
+        1.56,
+        4.12
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "split"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "3874411713199025209"
+    },
+    {
+      "comparison": "mme_vz70_vs_rand70",
+      "benchmark": "mme",
+      "a": "a800_mme_vz70",
+      "b": "a800_mme_b2rand70",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_mme_vz70/preds.jsonl",
+          "sha256": "9e04bc8befa3e45a7ad082dacc5e377208ce8607ad8162167674f1b2dbc1ab5e"
+        },
+        {
+          "path": "eval_results/a800/a800_mme_b2rand70/preds.jsonl",
+          "sha256": "4aaffb65a7c74bca51c3ae9c04208aaa8ffe4e779a752a5161e6929c47606cc4"
+        }
+      ],
+      "n": 1187,
+      "unit": "MME official score points",
+      "score_a": 1997.75,
+      "score_b": 1976.03,
+      "diff": 21.72,
+      "ci95": [
+        -32.45,
+        78.05
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "idx metadata checked, then (category, question_id) pairs aligned",
+        "verified_fields": [
+          "category",
+          "question_id",
+          "key"
+        ]
+      },
+      "resampling_unit": "question pair stratified by category",
+      "seed": "10303713336411233224"
+    },
+    {
+      "comparison": "ocrbench_learned70_vs_vz70",
+      "benchmark": "ocrbench",
+      "a": "a800_learned70_ocrbench",
+      "b": "a800_vz70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_learned70_ocrbench/preds.jsonl",
+          "sha256": "866abfdabcb6e93e50928824d24680a3cc3218460da311967c638f2d7ff1a351"
+        },
+        {
+          "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+          "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 733.0,
+      "score_b": 709.0,
+      "diff": 24.0,
+      "ci95": [
+        -4.0,
+        53.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared dataset order and idx; historical learned log lacks answer and source fields",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "386282061797912172"
+    },
+    {
+      "comparison": "chartqa_learned70_vs_vz70",
+      "benchmark": "chartqa",
+      "a": "a800_chartqa_learned70",
+      "b": "a800_chartqa_vz70",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_chartqa_learned70/preds.jsonl",
+          "sha256": "e23b8ac4a8311f045bde92dacfb11295db724d6949d030cce311942562bf54b3"
+        },
+        {
+          "path": "eval_results/a800/a800_chartqa_vz70/preds.jsonl",
+          "sha256": "35b5613414a5011e06a5589f7bb66afb3ae86b24c56f36751daa89a50fcb9c35"
+        }
+      ],
+      "n": 2500,
+      "unit": "ChartQA percentage points",
+      "score_a": 74.88,
+      "score_b": 74.36,
+      "diff": 0.52,
+      "ci95": [
+        -0.76,
+        1.8
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "split"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "11058945281807063921"
+    },
+    {
+      "comparison": "mme_learned70_vs_vz70",
+      "benchmark": "mme",
+      "a": "a800_mme_learned70",
+      "b": "a800_mme_vz70",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_mme_learned70/preds.jsonl",
+          "sha256": "e44f018eaf4073db577ccaa02a3876d5c2f2fcfad8391170c2ebdfb30bb11f8f"
+        },
+        {
+          "path": "eval_results/a800/a800_mme_vz70/preds.jsonl",
+          "sha256": "9e04bc8befa3e45a7ad082dacc5e377208ce8607ad8162167674f1b2dbc1ab5e"
+        }
+      ],
+      "n": 1187,
+      "unit": "MME official score points",
+      "score_a": 1981.89,
+      "score_b": 1997.75,
+      "diff": -15.86,
+      "ci95": [
+        -72.36,
+        38.52
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "idx metadata checked, then (category, question_id) pairs aligned",
+        "verified_fields": [
+          "category",
+          "question_id",
+          "key"
+        ]
+      },
+      "resampling_unit": "question pair stratified by category",
+      "seed": "9789559821077292279"
+    },
+    {
+      "comparison": "ocrbench_learned70v2_vs_vz70",
+      "benchmark": "ocrbench",
+      "a": "a800_learned70v2_ocrbench",
+      "b": "a800_vz70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_learned70v2_ocrbench/preds.jsonl",
+          "sha256": "77b3d6ec436dff567b9a8e66bc67bbe4d3e24046261070994c7ae98a89d82417"
+        },
+        {
+          "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+          "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 655.0,
+      "score_b": 709.0,
+      "diff": -54.0,
+      "ci95": [
+        -75.0,
+        -34.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "7429691266081683241"
+    },
+    {
+      "comparison": "ocrbench_learned70v2_vs_rand70",
+      "benchmark": "ocrbench",
+      "a": "a800_learned70v2_ocrbench",
+      "b": "a800_b2rand70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_learned70v2_ocrbench/preds.jsonl",
+          "sha256": "77b3d6ec436dff567b9a8e66bc67bbe4d3e24046261070994c7ae98a89d82417"
+        },
+        {
+          "path": "eval_results/a800/a800_b2rand70_ocrbench/preds.jsonl",
+          "sha256": "d3e4bcdd927b2de34b16a79b5eb959f8d81f04d78058d57c73559f5af53ae541"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 655.0,
+      "score_b": 664.0,
+      "diff": -9.0,
+      "ci95": [
+        -32.0,
+        14.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "10825346501812280841"
+    },
+    {
+      "comparison": "ocrbench_learned50v2_vs_vz50",
+      "benchmark": "ocrbench",
+      "a": "a800_learned50v2_ocrbench",
+      "b": "a800_vz50_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_learned50v2_ocrbench/preds.jsonl",
+          "sha256": "b97646b7e91321ed7ce3148d00c05e22ba861c88c29847bf4eb7f6948fd11182"
+        },
+        {
+          "path": "eval_results/a800/a800_vz50_ocrbench/preds.jsonl",
+          "sha256": "bf9f7b0a132d67f1259a7e6dfcaf3e2c810af18d2a8ef0b85d67c98dfb34f5fc"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 597.0,
+      "score_b": 665.0,
+      "diff": -68.0,
+      "ci95": [
+        -94.0,
+        -42.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "2026670568739737938"
+    },
+    {
+      "comparison": "ocrbench_vz50_vs_rand50",
+      "benchmark": "ocrbench",
+      "a": "a800_vz50_ocrbench",
+      "b": "a800_b2rand50_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_vz50_ocrbench/preds.jsonl",
+          "sha256": "bf9f7b0a132d67f1259a7e6dfcaf3e2c810af18d2a8ef0b85d67c98dfb34f5fc"
+        },
+        {
+          "path": "eval_results/a800/a800_b2rand50_ocrbench/preds.jsonl",
+          "sha256": "34bf2d99991d2bf9f676704df00ad6b6bf5ae03fc4fa55646cf71d262b804d1e"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 665.0,
+      "score_b": 615.0,
+      "diff": 50.0,
+      "ci95": [
+        24.0,
+        76.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "15141577277153677809"
+    },
+    {
+      "comparison": "ocrbench_rand50_vs_rand70",
+      "benchmark": "ocrbench",
+      "a": "a800_b2rand50_ocrbench",
+      "b": "a800_b2rand70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_b2rand50_ocrbench/preds.jsonl",
+          "sha256": "34bf2d99991d2bf9f676704df00ad6b6bf5ae03fc4fa55646cf71d262b804d1e"
+        },
+        {
+          "path": "eval_results/a800/a800_b2rand70_ocrbench/preds.jsonl",
+          "sha256": "d3e4bcdd927b2de34b16a79b5eb959f8d81f04d78058d57c73559f5af53ae541"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 615.0,
+      "score_b": 664.0,
+      "diff": -49.0,
+      "ci95": [
+        -73.0,
+        -24.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "12466315720640466878"
+    },
+    {
+      "comparison": "ocrbench_learned50v2_vs_rand50",
+      "benchmark": "ocrbench",
+      "a": "a800_learned50v2_ocrbench",
+      "b": "a800_b2rand50_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/a800/a800_learned50v2_ocrbench/preds.jsonl",
+          "sha256": "b97646b7e91321ed7ce3148d00c05e22ba861c88c29847bf4eb7f6948fd11182"
+        },
+        {
+          "path": "eval_results/a800/a800_b2rand50_ocrbench/preds.jsonl",
+          "sha256": "34bf2d99991d2bf9f676704df00ad6b6bf5ae03fc4fa55646cf71d262b804d1e"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 597.0,
+      "score_b": 615.0,
+      "diff": -18.0,
+      "ci95": [
+        -45.0,
+        9.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "2254749053963974811"
+    },
+    {
+      "comparison": "r1_null50_vs_uniform50(vz50)",
+      "benchmark": "r1",
+      "a": "null50_ocrbench",
+      "b": "a800_vz50_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/r1_e2e/null50_ocrbench/preds.jsonl",
+          "sha256": "9e2b27e8172494bd2c149eb3f080974f3e1547a3d1d2aa11034bb20c799a8cd1"
+        },
+        {
+          "path": "eval_results/a800/a800_vz50_ocrbench/preds.jsonl",
+          "sha256": "bf9f7b0a132d67f1259a7e6dfcaf3e2c810af18d2a8ef0b85d67c98dfb34f5fc"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 659.0,
+      "score_b": 665.0,
+      "diff": -6.0,
+      "ci95": null,
+      "status": "descriptive_only",
+      "alignment": {
+        "rule": "idx and category order checked across runners; identity unconfirmed",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "reason": "R1 logs lack common item IDs, questions and reference answers; category order alone cannot establish cross-runner identity."
+    },
+    {
+      "comparison": "r1_r1b25_50_vs_null50",
+      "benchmark": "r1",
+      "a": "r1b25_ocrbench",
+      "b": "null50_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/r1_e2e/r1b25_ocrbench/preds.jsonl",
+          "sha256": "f6be436fa6a6ab3cec6256a7168f9f0015caa8910c9514589533115c4110bbba"
+        },
+        {
+          "path": "eval_results/r1_e2e/null50_ocrbench/preds.jsonl",
+          "sha256": "9e2b27e8172494bd2c149eb3f080974f3e1547a3d1d2aa11034bb20c799a8cd1"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 662.0,
+      "score_b": 659.0,
+      "diff": 3.0,
+      "ci95": [
+        -7.0,
+        13.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "6240983737330247409"
+    },
+    {
+      "comparison": "r1_r1b50_50_vs_null50",
+      "benchmark": "r1",
+      "a": "r1b50_ocrbench",
+      "b": "null50_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/r1_e2e/r1b50_ocrbench/preds.jsonl",
+          "sha256": "c5c32f825024a15852f1815a393ff10d5c056c88fcaf8b928f034860971aa883"
+        },
+        {
+          "path": "eval_results/r1_e2e/null50_ocrbench/preds.jsonl",
+          "sha256": "9e2b27e8172494bd2c149eb3f080974f3e1547a3d1d2aa11034bb20c799a8cd1"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 656.0,
+      "score_b": 659.0,
+      "diff": -3.0,
+      "ci95": [
+        -19.0,
+        13.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "1189667281992387373"
+    },
+    {
+      "comparison": "r1_null70_vs_vz70",
+      "benchmark": "r1",
+      "a": "null70_ocrbench",
+      "b": "a800_vz70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/r1_e2e/null70_ocrbench/preds.jsonl",
+          "sha256": "5d0d97cb7f5a75f2b3dce9e12572606cc01234a81c830ebb0f0fb5ac4cc65648"
+        },
+        {
+          "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+          "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 707.0,
+      "score_b": 709.0,
+      "diff": -2.0,
+      "ci95": null,
+      "status": "descriptive_only",
+      "alignment": {
+        "rule": "idx and category order checked across runners; identity unconfirmed",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "reason": "R1 logs lack common item IDs, questions and reference answers; category order alone cannot establish cross-runner identity."
+    },
+    {
+      "comparison": "r1_r1b70_vs_null70",
+      "benchmark": "r1",
+      "a": "r1b70_ocrbench",
+      "b": "null70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/r1_e2e/r1b70_ocrbench/preds.jsonl",
+          "sha256": "000187f1c14a59bc4561339398523945b20540d2ae72429f63b803311eeeb0c1"
+        },
+        {
+          "path": "eval_results/r1_e2e/null70_ocrbench/preds.jsonl",
+          "sha256": "5d0d97cb7f5a75f2b3dce9e12572606cc01234a81c830ebb0f0fb5ac4cc65648"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 686.0,
+      "score_b": 707.0,
+      "diff": -21.0,
+      "ci95": [
+        -38.0,
+        -4.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared runner and idx; metadata fields checked below",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "2224240177193630238"
+    },
+    {
+      "comparison": "r1_r1b70_vs_vz70",
+      "benchmark": "r1",
+      "a": "r1b70_ocrbench",
+      "b": "a800_vz70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/r1_e2e/r1b70_ocrbench/preds.jsonl",
+          "sha256": "000187f1c14a59bc4561339398523945b20540d2ae72429f63b803311eeeb0c1"
+        },
+        {
+          "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+          "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 686.0,
+      "score_b": 709.0,
+      "diff": -23.0,
+      "ci95": null,
+      "status": "descriptive_only",
+      "alignment": {
+        "rule": "idx and category order checked across runners; identity unconfirmed",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "reason": "R1 logs lack common item IDs, questions and reference answers; category order alone cannot establish cross-runner identity."
+    },
+    {
+      "comparison": "methodA_a05_vs_attention768",
+      "benchmark": "method_a",
+      "a": "methodA_a05",
+      "b": "visionzip70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/methodA_a05/preds.jsonl",
+          "sha256": "926e54bc571b38154e1a7e4f2eefe0f3436f940f2198570b63b94e3031e6bff4"
+        },
+        {
+          "path": "eval_results/visionzip70_ocrbench/preds.jsonl",
+          "sha256": "65fb3eac5c7f287937fea383306737817a4cb9d04eae3a3c1df512efef819485"
+        }
+      ],
+      "n": 300,
+      "unit": "OCRBench subset score points (out of 300)",
+      "score_a": 202.0,
+      "score_b": 203.0,
+      "diff": -1.0,
+      "ci95": [
+        -9.0,
+        7.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "range(300) mapped to round(i * 1000 / 300) from eval_ocrbench.py",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "82006264213721639"
+    },
+    {
+      "comparison": "methodA_a10_vs_attention768",
+      "benchmark": "method_a",
+      "a": "methodA_a10",
+      "b": "visionzip70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/methodA_a10/preds.jsonl",
+          "sha256": "c8c626d48dd480362cf6b188f7b82ff9d0dcdaeb6577825069b6cf7d3c431447"
+        },
+        {
+          "path": "eval_results/visionzip70_ocrbench/preds.jsonl",
+          "sha256": "65fb3eac5c7f287937fea383306737817a4cb9d04eae3a3c1df512efef819485"
+        }
+      ],
+      "n": 300,
+      "unit": "OCRBench subset score points (out of 300)",
+      "score_a": 199.0,
+      "score_b": 203.0,
+      "diff": -4.0,
+      "ci95": [
+        -12.0,
+        4.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "range(300) mapped to round(i * 1000 / 300) from eval_ocrbench.py",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "4105872943148543494"
+    },
+    {
+      "comparison": "methodA_a20_vs_attention768",
+      "benchmark": "method_a",
+      "a": "methodA_a20",
+      "b": "visionzip70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/methodA_a20/preds.jsonl",
+          "sha256": "7038ad210361a5b5ae7a03ec8ca2b687f5fd111580e43c1911d88537afe031fa"
+        },
+        {
+          "path": "eval_results/visionzip70_ocrbench/preds.jsonl",
+          "sha256": "65fb3eac5c7f287937fea383306737817a4cb9d04eae3a3c1df512efef819485"
+        }
+      ],
+      "n": 300,
+      "unit": "OCRBench subset score points (out of 300)",
+      "score_a": 197.0,
+      "score_b": 203.0,
+      "diff": -6.0,
+      "ci95": [
+        -16.0,
+        4.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "range(300) mapped to round(i * 1000 / 300) from eval_ocrbench.py",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "2281301211782816031"
+    },
+    {
+      "comparison": "methodA_purerel_vs_random768",
+      "benchmark": "method_a",
+      "a": "methodA_rel",
+      "b": "b2random70_ocrbench",
+      "inputs": [
+        {
+          "path": "eval_results/methodA_rel/preds.jsonl",
+          "sha256": "fbb76a9cdf98cb5b32adab6be5d8f0cec4ea6b24a00cdb7a9ce509d3eec09c22"
+        },
+        {
+          "path": "eval_results/b2random70_ocrbench/preds.jsonl",
+          "sha256": "3ab579cb286ef65835bc09b97601cbc458fed349c576e74a2b5345624f4cb181"
+        }
+      ],
+      "n": 300,
+      "unit": "OCRBench subset score points (out of 300)",
+      "score_a": 185.0,
+      "score_b": 192.0,
+      "diff": -7.0,
+      "ci95": [
+        -20.0,
+        5.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "range(300) mapped to round(i * 1000 / 300) from eval_ocrbench.py",
+        "verified_fields": [
+          "question_type",
+          "dataset",
+          "ground_truth"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "12955558675712986937"
+    }
+  ]
+}
