@@ -1,0 +1,45 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:09<00:09,  9.26s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.11s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.58s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.48, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[100/2500] last100_mean=0.37s peak=9.71GiB
+[200/2500] last100_mean=0.26s peak=9.71GiB
+[300/2500] last100_mean=0.46s peak=9.71GiB
+[400/2500] last100_mean=0.48s peak=9.71GiB
+[500/2500] last100_mean=0.42s peak=11.34GiB
+[600/2500] last100_mean=0.37s peak=11.34GiB
+[700/2500] last100_mean=0.45s peak=11.34GiB
+[800/2500] last100_mean=0.47s peak=11.34GiB
+[900/2500] last100_mean=0.46s peak=11.34GiB
+[1000/2500] last100_mean=0.46s peak=11.34GiB
+[1100/2500] last100_mean=0.45s peak=11.34GiB
+[1200/2500] last100_mean=0.45s peak=11.34GiB
+[1300/2500] last100_mean=0.44s peak=11.34GiB
+[1400/2500] last100_mean=0.48s peak=11.34GiB
+[1500/2500] last100_mean=0.56s peak=11.45GiB
+[1600/2500] last100_mean=0.54s peak=11.45GiB
+[1700/2500] last100_mean=0.54s peak=11.45GiB
+[1800/2500] last100_mean=0.55s peak=11.53GiB
+[1900/2500] last100_mean=0.56s peak=11.53GiB
+[2000/2500] last100_mean=0.53s peak=11.53GiB
+[2100/2500] last100_mean=0.56s peak=11.53GiB
+[2200/2500] last100_mean=0.54s peak=11.53GiB
+[2300/2500] last100_mean=0.53s peak=11.53GiB
+[2400/2500] last100_mean=0.54s peak=11.53GiB
+[2500/2500] last100_mean=0.53s peak=11.53GiB
+{
+ "task": "chartqa",
+ "model": "vanilla",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "max_pixels": 1048576,
+ "n": 2500,
+ "latency_s": {
+  "mean": 0.48016339905036004,
+  "median": 0.48317729300106294
+ },
+ "peak_gib": 11.527728080749512,
+ "relaxed_overall_pct": 83.48,
+ "relaxed_human_pct": 72.32,
+ "relaxed_augmented_pct": 94.64
+}

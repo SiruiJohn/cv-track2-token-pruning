@@ -1,0 +1,50 @@
+{
+ "ocrbench": {
+  "run_min_pixels": 262144,
+  "resolution_arm_min_pixels": 3136,
+  "n_items": 1000,
+  "mean_tokens_full": 611.82,
+  "vz70_mean_kept": 427.5,
+  "vz50_mean_kept": 305.14,
+  "cap70": 923462,
+  "cap70_mean_tokens": 427.46,
+  "cap50": 529983,
+  "cap50_mean_tokens": 304.8,
+  "cap50_floor_bound": false,
+  "mean_tokens_2m": 759.09,
+  "mean_tokens_4m": 950.93,
+  "mean_pixels": 1017574.0
+ },
+ "mme": {
+  "run_min_pixels": 3136,
+  "resolution_arm_min_pixels": 3136,
+  "n_items": 2374,
+  "mean_tokens_full": 692.14,
+  "vz70_mean_kept": 483.68,
+  "vz50_mean_kept": 345.21,
+  "cap70": 567302,
+  "cap70_mean_tokens": 483.65,
+  "cap50": 339863,
+  "cap50_mean_tokens": 344.79,
+  "cap50_floor_bound": false,
+  "mean_tokens_2m": 931.63,
+  "mean_tokens_4m": 1268.16,
+  "mean_pixels": 1881888.0
+ },
+ "chartqa": {
+  "run_min_pixels": 3136,
+  "resolution_arm_min_pixels": 3136,
+  "n_items": 2500,
+  "mean_tokens_full": 584.86,
+  "vz70_mean_kept": 409.08,
+  "vz50_mean_kept": 292.13,
+  "cap70": 363397,
+  "cap70_mean_tokens": 409.07,
+  "cap50": 253357,
+  "cap50_mean_tokens": 287.32,
+  "cap50_floor_bound": false,
+  "mean_tokens_2m": 587.23,
+  "mean_tokens_4m": 587.23,
+  "mean_pixels": 454992.0
+ }
+}

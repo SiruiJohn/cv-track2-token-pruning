@@ -1,0 +1,53 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.28s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.19s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.35s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.48, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using the latest cached version of the dataset since echo840/OCRBench couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/cv/data/hf_cache/datasets/echo840___ocr_bench/default/0.0.0/92a54bd1384387c178d5a07140a2d85e0a3d12e1 (last modified on Mon Nov 23 15:02:13 2026).
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[50/1000] running_score=47 last50_mean=0.44s peak=8.51GiB
+[100/1000] running_score=90 last50_mean=0.28s peak=8.51GiB
+[150/1000] running_score=135 last50_mean=0.40s peak=9.42GiB
+[200/1000] running_score=160 last50_mean=0.28s peak=9.42GiB
+[250/1000] running_score=188 last50_mean=0.79s peak=9.42GiB
+[300/1000] running_score=236 last50_mean=0.42s peak=9.42GiB
+[350/1000] running_score=277 last50_mean=1.23s peak=23.05GiB
+[400/1000] running_score=321 last50_mean=2.08s peak=23.05GiB
+[450/1000] running_score=365 last50_mean=1.31s peak=24.01GiB
+[500/1000] running_score=413 last50_mean=1.18s peak=24.01GiB
+[550/1000] running_score=454 last50_mean=3.43s peak=24.36GiB
+[600/1000] running_score=502 last50_mean=1.13s peak=24.36GiB
+[650/1000] running_score=535 last50_mean=3.22s peak=24.36GiB
+[700/1000] running_score=571 last50_mean=3.38s peak=24.47GiB
+[750/1000] running_score=616 last50_mean=2.24s peak=24.47GiB
+[800/1000] running_score=654 last50_mean=1.18s peak=24.47GiB
+[850/1000] running_score=701 last50_mean=0.74s peak=24.47GiB
+[900/1000] running_score=750 last50_mean=0.46s peak=24.47GiB
+[950/1000] running_score=776 last50_mean=1.64s peak=24.47GiB
+[1000/1000] running_score=803 last50_mean=1.67s peak=24.47GiB
+{
+ "model": "vanilla",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "max_pixels": 2097152,
+ "n": 1000,
+ "final_score_of_1000": 803,
+ "per_category": {
+  "Regular Text Recognition": 47,
+  "Irregular Text Recognition": 43,
+  "Artistic Text Recognition": 45,
+  "Handwriting Recognition": 25,
+  "Digit String Recognition": 28,
+  "Non-Semantic Text Recognition": 48,
+  "Scene Text-centric VQA": 177,
+  "Doc-oriented VQA": 158,
+  "Key Information Extraction": 179,
+  "Handwritten Mathematical Expression Recognition": 53
+ },
+ "latency_s": {
+  "mean": 1.375083767291013,
+  "median": 0.8795946120008011,
+  "p95": 4.100640179000038,
+  "max": 7.631623086999753
+ },
+ "peak_gib": 24.4714674949646
+}

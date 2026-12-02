@@ -1,0 +1,1621 @@
+{
+  "schema_version": 1,
+  "protocol": {
+    "latency": "per-item latency_s from the a800 tier run selected by the route; jsonl values are rounded to 0.01s. Sum is a batch-1 accounting identity, not a single process that switched tiers. No router forward, no feature extraction, no peak memory. Not the cap_round timing protocol.",
+    "latency_interval": "10,000 paired item resamples of the mean per-item difference; exploratory and unadjusted",
+    "token_cap_latency": "published overlapping OCRBench routes, clocks from a800_vz50/vz70/vanilla",
+    "mme_image_lock": "question_id is the image. Both questions receive the tier of the mean P1 logit under the published thresholds. Per-question routing can assign the two questions different tiers, which one image forward cannot implement.",
+    "chartqa_image": "chartqa_dev manifest identity_sha is unique per question, and the benchmark logs have no image id, so a chart-level split is not identifiable",
+    "disjoint": "OCRBench categories are permuted with numpy Generator seed 0 and dealt round-robin into 3 folds. Each item is eval in exactly one fold. Budget is the estimated retained-token sum of VisionZip-70 on that fold. P1 and n_vis use dev midrank percentiles. Delta heads are trained from scratch on that fold's dev items, with 10% of dev held for early stopping (Generator seed 1000+fold) and model seeds 0, 1, 2. Held-out correctness is not an input to routing.",
+    "not_done": "no new GPU generation; peak memory of a mixed-tier run is not defined by these logs"
+  },
+  "fixed_threshold_latency": {
+    "ocrbench": {
+      "clock": {
+        "50": {
+          "path": "eval_results/a800/a800_vz50_ocrbench/preds.jsonl",
+          "sha256": "bf9f7b0a132d67f1259a7e6dfcaf3e2c810af18d2a8ef0b85d67c98dfb34f5fc",
+          "jsonl_mean_s": 1.0666,
+          "summary_mean_unrounded_s": 1.0665
+        },
+        "70": {
+          "path": "eval_results/a800/a800_vz70_ocrbench/preds.jsonl",
+          "sha256": "e32e1e4bb62687f2018b954904cb75195c9f714bf3b41eb1b4fbbdaf5da0b590",
+          "jsonl_mean_s": 1.0589,
+          "summary_mean_unrounded_s": 1.0587
+        },
+        "100": {
+          "path": "eval_results/a800/a800_vanilla_ocrbench/preds.jsonl",
+          "sha256": "1819b7a0a9a2eb52c962759037d7212a2535806b96a1c94dc6b3717e4d3b2897",
+          "jsonl_mean_s": 0.9752,
+          "summary_mean_unrounded_s": 0.9754
+        }
+      },
+      "methods": {
+        "fixed_50": {
+          "n": 1000,
+          "tier_counts": {
+            "50": 1000,
+            "70": 0,
+            "100": 0
+          },
+          "mean_latency_s": 1.0666,
+          "total_latency_s": 1066.56,
+          "mean_minus_fixed70_s": 0.0077,
+          "ci95_mean_diff_s": [
+            -0.0226,
+            0.038
+          ],
+          "composed_score": 665,
+          "mean_new_tokens": 20.32
+        },
+        "fixed_70": {
+          "n": 1000,
+          "tier_counts": {
+            "50": 0,
+            "70": 1000,
+            "100": 0
+          },
+          "mean_latency_s": 1.0589,
+          "total_latency_s": 1058.91,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "composed_score": 709,
+          "mean_new_tokens": 20.32
+        },
+        "fixed_100": {
+          "n": 1000,
+          "tier_counts": {
+            "50": 0,
+            "70": 0,
+            "100": 1000
+          },
+          "mean_latency_s": 0.9752,
+          "total_latency_s": 975.24,
+          "mean_minus_fixed70_s": -0.0837,
+          "ci95_mean_diff_s": [
+            -0.1172,
+            -0.051
+          ],
+          "composed_score": 807,
+          "mean_new_tokens": 17.24
+        },
+        "p1": {
+          "n": 1000,
+          "tier_counts": {
+            "50": 587,
+            "70": 243,
+            "100": 170
+          },
+          "mean_latency_s": 1.0506,
+          "total_latency_s": 1050.58,
+          "mean_minus_fixed70_s": -0.0083,
+          "ci95_mean_diff_s": [
+            -0.0331,
+            0.0157
+          ],
+          "composed_score": 730,
+          "mean_new_tokens": 19.95
+        },
+        "p1_transductive": {
+          "n": 1000,
+          "tier_counts": {
+            "50": 420,
+            "70": 280,
+            "100": 300
+          },
+          "mean_latency_s": 1.0423,
+          "total_latency_s": 1042.33,
+          "mean_minus_fixed70_s": -0.0166,
+          "ci95_mean_diff_s": [
+            -0.0437,
+            0.0092
+          ],
+          "composed_score": 746,
+          "mean_new_tokens": 19.53
+        },
+        "s_mean": {
+          "n": 1000,
+          "tier_counts": {
+            "50": 653,
+            "70": 164,
+            "100": 183
+          },
+          "mean_latency_s": 1.078,
+          "total_latency_s": 1077.97,
+          "mean_minus_fixed70_s": 0.0191,
+          "ci95_mean_diff_s": [
+            -0.0097,
+            0.048
+          ],
+          "composed_score": 727,
+          "mean_new_tokens": 20.43
+        },
+        "n_vis": {
+          "n": 1000,
+          "tier_counts": {
+            "50": 597,
+            "70": 19,
+            "100": 384
+          },
+          "mean_latency_s": 1.0876,
+          "total_latency_s": 1087.64,
+          "mean_minus_fixed70_s": 0.0287,
+          "ci95_mean_diff_s": [
+            -0.0035,
+            0.0595
+          ],
+          "composed_score": 755,
+          "mean_new_tokens": 19.62
+        }
+      }
+    },
+    "chartqa": {
+      "clock": {
+        "50": {
+          "path": "eval_results/a800/a800_chartqa_vz50/preds.jsonl",
+          "sha256": "147ea25a1a700fac7a0d6b7fdd22208a2b600762718072e0375482c54517ee29",
+          "jsonl_mean_s": 0.4136,
+          "summary_mean_unrounded_s": 0.4137
+        },
+        "70": {
+          "path": "eval_results/a800/a800_chartqa_vz70/preds.jsonl",
+          "sha256": "35b5613414a5011e06a5589f7bb66afb3ae86b24c56f36751daa89a50fcb9c35",
+          "jsonl_mean_s": 0.4166,
+          "summary_mean_unrounded_s": 0.4167
+        },
+        "100": {
+          "path": "eval_results/a800/a800_chartqa_vanilla/preds.jsonl",
+          "sha256": "b135814924d733ba7b4cbee5f7e0f60057bfffcebc480c013c4d341b64b8c650",
+          "jsonl_mean_s": 0.4725,
+          "summary_mean_unrounded_s": 0.4725
+        }
+      },
+      "methods": {
+        "fixed_50": {
+          "n": 2500,
+          "tier_counts": {
+            "50": 2500,
+            "70": 0,
+            "100": 0
+          },
+          "mean_latency_s": 0.4136,
+          "total_latency_s": 1033.97,
+          "mean_minus_fixed70_s": -0.003,
+          "ci95_mean_diff_s": [
+            -0.0041,
+            -0.0019
+          ],
+          "composed_score": 1768
+        },
+        "fixed_70": {
+          "n": 2500,
+          "tier_counts": {
+            "50": 0,
+            "70": 2500,
+            "100": 0
+          },
+          "mean_latency_s": 0.4166,
+          "total_latency_s": 1041.45,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "composed_score": 1859
+        },
+        "fixed_100": {
+          "n": 2500,
+          "tier_counts": {
+            "50": 0,
+            "70": 0,
+            "100": 2500
+          },
+          "mean_latency_s": 0.4725,
+          "total_latency_s": 1181.31,
+          "mean_minus_fixed70_s": 0.0559,
+          "ci95_mean_diff_s": [
+            0.0536,
+            0.0582
+          ],
+          "composed_score": 2088
+        },
+        "p1": {
+          "n": 2500,
+          "tier_counts": {
+            "50": 837,
+            "70": 815,
+            "100": 848
+          },
+          "mean_latency_s": 0.4285,
+          "total_latency_s": 1071.25,
+          "mean_minus_fixed70_s": 0.0119,
+          "ci95_mean_diff_s": [
+            0.0104,
+            0.0134
+          ],
+          "composed_score": 77.72
+        },
+        "p1_transductive": {
+          "n": 2500,
+          "tier_counts": {
+            "50": 1050,
+            "70": 700,
+            "100": 750
+          },
+          "mean_latency_s": 0.4265,
+          "total_latency_s": 1066.18,
+          "mean_minus_fixed70_s": 0.0099,
+          "ci95_mean_diff_s": [
+            0.0084,
+            0.0113
+          ],
+          "composed_score": 76.96
+        },
+        "s_mean": {
+          "n": 2500,
+          "tier_counts": {
+            "50": 463,
+            "70": 868,
+            "100": 1169
+          },
+          "mean_latency_s": 0.4364,
+          "total_latency_s": 1090.99,
+          "mean_minus_fixed70_s": 0.0198,
+          "ci95_mean_diff_s": [
+            0.0181,
+            0.0215
+          ],
+          "composed_score": 77.96
+        },
+        "n_vis": {
+          "n": 2500,
+          "tier_counts": {
+            "50": 202,
+            "70": 86,
+            "100": 2212
+          },
+          "mean_latency_s": 0.4712,
+          "total_latency_s": 1177.92,
+          "mean_minus_fixed70_s": 0.0546,
+          "ci95_mean_diff_s": [
+            0.0523,
+            0.0569
+          ],
+          "composed_score": 81.48
+        }
+      }
+    },
+    "mme": {
+      "clock": {
+        "50": {
+          "path": "eval_results/a800/a800_mme_vz50/preds.jsonl",
+          "sha256": "93a42d91fa2f489d3f2401e5b86183e66acde685f3120893a09a252e49c03e51",
+          "jsonl_mean_s": 0.4348,
+          "summary_mean_unrounded_s": 0.4345
+        },
+        "70": {
+          "path": "eval_results/a800/a800_mme_vz70/preds.jsonl",
+          "sha256": "9e04bc8befa3e45a7ad082dacc5e377208ce8607ad8162167674f1b2dbc1ab5e",
+          "jsonl_mean_s": 0.437,
+          "summary_mean_unrounded_s": 0.4367
+        },
+        "100": {
+          "path": "eval_results/a800/a800_mme_vanilla/preds.jsonl",
+          "sha256": "fec6be06834eee577ea14550613540ba59b648628bd710acf8b69bcf2cf22fef",
+          "jsonl_mean_s": 0.5657,
+          "summary_mean_unrounded_s": 0.5657
+        }
+      },
+      "methods": {
+        "fixed_50": {
+          "n": 2374,
+          "tier_counts": {
+            "50": 2374,
+            "70": 0,
+            "100": 0
+          },
+          "mean_latency_s": 0.4348,
+          "total_latency_s": 1032.28,
+          "mean_minus_fixed70_s": -0.0022,
+          "ci95_mean_diff_s": [
+            -0.0027,
+            -0.0017
+          ],
+          "composed_score": 1945
+        },
+        "fixed_70": {
+          "n": 2374,
+          "tier_counts": {
+            "50": 0,
+            "70": 2374,
+            "100": 0
+          },
+          "mean_latency_s": 0.437,
+          "total_latency_s": 1037.53,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "composed_score": 1951
+        },
+        "fixed_100": {
+          "n": 2374,
+          "tier_counts": {
+            "50": 0,
+            "70": 0,
+            "100": 2374
+          },
+          "mean_latency_s": 0.5657,
+          "total_latency_s": 1343.09,
+          "mean_minus_fixed70_s": 0.1287,
+          "ci95_mean_diff_s": [
+            0.1231,
+            0.1344
+          ],
+          "composed_score": 2027
+        },
+        "p1": {
+          "n": 2374,
+          "tier_counts": {
+            "50": 2320,
+            "70": 54,
+            "100": 0
+          },
+          "mean_latency_s": 0.4349,
+          "total_latency_s": 1032.34,
+          "mean_minus_fixed70_s": -0.0022,
+          "ci95_mean_diff_s": [
+            -0.0027,
+            -0.0017
+          ],
+          "composed_score": 1946
+        },
+        "p1_transductive": {
+          "n": 2374,
+          "tier_counts": {
+            "50": 997,
+            "70": 665,
+            "100": 712
+          },
+          "mean_latency_s": 0.4416,
+          "total_latency_s": 1048.44,
+          "mean_minus_fixed70_s": 0.0046,
+          "ci95_mean_diff_s": [
+            0.0032,
+            0.006
+          ],
+          "composed_score": 1964
+        },
+        "s_mean": {
+          "n": 2374,
+          "tier_counts": {
+            "50": 1917,
+            "70": 349,
+            "100": 108
+          },
+          "mean_latency_s": 0.4354,
+          "total_latency_s": 1033.74,
+          "mean_minus_fixed70_s": -0.0016,
+          "ci95_mean_diff_s": [
+            -0.0024,
+            -0.0008
+          ],
+          "composed_score": 1964
+        },
+        "n_vis": {
+          "n": 2374,
+          "tier_counts": {
+            "50": 830,
+            "70": 448,
+            "100": 1096
+          },
+          "mean_latency_s": 0.5591,
+          "total_latency_s": 1327.19,
+          "mean_minus_fixed70_s": 0.122,
+          "ci95_mean_diff_s": [
+            0.1162,
+            0.1278
+          ],
+          "composed_score": 1969
+        }
+      }
+    }
+  },
+  "token_cap_overlapping_latency": [
+    {
+      "split_seed": 0,
+      "methods": {
+        "fixed_vz70": {
+          "n": 300,
+          "tier_counts": {
+            "50": 0,
+            "70": 300,
+            "100": 0
+          },
+          "mean_latency_s": 1.0961,
+          "total_latency_s": 328.82,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "composed_score": 220,
+          "mean_new_tokens": 21.41
+        },
+        "p1_cap": {
+          "n": 300,
+          "tier_counts": {
+            "50": 140,
+            "70": 81,
+            "100": 79
+          },
+          "mean_latency_s": 1.071,
+          "total_latency_s": 321.29,
+          "mean_minus_fixed70_s": -0.0251,
+          "ci95_mean_diff_s": [
+            -0.0866,
+            0.0296
+          ],
+          "composed_score": 229,
+          "mean_new_tokens": 20.5
+        },
+        "nvis_cap": {
+          "n": 300,
+          "tier_counts": {
+            "50": 186,
+            "70": 80,
+            "100": 34
+          },
+          "mean_latency_s": 1.1332,
+          "total_latency_s": 339.97,
+          "mean_minus_fixed70_s": 0.0372,
+          "ci95_mean_diff_s": [
+            0.0068,
+            0.07
+          ],
+          "composed_score": 218,
+          "mean_new_tokens": 21.46
+        },
+        "delta_seed0": {
+          "n": 300,
+          "tier_counts": {
+            "50": 203,
+            "70": 7,
+            "100": 90
+          },
+          "mean_latency_s": 1.0967,
+          "total_latency_s": 329.02,
+          "mean_minus_fixed70_s": 0.0007,
+          "ci95_mean_diff_s": [
+            -0.0574,
+            0.0562
+          ],
+          "composed_score": 230,
+          "mean_new_tokens": 20.65
+        },
+        "delta_seed1": {
+          "n": 300,
+          "tier_counts": {
+            "50": 184,
+            "70": 28,
+            "100": 88
+          },
+          "mean_latency_s": 1.0966,
+          "total_latency_s": 328.97,
+          "mean_minus_fixed70_s": 0.0005,
+          "ci95_mean_diff_s": [
+            -0.0672,
+            0.0624
+          ],
+          "composed_score": 232,
+          "mean_new_tokens": 20.9
+        },
+        "delta_seed2": {
+          "n": 300,
+          "tier_counts": {
+            "50": 182,
+            "70": 22,
+            "100": 96
+          },
+          "mean_latency_s": 1.0868,
+          "total_latency_s": 326.04,
+          "mean_minus_fixed70_s": -0.0093,
+          "ci95_mean_diff_s": [
+            -0.0751,
+            0.0493
+          ],
+          "composed_score": 233,
+          "mean_new_tokens": 20.72
+        }
+      }
+    },
+    {
+      "split_seed": 1,
+      "methods": {
+        "fixed_vz70": {
+          "n": 300,
+          "tier_counts": {
+            "50": 0,
+            "70": 300,
+            "100": 0
+          },
+          "mean_latency_s": 1.0856,
+          "total_latency_s": 325.68,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "composed_score": 215,
+          "mean_new_tokens": 20.87
+        },
+        "p1_cap": {
+          "n": 300,
+          "tier_counts": {
+            "50": 137,
+            "70": 92,
+            "100": 71
+          },
+          "mean_latency_s": 1.089,
+          "total_latency_s": 326.71,
+          "mean_minus_fixed70_s": 0.0034,
+          "ci95_mean_diff_s": [
+            -0.0384,
+            0.0452
+          ],
+          "composed_score": 215,
+          "mean_new_tokens": 20.68
+        },
+        "nvis_cap": {
+          "n": 300,
+          "tier_counts": {
+            "50": 176,
+            "70": 92,
+            "100": 32
+          },
+          "mean_latency_s": 1.1137,
+          "total_latency_s": 334.12,
+          "mean_minus_fixed70_s": 0.0281,
+          "ci95_mean_diff_s": [
+            -0.0089,
+            0.0609
+          ],
+          "composed_score": 213,
+          "mean_new_tokens": 20.76
+        },
+        "delta_seed0": {
+          "n": 300,
+          "tier_counts": {
+            "50": 188,
+            "70": 24,
+            "100": 88
+          },
+          "mean_latency_s": 1.115,
+          "total_latency_s": 334.51,
+          "mean_minus_fixed70_s": 0.0294,
+          "ci95_mean_diff_s": [
+            -0.0292,
+            0.0878
+          ],
+          "composed_score": 223,
+          "mean_new_tokens": 21.19
+        },
+        "delta_seed1": {
+          "n": 300,
+          "tier_counts": {
+            "50": 178,
+            "70": 39,
+            "100": 83
+          },
+          "mean_latency_s": 1.1218,
+          "total_latency_s": 336.55,
+          "mean_minus_fixed70_s": 0.0362,
+          "ci95_mean_diff_s": [
+            -0.0135,
+            0.0892
+          ],
+          "composed_score": 220,
+          "mean_new_tokens": 21.55
+        },
+        "delta_seed2": {
+          "n": 300,
+          "tier_counts": {
+            "50": 140,
+            "70": 78,
+            "100": 82
+          },
+          "mean_latency_s": 1.1154,
+          "total_latency_s": 334.61,
+          "mean_minus_fixed70_s": 0.0298,
+          "ci95_mean_diff_s": [
+            -0.0211,
+            0.0831
+          ],
+          "composed_score": 223,
+          "mean_new_tokens": 21.41
+        }
+      }
+    },
+    {
+      "split_seed": 2,
+      "methods": {
+        "fixed_vz70": {
+          "n": 300,
+          "tier_counts": {
+            "50": 0,
+            "70": 300,
+            "100": 0
+          },
+          "mean_latency_s": 1.0221,
+          "total_latency_s": 306.62,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "composed_score": 206,
+          "mean_new_tokens": 19.27
+        },
+        "p1_cap": {
+          "n": 300,
+          "tier_counts": {
+            "50": 135,
+            "70": 92,
+            "100": 73
+          },
+          "mean_latency_s": 1.0235,
+          "total_latency_s": 307.05,
+          "mean_minus_fixed70_s": 0.0014,
+          "ci95_mean_diff_s": [
+            -0.0418,
+            0.0456
+          ],
+          "composed_score": 215,
+          "mean_new_tokens": 19.04
+        },
+        "nvis_cap": {
+          "n": 300,
+          "tier_counts": {
+            "50": 177,
+            "70": 91,
+            "100": 32
+          },
+          "mean_latency_s": 1.0619,
+          "total_latency_s": 318.58,
+          "mean_minus_fixed70_s": 0.0399,
+          "ci95_mean_diff_s": [
+            0.0092,
+            0.0737
+          ],
+          "composed_score": 216,
+          "mean_new_tokens": 19.44
+        },
+        "delta_seed0": {
+          "n": 300,
+          "tier_counts": {
+            "50": 186,
+            "70": 30,
+            "100": 84
+          },
+          "mean_latency_s": 1.0584,
+          "total_latency_s": 317.51,
+          "mean_minus_fixed70_s": 0.0363,
+          "ci95_mean_diff_s": [
+            -0.0175,
+            0.0925
+          ],
+          "composed_score": 224,
+          "mean_new_tokens": 19.44
+        },
+        "delta_seed1": {
+          "n": 300,
+          "tier_counts": {
+            "50": 180,
+            "70": 36,
+            "100": 84
+          },
+          "mean_latency_s": 1.0653,
+          "total_latency_s": 319.6,
+          "mean_minus_fixed70_s": 0.0433,
+          "ci95_mean_diff_s": [
+            -0.0121,
+            0.1006
+          ],
+          "composed_score": 226,
+          "mean_new_tokens": 19.7
+        },
+        "delta_seed2": {
+          "n": 300,
+          "tier_counts": {
+            "50": 164,
+            "70": 60,
+            "100": 76
+          },
+          "mean_latency_s": 1.0525,
+          "total_latency_s": 315.74,
+          "mean_minus_fixed70_s": 0.0304,
+          "ci95_mean_diff_s": [
+            -0.0207,
+            0.0816
+          ],
+          "composed_score": 225,
+          "mean_new_tokens": 19.45
+        }
+      }
+    }
+  ],
+  "mme_image_locked": {
+    "rule": "one tier per question_id, from the mean of the two P1 logits, using the published Smart-Val thresholds",
+    "thresholds": [
+      -0.725853,
+      1.212287
+    ],
+    "n_images": 1187,
+    "pairs_whose_assignment_changes": 12,
+    "correct_items_per_question": 1946,
+    "correct_items_image_mean": 1946,
+    "mean_latency_image_minus_per_question_s": -0.0,
+    "ci95_mean_diff_s": [
+      -0.0,
+      0.0
+    ],
+    "methods": {
+      "p1_per_question": {
+        "n": 2374,
+        "tier_counts": {
+          "50": 2320,
+          "70": 54,
+          "100": 0
+        },
+        "mean_latency_s": 0.4349,
+        "total_latency_s": 1032.34,
+        "mean_minus_fixed70_s": -0.0022,
+        "ci95_mean_diff_s": [
+          -0.0027,
+          -0.0017
+        ],
+        "composed_score": 1946
+      },
+      "p1_image_mean": {
+        "n": 2374,
+        "tier_counts": {
+          "50": 2320,
+          "70": 54,
+          "100": 0
+        },
+        "mean_latency_s": 0.4349,
+        "total_latency_s": 1032.34,
+        "mean_minus_fixed70_s": -0.0022,
+        "ci95_mean_diff_s": [
+          -0.0027,
+          -0.0017
+        ],
+        "composed_score": 1946
+      },
+      "fixed_70": {
+        "n": 2374,
+        "tier_counts": {
+          "50": 0,
+          "70": 2374,
+          "100": 0
+        },
+        "mean_latency_s": 0.437,
+        "total_latency_s": 1037.53,
+        "mean_minus_fixed70_s": 0.0,
+        "ci95_mean_diff_s": [
+          0.0,
+          0.0
+        ],
+        "composed_score": 1951
+      }
+    }
+  },
+  "ocrbench_disjoint_exact_cost": [
+    {
+      "fold": 0,
+      "n_eval": 337,
+      "n_dev": 663,
+      "category_counts": {
+        "Artistic Text Recognition": 17,
+        "Digit String Recognition": 17,
+        "Doc-oriented VQA": 67,
+        "Handwriting Recognition": 17,
+        "Handwritten Mathematical Expression Recognition": 34,
+        "Irregular Text Recognition": 17,
+        "Key Information Extraction": 67,
+        "Non-Semantic Text Recognition": 17,
+        "Regular Text Recognition": 17,
+        "Scene Text-centric VQA": 67
+      },
+      "estimated_target_kept_total": 151689,
+      "original_token_sum": 217085,
+      "delta_training": {
+        "0": {
+          "val_loss": 0.725838,
+          "epochs": 25,
+          "n_train": 597,
+          "n_val": 66
+        },
+        "1": {
+          "val_loss": 0.690382,
+          "epochs": 24,
+          "n_train": 597,
+          "n_val": 66
+        },
+        "2": {
+          "val_loss": 0.675081,
+          "epochs": 23,
+          "n_train": 597,
+          "n_val": 66
+        }
+      },
+      "methods": {
+        "fixed_vz70": {
+          "score_correct": 231,
+          "n_eval": 337,
+          "accuracy": 0.6855,
+          "estimated_kept_total": 151689,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 0,
+            "70": 337,
+            "100": 0
+          }
+        },
+        "p1_cap": {
+          "score_correct": 246,
+          "n_eval": 337,
+          "accuracy": 0.73,
+          "estimated_kept_total": 151689,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 164,
+            "70": 93,
+            "100": 80
+          },
+          "vs_fixed_vz70": {
+            "diff": 15.0,
+            "ci95": [
+              5.0,
+              25.0
+            ]
+          }
+        },
+        "nvis_cap": {
+          "score_correct": 232,
+          "n_eval": 337,
+          "accuracy": 0.6884,
+          "estimated_kept_total": 151689,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 193,
+            "70": 109,
+            "100": 35
+          },
+          "vs_fixed_vz70": {
+            "diff": 1.0,
+            "ci95": [
+              -8.0,
+              10.0
+            ]
+          }
+        },
+        "delta_seed0": {
+          "score_correct": 250,
+          "n_eval": 337,
+          "accuracy": 0.7418,
+          "estimated_kept_total": 151689,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 184,
+            "70": 64,
+            "100": 89
+          },
+          "vs_fixed_vz70": {
+            "diff": 19.0,
+            "ci95": [
+              7.0,
+              31.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 4.0,
+            "ci95": [
+              -6.0,
+              14.0
+            ]
+          }
+        },
+        "delta_seed1": {
+          "score_correct": 248,
+          "n_eval": 337,
+          "accuracy": 0.7359,
+          "estimated_kept_total": 151689,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 213,
+            "70": 24,
+            "100": 100
+          },
+          "vs_fixed_vz70": {
+            "diff": 17.0,
+            "ci95": [
+              5.0,
+              29.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 2.0,
+            "ci95": [
+              -9.0,
+              13.0
+            ]
+          }
+        },
+        "delta_seed2": {
+          "score_correct": 250,
+          "n_eval": 337,
+          "accuracy": 0.7418,
+          "estimated_kept_total": 151689,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 207,
+            "70": 43,
+            "100": 87
+          },
+          "vs_fixed_vz70": {
+            "diff": 19.0,
+            "ci95": [
+              7.0,
+              31.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 4.0,
+            "ci95": [
+              -6.025,
+              15.0
+            ]
+          }
+        }
+      },
+      "latency": {
+        "fixed_vz70": {
+          "n": 337,
+          "tier_counts": {
+            "50": 0,
+            "70": 337,
+            "100": 0
+          },
+          "mean_latency_s": 1.092,
+          "total_latency_s": 368.02,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "mean_new_tokens": 20.56
+        },
+        "p1_cap": {
+          "n": 337,
+          "tier_counts": {
+            "50": 164,
+            "70": 93,
+            "100": 80
+          },
+          "mean_latency_s": 1.0695,
+          "total_latency_s": 360.43,
+          "mean_minus_fixed70_s": -0.0225,
+          "ci95_mean_diff_s": [
+            -0.062,
+            0.0131
+          ],
+          "mean_new_tokens": 19.54
+        },
+        "nvis_cap": {
+          "n": 337,
+          "tier_counts": {
+            "50": 193,
+            "70": 109,
+            "100": 35
+          },
+          "mean_latency_s": 1.1182,
+          "total_latency_s": 376.85,
+          "mean_minus_fixed70_s": 0.0262,
+          "ci95_mean_diff_s": [
+            -0.0012,
+            0.0526
+          ],
+          "mean_new_tokens": 20.43
+        },
+        "delta_seed0": {
+          "n": 337,
+          "tier_counts": {
+            "50": 184,
+            "70": 64,
+            "100": 89
+          },
+          "mean_latency_s": 1.1322,
+          "total_latency_s": 381.56,
+          "mean_minus_fixed70_s": 0.0402,
+          "ci95_mean_diff_s": [
+            -0.0079,
+            0.0844
+          ],
+          "mean_new_tokens": 20.72
+        },
+        "delta_seed1": {
+          "n": 337,
+          "tier_counts": {
+            "50": 213,
+            "70": 24,
+            "100": 100
+          },
+          "mean_latency_s": 1.1135,
+          "total_latency_s": 375.25,
+          "mean_minus_fixed70_s": 0.0215,
+          "ci95_mean_diff_s": [
+            -0.0282,
+            0.0681
+          ],
+          "mean_new_tokens": 20.37
+        },
+        "delta_seed2": {
+          "n": 337,
+          "tier_counts": {
+            "50": 207,
+            "70": 43,
+            "100": 87
+          },
+          "mean_latency_s": 1.1284,
+          "total_latency_s": 380.28,
+          "mean_minus_fixed70_s": 0.0364,
+          "ci95_mean_diff_s": [
+            -0.0067,
+            0.0775
+          ],
+          "mean_new_tokens": 20.58
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "n_eval": 336,
+      "n_dev": 664,
+      "category_counts": {
+        "Artistic Text Recognition": 17,
+        "Digit String Recognition": 17,
+        "Doc-oriented VQA": 67,
+        "Handwriting Recognition": 17,
+        "Handwritten Mathematical Expression Recognition": 33,
+        "Irregular Text Recognition": 17,
+        "Key Information Extraction": 67,
+        "Non-Semantic Text Recognition": 17,
+        "Regular Text Recognition": 17,
+        "Scene Text-centric VQA": 67
+      },
+      "estimated_target_kept_total": 137712,
+      "original_token_sum": 197090,
+      "delta_training": {
+        "0": {
+          "val_loss": 1.066507,
+          "epochs": 24,
+          "n_train": 598,
+          "n_val": 66
+        },
+        "1": {
+          "val_loss": 1.088095,
+          "epochs": 23,
+          "n_train": 598,
+          "n_val": 66
+        },
+        "2": {
+          "val_loss": 1.204791,
+          "epochs": 22,
+          "n_train": 598,
+          "n_val": 66
+        }
+      },
+      "methods": {
+        "fixed_vz70": {
+          "score_correct": 242,
+          "n_eval": 336,
+          "accuracy": 0.7202,
+          "estimated_kept_total": 137712,
+          "estimated_aggregate_retention": 0.6987,
+          "tier_counts": {
+            "50": 0,
+            "70": 336,
+            "100": 0
+          }
+        },
+        "p1_cap": {
+          "score_correct": 249,
+          "n_eval": 336,
+          "accuracy": 0.7411,
+          "estimated_kept_total": 137712,
+          "estimated_aggregate_retention": 0.6987,
+          "tier_counts": {
+            "50": 153,
+            "70": 93,
+            "100": 90
+          },
+          "vs_fixed_vz70": {
+            "diff": 7.0,
+            "ci95": [
+              -4.0,
+              18.0
+            ]
+          }
+        },
+        "nvis_cap": {
+          "score_correct": 242,
+          "n_eval": 336,
+          "accuracy": 0.7202,
+          "estimated_kept_total": 137712,
+          "estimated_aggregate_retention": 0.6987,
+          "tier_counts": {
+            "50": 218,
+            "70": 78,
+            "100": 40
+          },
+          "vs_fixed_vz70": {
+            "diff": 0.0,
+            "ci95": [
+              -10.0,
+              10.0
+            ]
+          }
+        },
+        "delta_seed0": {
+          "score_correct": 257,
+          "n_eval": 336,
+          "accuracy": 0.7649,
+          "estimated_kept_total": 137712,
+          "estimated_aggregate_retention": 0.6987,
+          "tier_counts": {
+            "50": 218,
+            "70": 20,
+            "100": 98
+          },
+          "vs_fixed_vz70": {
+            "diff": 15.0,
+            "ci95": [
+              3.0,
+              27.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 8.0,
+            "ci95": [
+              -1.0,
+              17.0
+            ]
+          }
+        },
+        "delta_seed1": {
+          "score_correct": 255,
+          "n_eval": 336,
+          "accuracy": 0.7589,
+          "estimated_kept_total": 137712,
+          "estimated_aggregate_retention": 0.6987,
+          "tier_counts": {
+            "50": 221,
+            "70": 13,
+            "100": 102
+          },
+          "vs_fixed_vz70": {
+            "diff": 13.0,
+            "ci95": [
+              2.0,
+              25.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 6.0,
+            "ci95": [
+              -4.0,
+              16.0
+            ]
+          }
+        },
+        "delta_seed2": {
+          "score_correct": 257,
+          "n_eval": 336,
+          "accuracy": 0.7649,
+          "estimated_kept_total": 137712,
+          "estimated_aggregate_retention": 0.6987,
+          "tier_counts": {
+            "50": 218,
+            "70": 16,
+            "100": 102
+          },
+          "vs_fixed_vz70": {
+            "diff": 15.0,
+            "ci95": [
+              3.0,
+              27.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 8.0,
+            "ci95": [
+              -1.0,
+              17.0
+            ]
+          }
+        }
+      },
+      "latency": {
+        "fixed_vz70": {
+          "n": 336,
+          "tier_counts": {
+            "50": 0,
+            "70": 336,
+            "100": 0
+          },
+          "mean_latency_s": 1.074,
+          "total_latency_s": 360.87,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "mean_new_tokens": 21.14
+        },
+        "p1_cap": {
+          "n": 336,
+          "tier_counts": {
+            "50": 153,
+            "70": 93,
+            "100": 90
+          },
+          "mean_latency_s": 1.0724,
+          "total_latency_s": 360.31,
+          "mean_minus_fixed70_s": -0.0017,
+          "ci95_mean_diff_s": [
+            -0.0591,
+            0.0523
+          ],
+          "mean_new_tokens": 20.94
+        },
+        "nvis_cap": {
+          "n": 336,
+          "tier_counts": {
+            "50": 218,
+            "70": 78,
+            "100": 40
+          },
+          "mean_latency_s": 1.0779,
+          "total_latency_s": 362.16,
+          "mean_minus_fixed70_s": 0.0038,
+          "ci95_mean_diff_s": [
+            -0.0476,
+            0.0503
+          ],
+          "mean_new_tokens": 20.32
+        },
+        "delta_seed0": {
+          "n": 336,
+          "tier_counts": {
+            "50": 218,
+            "70": 20,
+            "100": 98
+          },
+          "mean_latency_s": 1.0958,
+          "total_latency_s": 368.19,
+          "mean_minus_fixed70_s": 0.0218,
+          "ci95_mean_diff_s": [
+            -0.0337,
+            0.0773
+          ],
+          "mean_new_tokens": 21.03
+        },
+        "delta_seed1": {
+          "n": 336,
+          "tier_counts": {
+            "50": 221,
+            "70": 13,
+            "100": 102
+          },
+          "mean_latency_s": 1.0942,
+          "total_latency_s": 367.64,
+          "mean_minus_fixed70_s": 0.0201,
+          "ci95_mean_diff_s": [
+            -0.0398,
+            0.0828
+          ],
+          "mean_new_tokens": 20.92
+        },
+        "delta_seed2": {
+          "n": 336,
+          "tier_counts": {
+            "50": 218,
+            "70": 16,
+            "100": 102
+          },
+          "mean_latency_s": 1.0784,
+          "total_latency_s": 362.35,
+          "mean_minus_fixed70_s": 0.0044,
+          "ci95_mean_diff_s": [
+            -0.0536,
+            0.0616
+          ],
+          "mean_new_tokens": 20.78
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "n_eval": 327,
+      "n_dev": 673,
+      "category_counts": {
+        "Artistic Text Recognition": 16,
+        "Digit String Recognition": 16,
+        "Doc-oriented VQA": 66,
+        "Handwriting Recognition": 16,
+        "Handwritten Mathematical Expression Recognition": 33,
+        "Irregular Text Recognition": 16,
+        "Key Information Extraction": 66,
+        "Non-Semantic Text Recognition": 16,
+        "Regular Text Recognition": 16,
+        "Scene Text-centric VQA": 66
+      },
+      "estimated_target_kept_total": 138103,
+      "original_token_sum": 197642,
+      "delta_training": {
+        "0": {
+          "val_loss": 0.716558,
+          "epochs": 24,
+          "n_train": 606,
+          "n_val": 67
+        },
+        "1": {
+          "val_loss": 0.693203,
+          "epochs": 22,
+          "n_train": 606,
+          "n_val": 67
+        },
+        "2": {
+          "val_loss": 0.73071,
+          "epochs": 25,
+          "n_train": 606,
+          "n_val": 67
+        }
+      },
+      "methods": {
+        "fixed_vz70": {
+          "score_correct": 236,
+          "n_eval": 327,
+          "accuracy": 0.7217,
+          "estimated_kept_total": 138103,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 0,
+            "70": 327,
+            "100": 0
+          }
+        },
+        "p1_cap": {
+          "score_correct": 242,
+          "n_eval": 327,
+          "accuracy": 0.7401,
+          "estimated_kept_total": 138103,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 149,
+            "70": 94,
+            "100": 84
+          },
+          "vs_fixed_vz70": {
+            "diff": 6.0,
+            "ci95": [
+              -4.0,
+              16.0
+            ]
+          }
+        },
+        "nvis_cap": {
+          "score_correct": 238,
+          "n_eval": 327,
+          "accuracy": 0.7278,
+          "estimated_kept_total": 138103,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 192,
+            "70": 100,
+            "100": 35
+          },
+          "vs_fixed_vz70": {
+            "diff": 2.0,
+            "ci95": [
+              -7.0,
+              11.0
+            ]
+          }
+        },
+        "delta_seed0": {
+          "score_correct": 248,
+          "n_eval": 327,
+          "accuracy": 0.7584,
+          "estimated_kept_total": 138103,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 190,
+            "70": 31,
+            "100": 106
+          },
+          "vs_fixed_vz70": {
+            "diff": 12.0,
+            "ci95": [
+              0.0,
+              24.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 6.0,
+            "ci95": [
+              -5.0,
+              17.0
+            ]
+          }
+        },
+        "delta_seed1": {
+          "score_correct": 247,
+          "n_eval": 327,
+          "accuracy": 0.7554,
+          "estimated_kept_total": 138103,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 207,
+            "70": 27,
+            "100": 93
+          },
+          "vs_fixed_vz70": {
+            "diff": 11.0,
+            "ci95": [
+              -1.0,
+              23.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 5.0,
+            "ci95": [
+              -5.0,
+              15.0
+            ]
+          }
+        },
+        "delta_seed2": {
+          "score_correct": 249,
+          "n_eval": 327,
+          "accuracy": 0.7615,
+          "estimated_kept_total": 138103,
+          "estimated_aggregate_retention": 0.6988,
+          "tier_counts": {
+            "50": 197,
+            "70": 30,
+            "100": 100
+          },
+          "vs_fixed_vz70": {
+            "diff": 13.0,
+            "ci95": [
+              1.0,
+              25.0
+            ]
+          },
+          "vs_p1_cap": {
+            "diff": 7.0,
+            "ci95": [
+              -3.0,
+              18.0
+            ]
+          }
+        }
+      },
+      "latency": {
+        "fixed_vz70": {
+          "n": 327,
+          "tier_counts": {
+            "50": 0,
+            "70": 327,
+            "100": 0
+          },
+          "mean_latency_s": 1.0092,
+          "total_latency_s": 330.02,
+          "mean_minus_fixed70_s": 0.0,
+          "ci95_mean_diff_s": [
+            0.0,
+            0.0
+          ],
+          "mean_new_tokens": 19.21
+        },
+        "p1_cap": {
+          "n": 327,
+          "tier_counts": {
+            "50": 149,
+            "70": 94,
+            "100": 84
+          },
+          "mean_latency_s": 0.9912,
+          "total_latency_s": 324.12,
+          "mean_minus_fixed70_s": -0.018,
+          "ci95_mean_diff_s": [
+            -0.0613,
+            0.0176
+          ],
+          "mean_new_tokens": 18.52
+        },
+        "nvis_cap": {
+          "n": 327,
+          "tier_counts": {
+            "50": 192,
+            "70": 100,
+            "100": 35
+          },
+          "mean_latency_s": 1.0346,
+          "total_latency_s": 338.3,
+          "mean_minus_fixed70_s": 0.0253,
+          "ci95_mean_diff_s": [
+            0.0011,
+            0.0522
+          ],
+          "mean_new_tokens": 18.95
+        },
+        "delta_seed0": {
+          "n": 327,
+          "tier_counts": {
+            "50": 190,
+            "70": 31,
+            "100": 106
+          },
+          "mean_latency_s": 1.0101,
+          "total_latency_s": 330.3,
+          "mean_minus_fixed70_s": 0.0009,
+          "ci95_mean_diff_s": [
+            -0.0398,
+            0.042
+          ],
+          "mean_new_tokens": 18.49
+        },
+        "delta_seed1": {
+          "n": 327,
+          "tier_counts": {
+            "50": 207,
+            "70": 27,
+            "100": 93
+          },
+          "mean_latency_s": 1.0512,
+          "total_latency_s": 343.75,
+          "mean_minus_fixed70_s": 0.042,
+          "ci95_mean_diff_s": [
+            0.0059,
+            0.0803
+          ],
+          "mean_new_tokens": 19.5
+        },
+        "delta_seed2": {
+          "n": 327,
+          "tier_counts": {
+            "50": 197,
+            "70": 30,
+            "100": 100
+          },
+          "mean_latency_s": 1.0278,
+          "total_latency_s": 336.09,
+          "mean_minus_fixed70_s": 0.0186,
+          "ci95_mean_diff_s": [
+            -0.0222,
+            0.0598
+          ],
+          "mean_new_tokens": 18.95
+        }
+      }
+    }
+  ]
+}
