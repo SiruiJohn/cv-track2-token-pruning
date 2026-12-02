@@ -59,7 +59,7 @@ def recovery():
     ax.grid(axis="y", alpha=.20)
     ax.set_axisbelow(True)
     ax.bar_label(ax.containers[0], fmt="%.1f", padding=3, fontsize=9)
-    ax.set_ylabel("Vanilla-to-random-70% gap closed (%)")
+    ax.set_ylabel("Unpruned-to-random-70% gap closed (%)")
     print(f"Recovery (%), fixed={fixed}")
     save(fig, "fig_recovery")
 
@@ -69,7 +69,7 @@ def budget():
     # Entries are (retained %, run, label dy in points); dy != 0 shifts the value
     # label above (+) or below (-) the point to keep 655/664 at 70% readable.
     series = [
-        ("Vanilla", VAN, "D", [(100, "a800_vanilla_ocrbench", 0)]),
+        ("Unpruned", VAN, "D", [(100, "a800_vanilla_ocrbench", 0)]),
         ("VisionZip", ATT, "o", [(50, "a800_vz50_ocrbench", 0), (70, "a800_vz70_ocrbench", 0)]),
         ("Learned (fixed labels)", LEARNED, "s", [(50, "a800_learned50v2_ocrbench", 0),
                                                   (70, "a800_learned70v2_ocrbench", -1)]),
@@ -103,7 +103,7 @@ def categories():
         "Key Information Extraction": "Key information extraction",
         "Handwritten Mathematical Expression Recognition": "Handwritten math",
     }
-    series = [("Vanilla", VAN, "a800_vanilla_ocrbench"),
+    series = [("Unpruned", VAN, "a800_vanilla_ocrbench"),
               ("VisionZip-70%", ATT, "a800_vz70_ocrbench"),
               ("Learned-70% (fixed labels)", LEARNED, "a800_learned70v2_ocrbench")]
     maxima, results = None, []
@@ -143,7 +143,6 @@ def signal():
     head = json.loads((BUDGET_HEAD / "summary.json").read_text(encoding="utf-8"))
     splits = {(s["n_train"], s["n_val"], s["n_test"]) for s in head["per_seed"]}
     assert len(splits) == 1
-    n_train, n_val, n_test = splits.pop()
     test_auc, test_sd = head["test_auc_mean"], head["test_auc_sd"]
     smean_auc, smean_sd = head["free_smean_test_auc_mean"], head["free_smean_test_auc_sd"]
     fig, (hist, result) = plt.subplots(1, 2, figsize=(7.5, 2.9),
@@ -155,16 +154,12 @@ def signal():
     hist.xaxis.set_major_locator(MaxNLocator(nbins=4))
     hist.xaxis.set_major_formatter(FormatStrFormatter("%.3f"))
     hist.legend(fontsize=8)
-    hist.text(.98, .73, f"AUC {auc:.3f}\nFull set (n = 1,036)\n589,824 pixel cap", transform=hist.transAxes,
-              ha="right", va="top", fontsize=9)
     result.axis("off")
     result.set_title("(b) Learned budget head")
-    result.text(.05, .65, f"AUC {test_auc:.3f} ± {test_sd:.3f}", transform=result.transAxes, va="center",
+    result.text(.05, .62, f"AUC {test_auc:.3f} ± {test_sd:.3f}", transform=result.transAxes, va="center",
                 fontsize=16, weight="bold", color=ATT)
-    result.text(.05, .48, f"Independent matched test\n3 seeds × ({n_train}/{n_val}/{n_test} "
-                          f"train/val/test)\n1024² pixel cap\n"
-                          f"s_mean matched AUC {smean_auc:.3f} ± {smean_sd:.3f}",
-                transform=result.transAxes, va="top", linespacing=1.45)
+    result.text(.05, .38, f"s_mean matched AUC {smean_auc:.3f} ± {smean_sd:.3f}",
+                transform=result.transAxes, va="center", fontsize=10)
     print(f"Signal: precheck AUC {auc:.3f}; head test AUC {test_auc:.3f} ± {test_sd:.3f}; "
           f"s_mean matched {smean_auc:.3f} ± {smean_sd:.3f}")
     save(fig, "fig_signal")

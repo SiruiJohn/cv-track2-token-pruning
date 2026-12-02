@@ -1,0 +1,51 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:09<00:09,  9.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  7.60s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:15<00:00,  7.92s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.48, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[50/1000] running_score=48 last50_mean=0.25s peak=8.15GiB
+[100/1000] running_score=94 last50_mean=0.20s peak=8.15GiB
+[150/1000] running_score=139 last50_mean=0.32s peak=8.15GiB
+[200/1000] running_score=176 last50_mean=0.21s peak=8.15GiB
+[250/1000] running_score=216 last50_mean=0.63s peak=8.15GiB
+[300/1000] running_score=260 last50_mean=0.36s peak=8.15GiB
+[350/1000] running_score=296 last50_mean=0.99s peak=8.18GiB
+[400/1000] running_score=338 last50_mean=1.59s peak=8.18GiB
+[450/1000] running_score=384 last50_mean=0.95s peak=8.20GiB
+[500/1000] running_score=430 last50_mean=1.04s peak=8.20GiB
+[550/1000] running_score=464 last50_mean=1.47s peak=8.20GiB
+[600/1000] running_score=513 last50_mean=1.11s peak=8.20GiB
+[650/1000] running_score=546 last50_mean=3.10s peak=8.20GiB
+[700/1000] running_score=575 last50_mean=2.08s peak=8.22GiB
+[750/1000] running_score=615 last50_mean=1.06s peak=8.22GiB
+[800/1000] running_score=654 last50_mean=0.80s peak=8.22GiB
+[850/1000] running_score=696 last50_mean=0.60s peak=8.22GiB
+[900/1000] running_score=743 last50_mean=0.34s peak=8.22GiB
+[950/1000] running_score=767 last50_mean=1.39s peak=8.22GiB
+[1000/1000] running_score=790 last50_mean=1.43s peak=8.22GiB
+{
+ "model": "vanilla",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "sdpa",
+ "max_pixels": 529983,
+ "n": 1000,
+ "final_score_of_1000": 790,
+ "per_category": {
+  "Regular Text Recognition": 48,
+  "Irregular Text Recognition": 46,
+  "Artistic Text Recognition": 45,
+  "Handwriting Recognition": 37,
+  "Digit String Recognition": 40,
+  "Non-Semantic Text Recognition": 44,
+  "Scene Text-centric VQA": 170,
+  "Doc-oriented VQA": 145,
+  "Key Information Extraction": 168,
+  "Handwritten Mathematical Expression Recognition": 47
+ },
+ "latency_s": {
+  "mean": 0.9956353703429976,
+  "median": 0.7131862500009447,
+  "p95": 2.8763801099994453,
+  "max": 6.384716845999719
+ },
+ "peak_gib": 8.21758508682251
+}

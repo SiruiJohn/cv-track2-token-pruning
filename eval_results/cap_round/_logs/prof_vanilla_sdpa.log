@@ -1,0 +1,83 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.42s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:14<00:00,  7.52s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:14<00:00,  7.06s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.48, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Using the latest cached version of the dataset since echo840/OCRBench couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'default' at /root/cv/data/hf_cache/datasets/echo840___ocr_bench/default/0.0.0/92a54bd1384387c178d5a07140a2d85e0a3d12e1 (last modified on Mon Nov 23 15:02:13 2026).
+[25/150] last25 t_vis=0.304 t_pre=0.256 t_full=0.337 peak=8.44GiB
+[50/150] last25 t_vis=0.198 t_pre=0.241 t_full=0.598 peak=11.04GiB
+[75/150] last25 t_vis=0.311 t_pre=0.357 t_full=1.364 peak=11.22GiB
+[100/150] last25 t_vis=0.625 t_pre=0.669 t_full=1.879 peak=11.10GiB
+[125/150] last25 t_vis=0.792 t_pre=0.844 t_full=1.597 peak=11.20GiB
+[150/150] last25 t_vis=0.162 t_pre=0.207 t_full=1.055 peak=7.49GiB
+{
+ "model": "vanilla",
+ "attn": "sdpa",
+ "dominant": null,
+ "min_pixels": 262144,
+ "max_pixels": 1048576,
+ "n_items": 150,
+ "stride": "round(i*n/150)",
+ "decode_tokens": 64,
+ "median": {
+  "t_proc": 0.0278,
+  "t_vis": 0.1749,
+  "t_prefill1": 0.2195,
+  "t_full": 0.8927,
+  "t_decode_per_token": 0.0446
+ },
+ "mean": {
+  "t_proc": 0.079,
+  "t_vis": 0.3988,
+  "t_prefill1": 0.4289,
+  "t_full": 1.1386,
+  "t_decode_per_token": 0.0427
+ },
+ "peak_gib_max": {
+  "peak_vis_gib": 11.219,
+  "peak_prefill_gib": 11.227,
+  "peak_full_gib": 11.221
+ },
+ "mean_prompt_tokens": 637.7,
+ "mean_n_vis": 603.8,
+ "gen_len_hist": {
+  "2": 11,
+  "3": 12,
+  "4": 12,
+  "5": 11,
+  "6": 6,
+  "7": 2,
+  "8": 1,
+  "9": 9,
+  "10": 2,
+  "11": 7,
+  "12": 5,
+  "13": 9,
+  "14": 1,
+  "15": 2,
+  "16": 2,
+  "17": 5,
+  "18": 5,
+  "19": 3,
+  "20": 5,
+  "21": 6,
+  "22": 1,
+  "24": 1,
+  "26": 1,
+  "27": 1,
+  "29": 2,
+  "31": 2,
+  "32": 3,
+  "33": 4,
+  "34": 1,
+  "35": 1,
+  "37": 1,
+  "39": 1,
+  "41": 1,
+  "45": 1,
+  "46": 1,
+  "48": 2,
+  "53": 1,
+  "56": 1,
+  "62": 1,
+  "64": 7
+ }
+}
