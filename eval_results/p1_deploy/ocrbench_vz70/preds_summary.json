@@ -1,0 +1,35 @@
+{
+ "task": "ocrbench",
+ "model": "visionzip",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "min_pixels": 262144,
+ "max_pixels": 1048576,
+ "route": "none",
+ "resize_ratio": 0.0,
+ "n": 1000,
+ "latency_s": {
+  "mean": 1.2693920594559822,
+  "median": 0.9001383280001392
+ },
+ "latency_includes_routing": false,
+ "route_latency_fraction": 0.0,
+ "peak_gib": 11.41541051864624,
+ "peak_memory": "max_memory_allocated over the whole process, including weights",
+ "final_score_of_1000": 713,
+ "per_category": {
+  "Regular Text Recognition": 46,
+  "Irregular Text Recognition": 43,
+  "Artistic Text Recognition": 44,
+  "Handwriting Recognition": 27,
+  "Digit String Recognition": 29,
+  "Non-Semantic Text Recognition": 42,
+  "Scene Text-centric VQA": 173,
+  "Doc-oriented VQA": 131,
+  "Key Information Extraction": 129,
+  "Handwritten Mathematical Expression Recognition": 49
+ },
+ "estimated_total_tokens": 427504,
+ "estimated_mean_retained_tokens": 427.5
+}
