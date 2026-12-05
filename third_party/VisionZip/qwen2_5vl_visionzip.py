@@ -1934,7 +1934,9 @@ class Qwen2_5_VLForConditionalGeneration(Qwen2_5_VLPreTrainedModel, GenerationMi
                     delta = delta.repeat_interleave(batch_size // delta.shape[0], dim=0)
                 position_ids = position_ids.add(delta)
                 position_ids = position_ids.unsqueeze(0).expand(3, -1, -1)
-        if select_pixel:
+        # VZ_PASSTHROUGH=1 keeps every visual token (fixed-threshold tier 100).
+        # Unset, this block is the stock VisionZip prune.
+        if select_pixel and os.environ.get("VZ_PASSTHROUGH", "") != "1":
             
             # local patch: ratios via env (default = official 70% tier: 65+5)
             dominant_num = int(float(os.environ.get("VZ_DOMINANT", "0.65")) * attn_logits.size(0))

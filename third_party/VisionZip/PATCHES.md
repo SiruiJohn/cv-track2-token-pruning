@@ -20,6 +20,7 @@ variables and default to upstream behavior.
 | Variable | Purpose |
 |---|---|
 | `VZ_DOMINANT`, `VZ_CONTEXTUAL` | dominant/contextual retention ratios (0.65/0.05 for nominal 70%, 0.45/0.05 for 50%) |
+| `VZ_PASSTHROUGH` | `1` skips the prune and keeps every visual token (fixed-threshold tier 100). Unset reproduces upstream pruning |
 | `VZ_MODE` | `attn` (upstream), `random` (seeded random dominant selection, matched-count control), `fused` (attention x relevance^alpha), `rel` (pure relevance), `learned` (token scorer head) |
 | `VZ_SEED` | seed for the `random` mode permutation |
 | `VZ_ALPHA` | exponent for the `fused` mode |
