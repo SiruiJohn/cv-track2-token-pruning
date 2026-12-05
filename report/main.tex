@@ -37,12 +37,12 @@ cost as fixed VisionZip-70\%, the direct-gain router with training seed~0 answer
 direction but are not additional independent replications. Only the last seed-0 interval
 excludes zero, and all seed-0 intervals against the equally budgeted P1 rule include zero.
 A follow-up replay on three category-stratified folds with disjoint eval sets shows the same
-qualitative pattern. The tested late-layer reinjection does not recover accuracy. Composed
-generation latencies assembled from the saved tier logs do not include a router forward and
-are not a substitute for measuring a deployed adaptive system. In a separate A800 evaluation
-at nearly matched mean visual-token counts, reducing image resolution yields higher benchmark
-scores, lower generation latency, and lower peak GPU memory than post-encoder VisionZip at
-all tested matched points. Profiling shows nearly unchanged per-token decode time under eager
+qualitative pattern. The tested late-layer reinjection does not recover accuracy. Deploying
+the same frozen P1 cutoffs on one A800, with routing included in the latency, is slower than
+fixed VisionZip-70 on every benchmark; Resize-70 remains faster and lower-memory. In a
+separate A800 evaluation at nearly matched mean visual-token counts, reducing image
+resolution yields higher benchmark scores, lower generation latency, and lower peak GPU
+memory than post-encoder VisionZip at all tested matched points. Profiling shows nearly unchanged per-token decode time under eager
 attention. Doubling the OCRBench pixel cap leaves unpruned scores essentially unchanged while
 roughly doubling peak GPU memory; neither tested configuration completes the fourfold cap.
 Retained token count alone is not a reliable proxy for deployment cost.
@@ -326,8 +326,8 @@ $1.0506$\,s versus $1.0589$\,s for fixed VisionZip-70 ($-0.0083$ $[-0.0331,0.015
 ChartQA the same rule is slower ($0.4285$ versus $0.4166$\,s; $+0.0119$ $[0.0104,0.0134]$),
 and on MME it is essentially tied with VisionZip-70 ($0.4349$ versus $0.4370$\,s). These
 sums exclude router forward, feature extraction, and peak memory; they are not the
-stage-timed protocol of Section~\ref{sec:runtime} and cannot replace a mixed-tier GPU
-deployment measurement.
+stage-timed protocol of Section~\ref{sec:runtime}. Table~\ref{tab:p1-deploy} reports the
+matching mixed-tier GPU deployment.
 
 \begin{table*}[t]
 \centering\small
@@ -349,6 +349,60 @@ Unpruned (SDPA) & 0.9752 & 0.4725 & 0.5657 \\
 \bottomrule
 \end{tabular*}
 \end{table*}
+
+\paragraph{Deployed fixed-threshold P1.}
+\label{sec:p1-deploy}
+We next run the same frozen cutoffs $-0.725853$ and $1.212287$ on one A800-SXM4-40GB
+without retraining. Each item computes routing features, then generates at the selected
+VisionZip tier under a shared $1{,}048{,}576$-pixel cap. P1 latency includes the routing
+forward; peak memory is \texttt{max\_memory\_allocated} over the whole process, including
+weights. Same-machine controls are fixed VisionZip-70 and Resize-70; OCRBench also has
+fixed VisionZip-50. VisionZip and P1 use eager attention; Resize-70 uses SDPA
+(Table~\ref{tab:p1-deploy}).
+
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Deployed fixed-threshold P1 and same-machine controls on one A800-SXM4-40GB.
+Tier counts are items at 50/70/100. Estimated tokens are the summed retained visual-token
+counts logged for the run. OCRBench scores are correct out of 1,000; ChartQA is relaxed
+accuracy (\%); MME scores are official totals, with correct-item counts 1942 (P1),
+1954 (VisionZip-70), and 2009 (Resize-70). P1 latency includes the routing forward; the
+route column is that forward as a fraction of mean latency. Resize-70 has no VisionZip
+tier assignment.}
+\label{tab:p1-deploy}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Bench. & Rule & 50/70/100 & Est.\ tokens & Score & Lat.\ (s) & Peak (GiB) & Route \\
+\midrule
+OCR & P1 & 586/242/172 & 389{,}008 & 734 & 1.55 & 11.42 & 0.21 \\
+ & VisionZip-70 & 0/1000/0 & 427{,}504 & 713 & 1.27 & 11.42 & 0 \\
+ & Resize-70 & -- & 427{,}364 & 783 & 0.97 & 9.07 & 0 \\
+ & VisionZip-50 & 1000/0/0 & 305{,}137 & 666 & 1.26 & 11.42 & 0 \\
+\midrule
+CQ & P1 & 838/816/846 & 1{,}079{,}030 & 77.48 & 0.75 & 11.42 & 0.37 \\
+ & VisionZip-70 & 0/2500/0 & 1{,}022{,}692 & 74.36 & 0.47 & 11.41 & 0 \\
+ & Resize-70 & -- & 1{,}022{,}840 & 81.92 & 0.39 & 9.07 & 0 \\
+\midrule
+MME & P1 & 2320/54/0 & 882{,}577 & 1950.59 & 0.87 & 11.41 & 0.47 \\
+ & VisionZip-70 & 0/2374/0 & 1{,}148{,}250 & 2004.25 & 0.47 & 11.40 & 0 \\
+ & Resize-70 & -- & 1{,}147{,}140 & 2206.16 & 0.39 & 9.04 & 0 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+Online \texttt{head\_score} values differ from the offline feature pass by about $0.01$ on
+average (eager VisionZip tower versus SDPA features). That gap only moves samples whose
+offline scores lie within about $0.013$ of the frozen cutoffs; farther samples stay in the
+original tier. OCRBench changes three assignments (586/242/172 versus the offline
+587/243/170), ChartQA changes seven (838/816/846), and MME swaps four items while keeping
+2320/54/0. The score gaps relative to the offline composition---OCRBench $+4$, ChartQA
+$-6$ items (77.48 versus 77.72), and MME $-4$ items (1942 versus 1946)---come from
+same-tier regeneration, not from those tier moves: the reassigned items contribute a net
+zero change in correctness versus the composed offline answers. The cutoffs remain
+$-0.725853$ and $1.212287$. With routing included, deployed P1 is slower than fixed
+VisionZip-70 on every benchmark (1.55 versus 1.27\,s on OCRBench; route fractions
+0.21/0.37/0.47). Resize-70 remains faster and lower-memory than either pruning route at
+matched mean token counts.
 
 \paragraph{Frozen OCRBench composition.}
 The target-quantile P1 route uses 420/280/300 items at 50/70/100, a design mean retention of
@@ -673,11 +727,12 @@ exact-cost replay operating points. Attention control outcomes use one random-to
 per condition. The primary OCRBench holdouts overlap; the disjoint-fold replay removes
 that overlap but still reuses the same three fixed-tier answer logs. The ChartQA split is
 example-level, and intervals are conditional on the chosen routes rather than obtained by
-retraining and re-solving on each bootstrap sample. Runtime results cover batch-one
-generation on one GPU and do not measure the cost of a deployed adaptive router or batched
-serving. Composed latencies assembled from fixed-tier logs likewise omit router forward,
-feature extraction, and mixed-tier peak memory. The matched means allow different
-per-image token allocations, and output lengths may differ across methods. The cost
+retraining and re-solving on each bootstrap sample. Runtime results cover batch-one generation on one GPU and do not measure batched serving.
+Table~\ref{tab:p1-deploy} measures one deployed fixed-threshold P1 process, including the
+routing forward and whole-process peak memory, but not alternative routers or serving
+stacks. Composed latencies assembled from fixed-tier logs still omit that overhead. The
+matched means allow different per-image token allocations, and output lengths may differ
+across methods. The cost
 comparisons are descriptive; they do not establish performance for pruning inside the
 vision tower or for other kernels and hardware. The P2 label changes were bundled, and the
 recovery experiments address only the tested slot and depth interventions.
@@ -689,7 +744,9 @@ intervals and \path{scripts/compose_eval.py --freeze-ocrbench} freezes the P1 ro
 local CPU project environment. \path{scripts/replay_local.py} rebuilds composed generation
 latencies, the MME image-locked P1 route, and the disjoint-fold exact-cost table under
 \path{eval_results/local_replay/}. The saved artifacts allow checking integer costs and
-scores without loading the base VLM. For the GPU evaluation,
+scores without loading the base VLM. The deployed P1 suite and its same-machine controls
+are summarized under \path{eval_results/p1_deploy/}; the frozen cutoffs stay
+$-0.725853$ and $1.212287$. For the earlier GPU evaluation,
 \path{scripts/remote/compute_caps.py} estimates the token budgets in
 \path{eval_results/cost_round/caps.json}; the benchmark predictions, timing summaries,
 stage profiles, and out-of-memory traces are under \path{eval_results/cap_round/}.
@@ -707,14 +764,14 @@ supervision.
 Sample-level routing is more promising: fixed P1 thresholds improve results on two
 benchmarks but transfer poorly to MME. At the same estimated OCRBench token cost, the
 direct-gain router outperforms fixed pruning in point estimates on both overlapping and
-disjoint holdouts, while its advantage over same-cost P1 remains uncertain. Composed
-generation latencies from the tier logs do not yet show a reliable speed benefit once
-routing overhead is acknowledged as unmeasured. At comparable mean token counts,
-lower-resolution inference gives a better accuracy, latency, and memory trade-off than the
-tested post-encoder pruning. VisionZip shortens the language-model input but leaves the
-peak allocation in the vision stage largely intact, even at a larger pixel cap. Future work
-should compare a prespecified router with simple resolution rules on independent images
-under measured mixed-tier runtime and memory budgets.
+disjoint holdouts, while its advantage over same-cost P1 remains uncertain. When the same
+frozen P1 rule is deployed with routing included in the clock, it is slower than fixed
+VisionZip-70 on every benchmark. At comparable mean token counts, lower-resolution
+inference gives a better accuracy, latency, and memory trade-off than the tested
+post-encoder pruning. VisionZip shortens the language-model input but leaves the peak
+allocation in the vision stage largely intact, even at a larger pixel cap. Future work
+should compare a prespecified router with simple resolution rules under batched serving
+and alternative feature towers.
 
 \FloatBarrier
 {
