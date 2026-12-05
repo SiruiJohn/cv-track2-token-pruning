@@ -1,0 +1,25 @@
+{
+ "task": "chartqa",
+ "model": "vanilla",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "sdpa",
+ "min_pixels": 3136,
+ "max_pixels": 1048576,
+ "route": "none",
+ "resize_ratio": 0.7,
+ "n": 2500,
+ "latency_s": {
+  "mean": 0.39405539641040016,
+  "median": 0.400738693000676
+ },
+ "latency_includes_routing": false,
+ "route_latency_fraction": 0.0,
+ "peak_gib": 9.070423126220703,
+ "peak_memory": "max_memory_allocated over the whole process, including weights",
+ "relaxed_overall_pct": 81.92,
+ "relaxed_human_pct": 70.32,
+ "relaxed_augmented_pct": 93.52,
+ "estimated_total_tokens": 1022840,
+ "estimated_mean_retained_tokens": 409.1
+}

@@ -1,0 +1,55 @@
+{
+ "task": "mme",
+ "model": "visionzip",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "min_pixels": 3136,
+ "max_pixels": 1048576,
+ "route": "p1",
+ "resize_ratio": 0.0,
+ "n": 2374,
+ "latency_s": {
+  "mean": 0.8708385798580562,
+  "median": 0.5079586080000809
+ },
+ "latency_includes_routing": true,
+ "route_latency_fraction": 0.4725766376517441,
+ "peak_gib": 11.408824443817139,
+ "peak_memory": "max_memory_allocated over the whole process, including weights",
+ "mme_perception": 1448.45,
+ "mme_cognition": 502.14,
+ "mme_total": 1950.59,
+ "raw_acc_pct": 81.8,
+ "pairs_skipped": 0,
+ "per_category": {
+  "code_reasoning": 97.5,
+  "artwork": 129.25,
+  "celebrity": 138.82,
+  "numerical_calculation": 80.0,
+  "text_translation": 177.5,
+  "count": 145.0,
+  "color": 150.0,
+  "commonsense_reasoning": 147.14,
+  "position": 145.0,
+  "OCR": 70.0,
+  "landmark": 175.75,
+  "scene": 150.0,
+  "existence": 180.0,
+  "posters": 164.63
+ },
+ "correct_items": 1942,
+ "estimated_total_tokens": 882577,
+ "estimated_mean_retained_tokens": 371.8,
+ "thresholds": [
+  -0.725853,
+  1.212287
+ ],
+ "feature_min_pixels": 262144,
+ "tier_counts": {
+  "50": 2320,
+  "70": 54,
+  "100": 0
+ },
+ "tier100": "VZ_PASSTHROUGH=1 inside the eager VisionZip module"
+}
