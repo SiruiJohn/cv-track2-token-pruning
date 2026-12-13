@@ -254,7 +254,7 @@ supervision.
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=.92\linewidth]{fig_budget.png}
+\includegraphics[width=.92\linewidth]{fig_budget.pdf}
 \caption{OCRBench scores by nominal fixed tier. The learned selector uses corrected labels
 and scores 597 and 655. Random controls exist at both tiers on OCRBench.}
 \label{fig:budget}
@@ -266,15 +266,15 @@ Figure~\ref{fig:gallery}. This archived example illustrates a disagreement, not 
 it occurs or whether the corrected P2 scorer resolves it.
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=.90\linewidth,trim=0 0 0 21bp,clip]{fig_heatmap.png}
+\includegraphics[width=\linewidth]{fig_heatmap.pdf}
 \caption{Post-merge token-grid maps for OCRBench example 505 at a 589,824-pixel cap.
-Overlays are normalized separately; colors do not express comparable absolute magnitudes.
+Each map is min--max normalized separately; colors do not express comparable absolute magnitudes.
 The Pearson score correlation on this example is 0.20.}
 \label{fig:heat}
 \end{figure}
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=.90\linewidth]{gallery_0.png}
+\includegraphics[width=\linewidth]{gallery_0.pdf}
 \caption{Archived OCRBench example 505. The question asks where breakfast is held.
 Unpruned and historical learned-70 give the correct hotel; VisionZip-70 gives the time.
 The learned output predates the corrected supervision run in Section~\ref{sec:p2}.}
@@ -310,9 +310,9 @@ thresholds, not of retraining. Table~\ref{tab:p1} summarizes both protocols.
 
 \begin{figure}[!t]
 \centering
-\includegraphics[width=.78\textwidth]{fig_signal.png}
-\caption{Smart-Val resolution-label prediction. Left: training-free full-set precheck at
-the lower pixel cap. Right: test AUC for P1 and the matched mean-relevance baseline at the
+\includegraphics[width=\linewidth]{fig_signal.pdf}
+\caption{Smart-Val resolution-label prediction. (a)~Training-free full-set precheck at
+the lower pixel cap. (b)~Test AUC for P1 and the matched mean-relevance baseline at the
 higher cap; both use the same three 105-item test sets. The two panels use different
 protocols and should not be compared directly.}
 \label{fig:signal}
