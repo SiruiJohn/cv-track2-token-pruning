@@ -1,0 +1,46 @@
+{
+ "task": "ocrbench",
+ "model": "visionzip",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "min_pixels": 262144,
+ "max_pixels": 1048576,
+ "route": "p1",
+ "resize_ratio": 0.0,
+ "n": 1000,
+ "latency_s": {
+  "mean": 1.5464802671070026,
+  "median": 1.163191531999928
+ },
+ "latency_includes_routing": true,
+ "route_latency_fraction": 0.20866591135861676,
+ "peak_gib": 11.421882152557373,
+ "peak_memory": "max_memory_allocated over the whole process, including weights",
+ "final_score_of_1000": 734,
+ "per_category": {
+  "Regular Text Recognition": 46,
+  "Irregular Text Recognition": 45,
+  "Artistic Text Recognition": 45,
+  "Handwriting Recognition": 25,
+  "Digit String Recognition": 28,
+  "Non-Semantic Text Recognition": 42,
+  "Scene Text-centric VQA": 175,
+  "Doc-oriented VQA": 128,
+  "Key Information Extraction": 151,
+  "Handwritten Mathematical Expression Recognition": 49
+ },
+ "estimated_total_tokens": 389008,
+ "estimated_mean_retained_tokens": 389.0,
+ "thresholds": [
+  -0.725853,
+  1.212287
+ ],
+ "feature_min_pixels": 262144,
+ "tier_counts": {
+  "50": 586,
+  "70": 242,
+  "100": 172
+ },
+ "tier100": "VZ_PASSTHROUGH=1 inside the eager VisionZip module"
+}
