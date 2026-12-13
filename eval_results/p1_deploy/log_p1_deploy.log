@@ -1,0 +1,66 @@
+== step 0: gpu and assets ==
+GPU 0: NVIDIA A800-SXM4-40GB (UUID: GPU-e67ee89c-0198-e04c-934e-5c630e097019)
+datasets: /root/cv/data/datasets
+torch 2.6.0+cu124 cuda True
+ocrbench tiers={'50': 587, '70': 243, '100': 170} mismatches=0
+chartqa tiers={'50': 837, '70': 815, '100': 848} mismatches=0
+mme tiers={'50': 2320, '70': 54, '100': 0} mismatches=0
+TIER_OK frozen cutoffs reproduce the offline routes
+== routed P1 ==
+== ocrbench_p1 ==
+ocrbench_p1_FAIL
+SCORE ocrbench got=734 offline_replay=730.0
+TIER_MISMATCH ocrbench got={'50': 586, '70': 242, '100': 172} expected={'50': 587, '70': 243, '100': 170}
+thresholds stay frozen; inspect tier assignment before any other change
+== chartqa_p1 ==
+chartqa_p1_FAIL
+SCORE chartqa got=77.48 offline_replay=77.72
+TIER_MISMATCH chartqa got={'50': 838, '70': 816, '100': 846} expected={'50': 837, '70': 815, '100': 848}
+thresholds stay frozen; inspect tier assignment before any other change
+== mme_p1 ==
+}
+SCORE mme got=1942 offline_replay=1946.0
+TIER_OK mme {'50': 2320, '70': 54, '100': 0}
+== fixed VisionZip-70, same pixel cap ==
+== ocrbench_vz70 ==
+ "estimated_total_tokens": 427504,
+ "estimated_mean_retained_tokens": 427.5
+}
+== chartqa_vz70 ==
+ "estimated_total_tokens": 1022692,
+ "estimated_mean_retained_tokens": 409.1
+}
+== mme_vz70 ==
+ "estimated_total_tokens": 1148250,
+ "estimated_mean_retained_tokens": 483.7
+}
+== Resize-70, same pixel cap ==
+== ocrbench_resize70 ==
+ "estimated_total_tokens": 427364,
+ "estimated_mean_retained_tokens": 427.4
+}
+== chartqa_resize70 ==
+ "estimated_total_tokens": 1022840,
+ "estimated_mean_retained_tokens": 409.1
+}
+== mme_resize70 ==
+ "estimated_total_tokens": 1147140,
+ "estimated_mean_retained_tokens": 483.2
+}
+== OCRBench fixed VisionZip-50 ==
+== ocrbench_vz50 ==
+ "estimated_total_tokens": 305137,
+ "estimated_mean_retained_tokens": 305.1
+}
+== table ==
+ocrbench_p1	score=734	tiers={'50': 586, '70': 242, '100': 172}	tokens=389008	lat=1.5464802671070026	peak=11.421882152557373	route_frac=0.20866591135861676
+chartqa_p1	score=77.48	tiers={'50': 838, '70': 816, '100': 846}	tokens=1079030	lat=0.7468631690727998	peak=11.415350914001465	route_frac=0.37445112994016677
+mme_p1	score=1942	tiers={'50': 2320, '70': 54, '100': 0}	tokens=882577	lat=0.8708385798580562	peak=11.408824443817139	route_frac=0.4725766376517441
+ocrbench_vz70	score=713	tiers=None	tokens=427504	lat=1.2693920594559822	peak=11.41541051864624	route_frac=0.0
+chartqa_vz70	score=74.36	tiers=None	tokens=1022692	lat=0.4687275303255941	peak=11.408966064453125	route_frac=0.0
+mme_vz70	score=1954	tiers=None	tokens=1148250	lat=0.4658467899427105	peak=11.40243911743164	route_frac=0.0
+ocrbench_resize70	score=783	tiers=None	tokens=427364	lat=0.9681259727330198	peak=9.070338726043701	route_frac=0.0
+chartqa_resize70	score=81.92	tiers=None	tokens=1022840	lat=0.39405539641040016	peak=9.070423126220703	route_frac=0.0
+mme_resize70	score=2009	tiers=None	tokens=1147140	lat=0.3866722689911519	peak=9.044947147369385	route_frac=0.0
+ocrbench_vz50	score=666	tiers=None	tokens=305137	lat=1.2568824500690061	peak=11.41541051864624	route_frac=0.0
+P1_DEPLOY_DONE
