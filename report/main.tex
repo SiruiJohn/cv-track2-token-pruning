@@ -528,9 +528,8 @@ heads are trained from scratch on that fold's dev items only. Seed-0 $\Delta$ ga
 $[7,31]$, $+15$ $[3,27]$, and $+12$ $[0,24]$ over fixed VisionZip-70
 (Table~\ref{tab:cap-disjoint}). The differences versus same-cost P1 are $+4$, $+8$, and
 $+6$, and every paired interval against P1 includes zero. Composed generation latencies on
-these folds again omit router forward; they are accounting identities under
-\path{eval_results/local_replay/}. ChartQA logs have no image identity that would support
-the same chart-level split.
+these folds again omit router forward and remain accounting identities over the fixed-tier
+logs. ChartQA logs have no image identity that would support the same chart-level split.
 
 \begin{table}[t]
 \centering\small
@@ -736,25 +735,6 @@ recovery experiments cover only the tested slot and depth interventions. Latency
 memory for VisionZip are the eager-attention numbers in Section~\ref{sec:runtime}. They are
 not FlashAttention or vLLM figures, and this report does not compare them with VisionThink.
 The same tables list the retained visual-token counts beside those timings.
-
-\subsection{Reproducibility}
-The workspace holds prediction logs, routing features and checkpoints, and the
-paired-statistics summaries. Nominal 10\% and 30\% OCRBench item logs are under
-\path{eval_results/ablation_budget/}.
-\path{scripts/bootstrap_ci.py} regenerates fixed-tier intervals, and
-\path{scripts/compose_eval.py --freeze-ocrbench} freezes the P1 route.
-\path{scripts/eval_token_cap_ocr.py} recreates the overlapping exact-cost replay.
-\path{scripts/replay_local.py} rebuilds composed latencies, the image-locked MME route,
-and the disjoint-fold table under \path{eval_results/local_replay/}. Integer costs and
-scores can be checked without loading the base VLM. The deployed suite is summarized under
-\path{eval_results/p1_deploy/}; the frozen cutoffs stay $-0.725853$ and $1.212287$.
-\path{scripts/remote/compute_caps.py} writes the token budgets in
-\path{eval_results/cost_round/caps.json}. Predictions, timing summaries, stage profiles,
-and out-of-memory traces are under \path{eval_results/cap_round/}.
-\path{scripts/remote/cost_profile.py} runs the stage measurements, and
-\path{scripts/remote/verify_cap_round.py} checks the completed run counts. Source data are
-the benchmarks cited above. The study does not release new human-subject data. Generative
-AI assistance was used for implementation, statistical checking, and language editing.
 
 \section{Conclusion}
 Attention-based selection outperforms matched random selection at the 50\% and 70\% OCRBench
