@@ -19,6 +19,7 @@
 \usepackage{graphicx}
 \usepackage{courier}
 \usepackage{placeins}
+\usepackage{float}
 \graphicspath{{figs/}}
 \hypersetup{pdftitle={Adaptive Visual Token Pruning for Vision-Language Models},
  pdfauthor={Computer Vision Final Project, Track 2}}
@@ -36,7 +37,9 @@ We evaluate visual token allocation for Qwen2.5-VL-3B with an adapted VisionZip
 implementation on OCRBench, ChartQA, and MME. At nominal 70\% retention, attention-based selection outperforms
 matched random selection by 45 correct OCRBench items and 2.84 percentage points on
 ChartQA; the MME interval includes zero. A matched 50\% random control confirms an
-OCRBench advantage of 50 items. Adding frozen question relevance to token selection shows
+OCRBench advantage of 50 items. On the same OCRBench pixel limits, nominal 30\% attention
+scores 580 against matched random 521, and nominal 10\% scores 341 against 343.
+Adding frozen question relevance to token selection shows
 no clear benefit on a 300-item OCRBench subset. A learned token scorer also scores below
 VisionZip once its supervision is regenerated with corrected multimodal positions and
 prompt formatting. At the sample level, a budget head predicts the Smart-Val resolution label
@@ -191,6 +194,10 @@ benchmark content and scoring prevent attributing this ordering to OCR density a
 Within OCRBench, key information extraction and document VQA contribute 82 of the 98 points
 lost by VisionZip-70 relative to the unpruned model (Figure~\ref{fig:cats}). At 50\%, VisionZip scores 665 against random's 615, showing that
 dominant-token allocation still matters in this OCRBench run. A cross-tier comparison to random-70 would miss that distinction.
+Appendix~\ref{app:lowbudget} uses the same pixel limits at nominal 30\% and 10\%
+($d=0.25$ and $d=0.05$). Attention scores 580 and 341; the matched random scores are 521 and 343.
+Those differences, $+59$ and $-2$, compare summary totals. Item-level logs for the four runs
+are not in this workspace, so the appendix does not report paired intervals.
 
 \begin{figure}[!htbp]
 \centering
@@ -776,7 +783,10 @@ The same tables list the retained visual-token counts with those timings.
 \subsection{Reproducibility}
 
 The project workspace contains prediction logs, feature/checkpoint inputs for routing,
-and the paired-statistics summaries. \path{scripts/bootstrap_ci.py} regenerates fixed-tier
+and the paired-statistics summaries. The nominal 10\% and 30\% OCRBench totals in
+Appendix~\ref{app:lowbudget} are the evaluation-machine summary scores. Their item logs
+are not archived here, so those two differences stay descriptive.
+\path{scripts/bootstrap_ci.py} regenerates fixed-tier
 intervals and \path{scripts/compose_eval.py --freeze-ocrbench} freezes the P1 route.
 \path{scripts/eval_token_cap_ocr.py} recreates the overlapping exact-cost replay in the
 local CPU project environment. \path{scripts/replay_local.py} rebuilds composed generation
@@ -795,8 +805,10 @@ Generative AI assistance
 was used for implementation, statistical checking, and language editing of this report.
 
 \section{Conclusion}
-Attention-based selection outperforms matched random selection at both tested OCRBench
-tiers and at 70\% on ChartQA. The tested frozen relevance fusion does not improve on attention,
+Attention-based selection outperforms matched random selection at the 50\% and 70\% OCRBench
+tiers and at 70\% on ChartQA. At 30\% the OCRBench point difference remains positive, and at
+10\% the two scores differ by two items (Appendix~\ref{app:lowbudget}).
+The tested frozen relevance fusion does not improve on attention,
 and the learned token selector's historical advantage does not survive the corrected
 supervision.
 Sample-level routing is more promising: fixed P1 thresholds improve results on two
@@ -818,12 +830,74 @@ and alternative feature towers.
 \bibliography{references}
 }
 
+\clearpage
 \appendix
+\section{Nominal 10\% and 30\% on OCRBench}
+\label{app:lowbudget}
+These four runs use the same full OCRBench set, eager VisionZip path, and pixel limits as the
+OCRBench rows of Table~\ref{tab:main}: minimum 262{,}144 pixels and maximum 1{,}048{,}576.
+The retention formula is the one in Section~\ref{sec:setup}, with dominant ratio $d=0.25$ at
+nominal 30\% and $d=0.05$ at nominal 10\%, and contextual ratio 0.05 in both cases.
+Random selection is one seed, 1234, and keeps the contextual merge and the slot count.
+Mean per-item latency is 1.15\,s and 1.271\,s for attention at 30\% and 10\%, and 1.21\,s and
+1.303\,s for the random runs.
+Table~\ref{tab:lowbudget} gives the totals.
+The differences are summary subtractions, not paired bootstrap intervals.
+At 30\%, document-oriented VQA contributes 40 of the $+59$ items (94 versus 54), scene-text VQA
+contributes 22 (148 versus 126), and key information extraction contributes 10 (80 versus 70).
+At 10\%, scene-text VQA is higher for attention by 14 items, while handwritten expressions and
+non-semantic text are lower by 10 and 9, and the totals differ by 2.
+
+\begin{table}[H]
+\centering
+\small
+\caption{OCRBench correct counts out of 1{,}000 at nominal 10\% and 30\% retention.
+Attention minus random is a difference of summary totals.
+The runs are full-set eager evaluations with the pixel limits above and random seed 1234.}
+\label{tab:lowbudget}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Budget & Attention & Random & Difference \\
+\midrule
+30\% ($d=0.25$) & 580 & 521 & $+59$ \\
+10\% ($d=0.05$) & 341 & 343 & $-2$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Correct OCRBench items by question type for the runs in Table~\ref{tab:lowbudget}.
+Counts are the per-type sums from each run summary.}
+\label{tab:lowbudget-cats}
+\begin{tabular}{@{}p{2.05in}cccc@{}}
+\toprule
+Question type & \multicolumn{2}{c}{30\%} & \multicolumn{2}{c}{10\%} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+& Attn. & Rand. & Attn. & Rand. \\
+\midrule
+Regular text recognition & 45 & 46 & 45 & 45 \\
+Irregular text recognition & 42 & 44 & 39 & 40 \\
+Artistic text recognition & 44 & 45 & 41 & 45 \\
+Handwriting recognition & 25 & 25 & 22 & 21 \\
+Digit string recognition & 25 & 28 & 23 & 25 \\
+Non-semantic text recognition & 37 & 43 & 19 & 28 \\
+Scene text-centric VQA & 148 & 126 & 78 & 64 \\
+Doc-oriented VQA & 94 & 54 & 40 & 34 \\
+Key information extraction & 80 & 70 & 20 & 17 \\
+Handwritten mathematical expressions & 40 & 40 & 14 & 24 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
 \section{Ablations reported in the body}
 \label{app:ablations}
-The experiments above already contain every ablation this study ran.
-The tables here only restate those figures.
-They do not add a block-size grid, an allocation exponent other than the three $\alpha$ values below, a second question-pooling rule, or an alternate anchor sampler, because those measurements are not in this report.
+Section~\ref{app:lowbudget} is the new OCRBench budget measurement.
+The tables in this section only restate figures from the body.
+This report still has no block-size grid, no allocation exponent other than the three $\alpha$ values below, no second question-pooling rule, and no alternate anchor sampler.
 
 \begin{table}[t]
 \centering
