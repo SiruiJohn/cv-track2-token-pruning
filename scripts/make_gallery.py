@@ -1,4 +1,7 @@
-# Sample gallery + spatial-signal heatmaps for the report.
+# Sample gallery + spatial-signal heatmaps.
+# The report figures for example 505 and the fixed-tier / Smart-Val panels are
+# drawn by scripts/redraw_paper_figs.py. This file still builds the archived
+# cards and, with --heatmaps, the CUDA token grids.
 # Cards: OCRBench cases where vanilla is right, attention-70% wrong, learned-70%
 # right (recovery cases). Heatmaps: per-token attention importance s_attn vs
 # question relevance s_rel on the post-merge grid (needs the patched VZ visual,
