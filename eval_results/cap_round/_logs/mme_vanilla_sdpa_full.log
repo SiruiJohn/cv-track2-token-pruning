@@ -1,0 +1,62 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:16<00:16, 16.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:21<00:00,  9.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:21<00:00, 10.77s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.48, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 136 examples [00:00, 651.39 examples/s]Generating train split: 816 examples [00:00, 2738.03 examples/s]Generating train split: 1224 examples [00:02, 367.36 examples/s]Generating train split: 1496 examples [00:07, 153.82 examples/s]Generating train split: 1632 examples [00:07, 162.21 examples/s]Generating train split: 2374 examples [00:07, 361.73 examples/s]Generating train split: 2374 examples [00:07, 304.28 examples/s]
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[100/2374] last100_mean=0.71s peak=11.15GiB
+[200/2374] last100_mean=1.00s peak=11.22GiB
+[300/2374] last100_mean=1.02s peak=11.22GiB
+[400/2374] last100_mean=1.01s peak=11.22GiB
+[500/2374] last100_mean=0.54s peak=11.22GiB
+[600/2374] last100_mean=0.21s peak=11.22GiB
+[700/2374] last100_mean=0.20s peak=11.22GiB
+[800/2374] last100_mean=0.20s peak=11.22GiB
+[900/2374] last100_mean=0.22s peak=11.22GiB
+[1000/2374] last100_mean=0.38s peak=11.22GiB
+[1100/2374] last100_mean=0.96s peak=11.22GiB
+[1200/2374] last100_mean=0.41s peak=11.22GiB
+[1300/2374] last100_mean=0.94s peak=11.22GiB
+[1400/2374] last100_mean=1.10s peak=11.22GiB
+[1500/2374] last100_mean=1.08s peak=11.22GiB
+[1600/2374] last100_mean=1.08s peak=11.22GiB
+[1700/2374] last100_mean=0.49s peak=11.22GiB
+[1800/2374] last100_mean=0.32s peak=11.22GiB
+[1900/2374] last100_mean=0.32s peak=11.22GiB
+[2000/2374] last100_mean=0.33s peak=11.22GiB
+[2100/2374] last100_mean=0.34s peak=11.22GiB
+[2200/2374] last100_mean=0.55s peak=11.22GiB
+[2300/2374] last100_mean=0.57s peak=11.22GiB
+{
+ "task": "mme",
+ "model": "vanilla",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "sdpa",
+ "max_pixels": 1048576,
+ "n": 2374,
+ "latency_s": {
+  "mean": 0.6070041685025626,
+  "median": 0.3587711689979187
+ },
+ "peak_gib": 11.224324226379395,
+ "mme_perception": 1601.32,
+ "mme_cognition": 630.0,
+ "mme_total": 2231.32,
+ "raw_acc_pct": 85.34,
+ "pairs_skipped": 0,
+ "per_category": {
+  "code_reasoning": 162.5,
+  "artwork": 141.0,
+  "celebrity": 141.76,
+  "numerical_calculation": 132.5,
+  "text_translation": 200.0,
+  "count": 168.33,
+  "color": 175.0,
+  "commonsense_reasoning": 135.0,
+  "position": 163.33,
+  "OCR": 110.0,
+  "landmark": 181.0,
+  "scene": 156.75,
+  "existence": 190.0,
+  "posters": 174.15
+ }
+}

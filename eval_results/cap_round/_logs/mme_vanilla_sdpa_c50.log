@@ -1,0 +1,61 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:13<00:13, 13.84s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:19<00:00,  8.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:19<00:00,  9.55s/it]
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.48, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+[100/2374] last100_mean=0.28s peak=7.59GiB
+[200/2374] last100_mean=0.31s peak=7.59GiB
+[300/2374] last100_mean=0.31s peak=7.59GiB
+[400/2374] last100_mean=0.31s peak=7.59GiB
+[500/2374] last100_mean=0.24s peak=7.59GiB
+[600/2374] last100_mean=0.20s peak=7.59GiB
+[700/2374] last100_mean=0.20s peak=7.59GiB
+[800/2374] last100_mean=0.20s peak=7.59GiB
+[900/2374] last100_mean=0.22s peak=7.59GiB
+[1000/2374] last100_mean=0.27s peak=7.59GiB
+[1100/2374] last100_mean=0.30s peak=7.59GiB
+[1200/2374] last100_mean=0.26s peak=7.59GiB
+[1300/2374] last100_mean=0.29s peak=7.59GiB
+[1400/2374] last100_mean=0.30s peak=7.59GiB
+[1500/2374] last100_mean=0.31s peak=7.59GiB
+[1600/2374] last100_mean=0.31s peak=7.59GiB
+[1700/2374] last100_mean=0.30s peak=7.59GiB
+[1800/2374] last100_mean=0.29s peak=7.59GiB
+[1900/2374] last100_mean=0.29s peak=7.59GiB
+[2000/2374] last100_mean=0.30s peak=7.59GiB
+[2100/2374] last100_mean=0.27s peak=7.59GiB
+[2200/2374] last100_mean=0.30s peak=7.59GiB
+[2300/2374] last100_mean=0.32s peak=7.59GiB
+{
+ "task": "mme",
+ "model": "vanilla",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "sdpa",
+ "max_pixels": 339863,
+ "n": 2374,
+ "latency_s": {
+  "mean": 0.2773009189915228,
+  "median": 0.2817229940010293
+ },
+ "peak_gib": 7.593649864196777,
+ "mme_perception": 1598.25,
+ "mme_cognition": 636.43,
+ "mme_total": 2234.68,
+ "raw_acc_pct": 85.09,
+ "pairs_skipped": 0,
+ "per_category": {
+  "code_reasoning": 162.5,
+  "artwork": 140.0,
+  "celebrity": 141.76,
+  "numerical_calculation": 132.5,
+  "text_translation": 200.0,
+  "count": 168.33,
+  "color": 180.0,
+  "commonsense_reasoning": 141.43,
+  "position": 163.33,
+  "OCR": 110.0,
+  "landmark": 181.0,
+  "scene": 157.5,
+  "existence": 190.0,
+  "posters": 166.33
+ }
+}

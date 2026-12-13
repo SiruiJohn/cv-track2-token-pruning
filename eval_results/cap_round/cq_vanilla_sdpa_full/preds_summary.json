@@ -1,0 +1,17 @@
+{
+ "task": "chartqa",
+ "model": "vanilla",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "sdpa",
+ "max_pixels": 1048576,
+ "n": 2500,
+ "latency_s": {
+  "mean": 0.536806632401597,
+  "median": 0.5341505510004936
+ },
+ "peak_gib": 11.231822967529297,
+ "relaxed_overall_pct": 83.56,
+ "relaxed_human_pct": 72.4,
+ "relaxed_augmented_pct": 94.72
+}

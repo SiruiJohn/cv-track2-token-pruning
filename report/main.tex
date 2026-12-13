@@ -1,64 +1,61 @@
-% Track 2 project report. Build from this directory with pdflatex main.tex twice.
-% Replace the course label below with confirmed author/team metadata before submission.
-\documentclass[11pt]{article}
-\usepackage[margin=1in]{geometry}
-\usepackage{newtxtext,newtxmath}
-\usepackage{booktabs,placeins}
-\usepackage{graphicx}
+% Track 2 project report in the CVPR 2026 two-column visual style.
+% Course report in CVPR visual style; not a submission-compliance claim.
+% Build from this directory (cvpr.sty and ieeenat_fullname.bst sit beside main.tex):
+%   pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage{placeins}
 \graphicspath{{figs/}}
-\usepackage{caption}
-\captionsetup{font=small}
-\usepackage[hidelinks]{hyperref}
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
 \hypersetup{pdftitle={Adaptive Visual Token Pruning for Vision-Language Models},
  pdfauthor={Computer Vision Final Project, Track 2},pdfsubject={Controlled evaluation of visual token selection and budget routing}}
-\raggedbottom
-\setcounter{topnumber}{3}
-\setcounter{bottomnumber}{2}
-\setcounter{totalnumber}{4}
-\renewcommand{\topfraction}{.86}
-\renewcommand{\bottomfraction}{.70}
-\renewcommand{\textfraction}{.12}
-\renewcommand{\floatpagefraction}{.72}
+
+\title{Adaptive Visual Token Pruning for Vision--Language Models\\
+\large A Controlled Study of Selection, Routing, and Recovery}
+\author{Computer Vision Final Project\\Track 2\\November 2026}
 
 \begin{document}
-\begin{center}
-{\LARGE\bfseries Adaptive Visual Token Pruning\\[3pt] for Vision--Language Models\par}
-\vspace{8pt}
-{\large A controlled study of selection, routing, and recovery\par}
-\vspace{8pt}
-{Computer Vision Final Project \quad $\vert$ \quad Track 2 \quad $\vert$ \quad November 2026\par}
-\end{center}
+\maketitle
 
 \begin{abstract}
-We evaluate visual token allocation for Qwen2.5-VL-3B using a patched VisionZip port on
-OCRBench, ChartQA, and MME. At nominal 70\% retention, attention-based selection beats
+We evaluate visual token allocation for Qwen2.5-VL-3B with an adapted VisionZip
+implementation on OCRBench, ChartQA, and MME. At nominal 70\% retention, attention-based selection outperforms
 matched random selection by 45 correct OCRBench items and 2.84 percentage points on
 ChartQA; the MME interval includes zero. A matched 50\% random control confirms an
 OCRBench advantage of 50 items. Adding frozen question relevance to token selection shows
-no clear benefit on a 300-item OCRBench subset. A learned token scorer also trails
-VisionZip after re-mining its supervision with corrected multimodal positions and prompt
-formatting. At the sample level, a budget head predicts the Smart-Val resolution label
+no clear benefit on a 300-item OCRBench subset. A learned token scorer also scores below
+VisionZip once its supervision is regenerated with corrected multimodal positions and
+prompt formatting. At the sample level, a budget head predicts the Smart-Val resolution label
 with mean held-out AUC 0.823 versus 0.616 for mean relevance on the same splits. Fixed
 Smart-Val thresholds improve on fixed 70\% pruning on OCRBench and ChartQA, but transfer
 poorly to MME. We also train routers to predict answer correctness or adjacent-tier gains.
 In-domain ChartQA results trend upward, with intervals versus fixed-threshold routing
 reaching or crossing zero. In a CPU replay at the same estimated aggregate visual-token
-cost as fixed VisionZip-70\%, a direct-gain router answers 10, 8, and 18 more OCRBench
-items across three overlapping holdouts. Only the last interval excludes zero, and all
-three intervals against the equally budgeted P1 rule include zero. The tested late-layer
-reinjection does not recover accuracy. Taken together, these results support adaptive
-routing as a useful allocation strategy, but do not establish that gain supervision
-consistently beats simple rules or that token savings translate into deployment speedups.
+cost as fixed VisionZip-70\%, the direct-gain router with training seed~0 answers 10, 8, and
+18 more OCRBench items across three overlapping holdouts; the other seeds preserve the
+direction but are not additional independent replications. Only the last seed-0 interval
+excludes zero, and all seed-0 intervals against the equally budgeted P1 rule include zero.
+A follow-up replay on three category-stratified folds with disjoint eval sets shows the same
+qualitative pattern. The tested late-layer reinjection does not recover accuracy. Composed
+generation latencies assembled from the saved tier logs do not include a router forward and
+are not a substitute for measuring a deployed adaptive system. In a separate A800 evaluation
+at nearly matched mean visual-token counts, reducing image resolution yields higher benchmark
+scores, lower generation latency, and lower peak GPU memory than post-encoder VisionZip at
+all tested matched points. Profiling shows nearly unchanged per-token decode time under eager
+attention. Doubling the OCRBench pixel cap leaves unpruned scores essentially unchanged while
+roughly doubling peak GPU memory; neither tested configuration completes the fourfold cap.
+Retained token count alone is not a reliable proxy for deployment cost.
 \end{abstract}
 
 \section{Introduction}
 Visual tokens can dominate the input sequence of a vision--language model (VLM). VisionZip
 reduces the sequence by selecting dominant tokens and merging information into contextual
-anchors~\cite{visionzip}. This leaves two separate allocation questions: at a fixed budget
-for one image, which tokens should survive? At a shared budget for many images, which
-images should receive more tokens? An image--question signal can be predictive at one scale
-without being useful at the other. A router that allocates more full-budget passes may also
-appear better simply because it spends more tokens on large images.
+anchors~\cite{visionzip}. This leaves two separate allocation questions: which tokens should survive a fixed
+per-image budget, and which images should receive more tokens under a shared budget. An
+image--question signal can be predictive at one scale without being useful at the other. A
+router that allocates more full-budget passes may also appear stronger simply because it
+assigns more tokens to large images.
 
 We test both questions in Qwen2.5-VL-3B-Instruct~\cite{qwen25vl}. First, matched random
 selectors isolate the contribution of dominant-token selection, and two question-aware
@@ -66,9 +63,12 @@ alternatives test frozen relevance and likelihood-based supervision. Second, we 
 resolution-label predictor, simple routing rules, and heads supervised by tier-specific
 correctness. We distinguish equal tier counts from equal total token cost and add a
 held-out OCRBench replay at exactly the same estimated cost as a fixed-tier baseline.
-Finally, we test whether changing the content of existing contextual anchors helps without
-allocating extra slots. The aim is to identify which gains survive their controls, not to
-establish a new benchmark record.
+We also test whether changing the content of existing contextual anchors improves
+accuracy without allocating extra slots. A separate GPU evaluation compares smaller images
+with post-encoder pruning at nearly matched mean visual-token counts, profiles the time and
+memory consumed by each inference stage, and tests whether pruning scales to larger image
+caps. The goal is to identify which gains survive their controls, not to maximize benchmark
+scores.
 
 \section{Related Work}
 FastV discards visual tokens inside the language model~\cite{fastv}; SparseVLM also uses
@@ -89,18 +89,22 @@ Work on text-guided recovery reinstates or merges tokens to preserve useful info
 \section{Experimental Setup}
 \label{sec:setup}
 \paragraph{Model and preprocessing.}
-The full benchmark runs use Qwen2.5-VL-3B-Instruct, bf16, batch size one and greedy
-model generation on one NVIDIA A800. We use PyTorch 2.6.0+cu124, torchvision 0.21 and
-Transformers 4.49.0 on the A800. The main processor cap is 1,048,576 pixels, not an enforced
-square image size. OCRBench uses a minimum of 262,144 pixels; the separate ChartQA
+The full-benchmark runs use Qwen2.5-VL-3B-Instruct with bfloat16 precision, batch size
+one, and greedy decoding on one NVIDIA A800. We use PyTorch 2.6.0+cu124, torchvision 0.21 and
+Transformers 4.49.0 on the A800. The default processor cap is 1,048,576 pixels and constrains
+total pixel count rather than image side length. OCRBench uses a minimum of 262,144 pixels; the separate ChartQA
 in-domain generation uses 3,136. Feature extraction uses a 262,144-pixel minimum.
-VisionZip uses eager attention. In its Qwen2.5-VL port we trim \texttt{cache\_position}
-with the selected sequence, in addition to embeddings and position IDs.
+VisionZip and the matched random controls run with the eager attention implementation.
+The unpruned fixed-tier logs that supply Table~\ref{tab:main} and the offline routing
+outcomes use SDPA. Section~\ref{sec:runtime} later reports both implementations side by
+side; those dedicated scores are not interchangeable with Table~\ref{tab:main}. In our
+Qwen2.5-VL adaptation, \texttt{cache\_position} is truncated to the selected sequence, in
+addition to the input embeddings and position IDs.
 
 \paragraph{Fixed-budget controls.}
 For $N$ original visual tokens, nominal 50\% and 70\% VisionZip retain
 $\lfloor dN\rfloor + \max(\lfloor 0.05N\rfloor,1)$ tokens, with dominant ratio
-$d=0.45$ or $0.65$. Vanilla retains $N$. In a matched random run we replace the attention
+$d=0.45$ or $0.65$. Unpruned inference retains $N$. In a matched random run we replace the attention
 selection of the dominant tokens with a seeded random permutation, retaining the contextual
 merge path and slot counts. Random-70 is available on all three benchmarks; random-50 is
 available on OCRBench only. These are single seeded token-selection controls, not averages
@@ -122,21 +126,27 @@ for an item. A \emph{tier quota} fixes the number of assignments per tier. It do
 $\sum_i K_i$, where $K_i$ is the number of retained visual tokens for item $i$. We report
 nominal retention or mean item retention only when explicitly named; aggregate retention is
 $\sum_i K_i / \sum_i N_i$. When visual counts are inferred from the feature pass, we call
-this an estimate. Neither replay nor count estimates measure end-to-end speed or memory.
+this an estimate. Neither replay nor count estimates measure end-to-end speed or memory. Where we assemble
+per-item \texttt{latency\_s} values from the tier that supplied each answer, we call the
+result a \emph{composed} generation latency: it is a batch-1 accounting identity over
+separate fixed-tier runs, excludes router forward and feature extraction, and does not
+replace a GPU measurement of a mixed-tier deployment.
 
 \section{Within-Image Token Selection}
 \label{sec:results}
-\begin{table}[t]
+\begin{table*}[t]
 \centering\small
-\caption{Fixed-tier full-benchmark scores. OCRBench and MME use different point scales;
-ChartQA values are percentages. Retention tiers are nominal. Brackets give paired 95\%
-intervals for VisionZip minus random at the same tier. A dash indicates no random-50 run.}
+\caption{Fixed-tier full-benchmark scores from the A800 logs used for routing. OCRBench and
+MME use different point scales; ChartQA values are percentages. Retention tiers are nominal.
+Unpruned rows use SDPA; VisionZip and random rows use eager attention. Brackets give paired
+95\% intervals for VisionZip minus random at the same tier. A dash indicates no random-50 run.
+Section~\ref{sec:runtime} reports a later same-machine suite with different VisionZip scores.}
 \label{tab:main}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
 \toprule
 Condition & OCRBench & ChartQA (\%) & MME official \\
 \midrule
-Vanilla & 807 & 83.52 & 2231.58 \\
+Unpruned & 807 & 83.52 & 2231.58 \\
 VisionZip-70 & 709 & 74.36 & 1997.75 \\
 Random-70 & 664 & 71.52 & 1976.03 \\
 VisionZip-50 & 665 & 70.72 & 1966.85 \\
@@ -146,36 +156,35 @@ VisionZip-70 minus random & $45\ [25,64]$ & $2.84\ [1.56,4.12]$ & $21.72\ [-32.4
 VisionZip-50 minus random & $50\ [24,76]$ & -- & -- \\
 \bottomrule
 \end{tabular*}
-\end{table}
+\end{table*}
 
 \paragraph{Attention versus random.}
 Table~\ref{tab:main} shows positive attention-minus-random point estimates at 70\% on all
 three benchmarks. Only the OCRBench and ChartQA intervals exclude zero. As a descriptive
 normalization, Figure~\ref{fig:recovery} divides the difference by the corresponding
-vanilla-minus-random gap; the fractions are 31.5\%, 23.7\%, and 8.5\%. Differences in
+unpruned-minus-random gap; the fractions are 31.5\%, 23.7\%, and 8.5\%. Differences in
 benchmark content and scoring prevent attributing this ordering to OCR density alone.
 Within OCRBench, key information extraction and document VQA contribute 82 of the 98 points
-lost by VisionZip-70 relative to vanilla (Figure~\ref{fig:cats}). At 50\%, VisionZip's
-665 versus random's 615 demonstrates that dominant-token allocation still matters in this
-OCRBench run. A cross-tier comparison to random-70 would miss that distinction.
+lost by VisionZip-70 relative to the unpruned model (Figure~\ref{fig:cats}). At 50\%, VisionZip scores 665 against random's 615, showing that
+dominant-token allocation still matters in this OCRBench run. A cross-tier comparison to random-70 would miss that distinction.
 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=.74\linewidth]{fig_recovery.png}
-\caption{Fraction of the vanilla-to-random gap closed by VisionZip at nominal 70\%:
-(VisionZip minus random) divided by (vanilla minus random), using each benchmark's
+\caption{Fraction of the unpruned-to-random gap closed by VisionZip at nominal 70\%:
+(VisionZip minus random) divided by (unpruned minus random), using each benchmark's
 fixed-tier metric from Table~\ref{tab:main}. These are descriptive ratios, not intervals.}
 \label{fig:recovery}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure*}[t]
 \centering
-\includegraphics[width=.94\linewidth]{fig_categories.png}
+\includegraphics[width=.82\textwidth]{fig_categories.png}
 \caption{OCRBench correct counts by question type; numbers in parentheses give category
 sizes. Learned-70 uses the corrected P2 supervision, not the historical scorer shown in
 Figure~\ref{fig:gallery}. It loses 14 KIE and 25 document-VQA items relative to VisionZip-70.}
 \label{fig:cats}
-\end{figure}
+\end{figure*}
 
 \subsection{Method A: Frozen Question Relevance}
 \label{sec:methoda}
@@ -191,12 +200,12 @@ attention selection. They do not rule out learned question-dependent token impor
 
 \subsection{P2: Learning Token Necessity}
 \label{sec:p2}
-On Smart-Train examples the unpruned model answers correctly, we zero one $8\times8$ block
-of visual embeddings at a time and measure the drop in teacher-forced gold-answer
-log-probability. We broadcast each block value to its tokens and min--max normalize within
+For Smart-Train examples that the unpruned model answers correctly, we set one $8\times8$
+block of visual embeddings to zero at a time and measure the drop in teacher-forced
+gold-answer log-probability. We broadcast each block value to its tokens and min--max normalize within
 an image. The scorer is a 1,573,377-parameter MLP, $6144\rightarrow256\rightarrow1$, over
 $[v_i;\bar q;v_i\odot\bar q]$, trained with MSE and a pairwise ranking loss. Its input
-is distinct from the sample-level vector in Section~\ref{sec:p1}. A corrected mining pass
+is distinct from the sample-level vector in Section~\ref{sec:p1}. A corrected supervision pass
 removes literal image placeholders and explicitly supplies multimodal rotary position IDs.
 It accepts 250 of 266 scanned samples in 513 seconds on the A800. MSE is 0.1164 and
 Spearman correlation is 0.4529 on the 50 examples also used to select the model. These
@@ -207,8 +216,9 @@ With corrected supervision, P2 scores 655 at 70\% and 597 at 50\%
 $[-94,-42]$. Relative to matched random, the differences are $-9$ $[-32,14]$ and $-18$
 $[-45,9]$. The historical scorer had reached 733 at 70\% and 632 at 50\%; its 70\% advantage
 over VisionZip was already uncertain ($+24$ $[-4,53]$). The rerun does not reproduce that
-point advantage. Because two mining changes were made together, it does not isolate the
-effect of either change or prove a general failure of likelihood-based supervision.
+point advantage. Because the two supervision changes were applied together, the rerun neither isolates
+the effect of either change nor establishes a general failure of likelihood-based
+supervision.
 
 \begin{figure}[!htbp]
 \centering
@@ -234,8 +244,8 @@ The Pearson score correlation on this example is 0.20.}
 \centering
 \includegraphics[width=.90\linewidth]{gallery_0.png}
 \caption{Archived OCRBench example 505. The question asks where breakfast is held.
-Vanilla and historical learned-70 give the correct hotel; VisionZip-70 gives the time.
-The learned output predates the corrected mining run in Section~\ref{sec:p2}.}
+Unpruned and historical learned-70 give the correct hotel; VisionZip-70 gives the time.
+The learned output predates the corrected supervision run in Section~\ref{sec:p2}.}
 \label{fig:gallery}
 \end{figure}
 
@@ -258,15 +268,15 @@ under a 1,048,576-pixel cap selects on validation only. Mean test AUC across thr
 split seeds is $0.8226\pm0.0456$ for the head versus $0.6157\pm0.0600$ for mean relevance
 on the same test items (mean $\pm$ seed SD; Figure~\ref{fig:signal}).
 
-\begin{figure}[!htbp]
+\begin{figure*}[t]
 \centering
-\includegraphics[width=\linewidth]{fig_signal.png}
+\includegraphics[width=.82\textwidth]{fig_signal.png}
 \caption{Smart-Val resolution-label prediction. Left: training-free full-set precheck at
 the lower pixel cap. Right: test AUC for P1 and the matched mean-relevance baseline at the
 higher cap; both use the same three 105-item test sets. The two panels use different
 protocols and should not be compared directly.}
 \label{fig:signal}
-\end{figure}
+\end{figure*}
 
 \paragraph{Fixed versus target-quantile routing.}
 The original P1 checkpoint supplies the logits for all routing results. Target-quantile
@@ -276,41 +286,77 @@ we obtain the numerical cutoffs $-0.725853$ and $1.212287$ from the 208 original
 selection examples and apply them unchanged to all targets. This tests transfer of the
 thresholds, not of retraining. Table~\ref{tab:p1} summarizes both protocols.
 
-\begin{table}[t]
+\begin{table*}[t]
 \centering\small
 \caption{Fixed and routed benchmark scores. Parentheses show estimated mean per-item retained
 fractions, not aggregate token cost. Random means and SDs for fixed P1 use 200 random
 routes matching that rule's realized tier counts. MME entries are correct items out of 2,374.}
 \label{tab:p1}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{2.3in}ccc@{}}
 \toprule
 Route & OCRBench & ChartQA (\%) & MME items \\
 \midrule
 Fixed VisionZip-70 & 709 & 74.36 & 1951 \\
-P1, target quantiles & 746 (0.705) & 76.96 (0.706) & 1964 (0.705) \\
-P1, fixed thresholds & 730 (0.632) & 77.72 (0.735) & 1946 (0.503) \\
+P1, target quantiles & 746 (0.7048) & 76.96 (0.7057) & 1964 (0.7051) \\
+P1, fixed thresholds & 730 (0.6323) & 77.72 (0.7345) & 1946 (0.5029) \\
 Random for fixed P1 & $700.14\pm5.91$ & $76.26\pm0.40$ & $1945.18\pm1.52$ \\
-Fixed $n_{\mathrm{vis}}$ rule & 755 (0.695) & 81.48 (0.949) & 1969 (0.767) \\
-Vanilla & 807 & 83.52 & 2027 \\
+Fixed $n_{\mathrm{vis}}$ rule & 755 (0.6945) & 81.48 (0.949) & 1969 (0.7672) \\
+Unpruned & 807 & 83.52 & 2027 \\
 \bottomrule
 \end{tabular*}
-\end{table}
+\end{table*}
 
 Fixed-threshold P1 gives $+21$ $[4,39]$ over fixed VisionZip-70 on OCRBench and
 $+3.36$ $[2.20,4.56]$ percentage points on ChartQA. Compared with target quantiles, the
-fixed rule spends less on OCRBench and loses 16 items $[-30,-3]$; on ChartQA it raises
+fixed rule allocates fewer tokens on OCRBench and loses 16 items $[-30,-3]$; on ChartQA it raises
 both mean item retention and accuracy. On MME only 54 items go to tier 70 and none to
-100, leaving fixed P1 close to its count-matched random control. Using $n_{\mathrm{vis}}$
-as the fixed-threshold score is competitive on OCRBench, but spends substantially more
-on ChartQA and underperforms its own count-matched random mean on ChartQA and MME.
-These protocol comparisons cannot isolate the effect of allocation at equal aggregate cost.
+100, leaving fixed P1 close to its count-matched random control. Locking each MME image
+(\texttt{question\_id}) to one tier---the mean of its two P1 logits under the same
+thresholds---changes the assignment of 12 image pairs but leaves the composed correct-item
+count at 1946 and does not change the composed mean latency relative to per-question
+routing. Using $n_{\mathrm{vis}}$ as the fixed-threshold score is competitive on OCRBench,
+but allocates substantially more on ChartQA and underperforms its own count-matched random
+mean on ChartQA and MME. These protocol comparisons cannot isolate the effect of allocation
+at equal aggregate cost.
+
+\paragraph{Composed generation latency.}
+From the same A800 tier logs we assemble per-item generation times for each fixed-threshold
+route (Table~\ref{tab:composed-lat}). On OCRBench, fixed-threshold P1 averages
+$1.0506$\,s versus $1.0589$\,s for fixed VisionZip-70 ($-0.0083$ $[-0.0331,0.0157]$). On
+ChartQA the same rule is slower ($0.4285$ versus $0.4166$\,s; $+0.0119$ $[0.0104,0.0134]$),
+and on MME it is essentially tied with VisionZip-70 ($0.4349$ versus $0.4370$\,s). These
+sums exclude router forward, feature extraction, and peak memory; they are not the
+stage-timed protocol of Section~\ref{sec:runtime} and cannot replace a mixed-tier GPU
+deployment measurement.
+
+\begin{table*}[t]
+\centering\small
+\caption{Composed mean generation latency (seconds per item) assembled from the A800
+fixed-tier logs. The difference row is fixed-threshold P1 minus fixed VisionZip-70 with
+exploratory paired 95\% intervals. Values come from the local replay summary and do not
+include routing overhead.}
+\label{tab:composed-lat}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Route & OCRBench & ChartQA & MME \\
+\midrule
+Fixed VisionZip-70 & 1.0589 & 0.4166 & 0.4370 \\
+P1, fixed thresholds & 1.0506 & 0.4285 & 0.4349 \\
+P1 minus VisionZip-70 & $-0.0083$ $[-0.0331,0.0157]$ & $+0.0119$ $[0.0104,0.0134]$ & $-0.0022$ $[-0.0027,-0.0017]$ \\
+P1, target quantiles & 1.0423 & 0.4265 & 0.4416 \\
+Fixed $n_{\mathrm{vis}}$ & 1.0876 & 0.4712 & 0.5591 \\
+Unpruned (SDPA) & 0.9752 & 0.4725 & 0.5657 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
 
 \paragraph{Frozen OCRBench composition.}
-The target-quantile P1 route uses 420/280/300 items at 50/70/100, a nominal mean fraction
-of 0.706. With VisionZip on both pruned tiers it scores 746 against $719.49\pm6.56$ for
-exact-count random tiering. Replacing only the 70\% selector with historical P2 gives
-766 ($+20$ $[6,34]$ vs. 746); replacing it with corrected P2 gives 729 ($-17$ $[-28,-6]$).
-These swaps hold the route fixed. The historical 766 is not the corrected system's score.
+The target-quantile P1 route uses 420/280/300 items at 50/70/100, a design mean retention of
+0.706 and a realized mean per-item retained fraction of 0.7048. With VisionZip on both pruned
+tiers it scores 746 against $719.49\pm6.56$ for exact-count random tiering. Replacing only
+the 70\% selector with historical P2 gives 766 ($+20$ $[6,34]$ vs. 746); replacing it with
+corrected P2 gives 729 ($-17$ $[-28,-6]$). These swaps hold the route fixed. The historical
+766 is not the corrected system's score.
 
 \subsection{Learning Correctness and Marginal Gain}
 \label{sec:gain}
@@ -359,7 +405,8 @@ and the higher cost of $\Delta$ relative to P1 makes a same-cost check necessary
 \subsection{OCRBench at Equal Estimated Aggregate Cost}
 \label{sec:cap}
 We replay the same holdouts and checkpoints on CPU, without training or answer generation.
-The cost matrix uses frozen-feature $n_{\mathrm{vis}}$ and the port's integer rounding.
+The cost matrix uses frozen-feature $n_{\mathrm{vis}}$ and the implementation's integer
+rounding.
 The feature and generation scripts use the same OCRBench pixel limits and small-crop
 handling. Total unpruned prompt lengths match across tiers, but their visual components
 were not logged independently. We therefore call the costs estimated throughout.
@@ -373,10 +420,10 @@ the dev distribution. Utilities increase by $(u-0.42)$ times the incremental cos
 50-to-70 and $(u-0.70)$ times the incremental cost for 70-to-100. The random baseline
 uses 200 seeded independent uniform percentile vectors in the same solver. It is not a
 uniform draw from all feasible routes. Held-out outcomes do not set the budget, utilities,
-or assignments. Tier counts are allowed to differ here; the fixed-tier control spends
-all of its budget at tier 70.
+or assignments. Tier counts are allowed to differ here; the fixed-tier control allocates its entire
+budget at tier 70.
 
-\begin{table}[t]
+\begin{table*}[t]
 \centering\small
 \caption{OCRBench replay with exactly matched estimated visual-token totals (about 69.87\%
 of original tokens in each split). All scores are correct counts out of 300. Random is
@@ -400,7 +447,7 @@ $\Delta$ minus same-cost P1 & $1\ [-9,11]$ & $8\ [-1,18]$ & $9\ [-1,20]$ \\
 $\Delta$ minus same-cost $n_{\mathrm{vis}}$ & $12\ [2,23]$ & $10\ [0,21]$ & $8\ [-2,18]$ \\
 \bottomrule
 \end{tabular*}
-\end{table}
+\end{table*}
 
 Table~\ref{tab:cap} shows that direct-$\Delta$ retains a positive point advantage over
 fixed VisionZip-70 at equal estimated cost in all nine split-by-seed runs. The seed-0
@@ -411,6 +458,44 @@ zero. The seed-averaged comparison against P1 excludes zero only on split 2
 replication. The result supports further investigation of gain-based allocation but not
 consistent superiority over the strongest simple rule. This is a batch replay at one
 operating point, not a streaming policy or speed measurement.
+
+\paragraph{Disjoint-fold exact-cost replay.}
+Because the three holdouts in Table~\ref{tab:cap} overlap, we also permute OCRBench
+categories with NumPy Generator seed~0, deal them round-robin into three folds, and place
+each item in exactly one eval set ($337$/$336$/$327$ items). The budget on each fold is the
+estimated retained-token sum of assigning that fold to VisionZip-70 (aggregate retention
+$0.6987$--$0.6988$). Direct-$\Delta$ heads are trained from scratch on that fold's
+dev items only. Table~\ref{tab:cap-disjoint} reports the held-out counts. Seed-0 $\Delta$
+gains $+19$ $[7,31]$, $+15$ $[3,27]$, and $+12$ $[0,24]$ over fixed VisionZip-70; the
+corresponding differences versus same-cost P1 are $+4$, $+8$, and $+6$, and every paired
+interval against P1 includes zero. Composed generation latencies on these folds again omit
+router forward and are recorded only as accounting identities in
+\path{eval_results/local_replay/}. ChartQA logs lack an image identity that would support
+an analogous chart-level split.
+
+\begin{table*}[t]
+\centering\small
+\caption{OCRBench exact-cost replay on three category-stratified folds with disjoint eval
+sets. Scores are correct counts on that fold. Bottom rows use exploratory paired 95\%
+intervals for $\Delta$ seed~0. Aggregate estimated retention matches VisionZip-70 on each
+fold.}
+\label{tab:cap-disjoint}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Method or comparison & Fold 0 ($n{=}337$) & Fold 1 ($n{=}336$) & Fold 2 ($n{=}327$) \\
+\midrule
+Estimated tokens, every route & 151,689 & 137,712 & 138,103 \\
+Fixed VisionZip-70 & 231 & 242 & 236 \\
+Same-cost P1 & 246 & 249 & 242 \\
+Same-cost $n_{\mathrm{vis}}$ & 232 & 242 & 238 \\
+$\Delta$ seed 0 & 250 & 257 & 248 \\
+$\Delta$ seeds 1 / 2 & 248 / 250 & 255 / 257 & 247 / 249 \\
+\midrule
+$\Delta$ minus fixed VisionZip-70 & $19\ [7,31]$ & $15\ [3,27]$ & $12\ [0,24]$ \\
+$\Delta$ minus same-cost P1 & $4\ [-6,14]$ & $8\ [-1,17]$ & $6\ [-5,17]$ \\
+\bottomrule
+\end{tabular*}
+\end{table*}
 
 \section{Recovery Without Extra Anchor Slots}
 \label{sec:recovery}
@@ -424,81 +509,217 @@ The end-to-end intervention adds pooled, mean-removed dropped-token features to 
 existing anchor rows in late decoder layers. It introduces no new attention slots.
 At nominal 50\%, null, uniform, last-quarter reinjection, and last-half reinjection score
 659, 665, 662, and 656 (Table~\ref{tab:r1}). At 70\%, last-half reinjection scores
-686 versus its same-runner null's 707 ($-21$ $[-38,-4]$). The comparison to historical
-VisionZip-70 (709) is descriptive: cross-runner logs lack enough identity fields to
-justify paired inference. Likewise, the positive 50\% uniform-minus-null end-to-end
+686 versus 707 for its same-run null variant ($-21$ $[-38,-4]$). The comparison with historical
+VisionZip-70 (709) is descriptive: logs from the two runs do not identify corresponding
+items, so paired inference is not justified. Likewise, the positive 50\% uniform-minus-null end-to-end
 point estimate must not be treated as a matched experiment with the likelihood probe.
 The results do not establish why other recovery mechanisms may succeed.
 
 \begin{table}[t]
 \centering\small
-\caption{Recovery scores on OCRBench. Standard uniform-merge scores are from the historical
-main harness. Only comparisons within the reinjection harness, including its null, support
-the reported paired intervals. The nominal tier is held fixed within each comparison.}
+\caption{Recovery scores on OCRBench. Standard uniform-merge scores are from the original
+evaluation pipeline. Only comparisons within the reinjection runs, including their null
+variant, support the reported paired intervals. The nominal tier is held fixed within each comparison.}
 \label{tab:r1}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc@{}}
 \toprule
 Variant & 50\% & 70\% \\
 \midrule
 Null-anchor content & 659 & 707 \\
-Standard uniform merge (main harness) & 665 & 709 \\
+Standard uniform merge (original pipeline) & 665 & 709 \\
 Reinjection, last quarter & 662 & -- \\
 Reinjection, last half & 656 & 686 \\
 \bottomrule
 \end{tabular*}
 \end{table}
 
+\section{Accuracy, Latency, and GPU Memory}
+\label{sec:runtime}
+\subsection{Image Resolution versus Post-Encoder Pruning}
+The exact-cost replay in Section~\ref{sec:cap} compares how a fixed token total is
+allocated across images. This section reports benchmark inference and compares two
+ways of reaching similar \emph{mean} visual-token counts at the language-model input:
+lowering the pixel cap before encoding (Resize) or pruning after encoding at the reference
+cap (VisionZip). We choose the resize caps per benchmark from image dimensions and the
+processor's rounding rules. The counts in Table~\ref{tab:runtime} are estimates and match
+only in aggregate, not per image. All resize runs use a 3,136-pixel minimum. The OCRBench
+unpruned and pruning runs use a 262,144-pixel minimum, which alone implies a mean token
+count above the 50\% target; the OCRBench resize runs therefore lower both the cap and
+the minimum.
+
+\begin{table*}[t]
+\centering\small
+\caption{Same-machine A800 results. Unpruned and VisionZip use a 1,048,576-pixel cap.
+Resize-70 and Resize-50 target the corresponding VisionZip mean input-token count;
+ChartQA and MME have no VisionZip-50 run in this evaluation. Scores are OCRBench correct
+out of 1,000, ChartQA relaxed accuracy (\%, 2,500 items), and MME official points
+(2,374 items). Time is mean synchronized generation latency per item (vision encoding,
+prefill, and decoding; excludes preprocessing and scoring). Peak is the maximum
+allocated GPU memory during the run, including model weights.}
+\label{tab:runtime}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrrrrr@{}}
+\toprule
+Benchmark & Configuration & Attention & Pixel cap & Mean visual tokens & Score & Time (s) & Peak (GiB) \\
+\midrule
+OCRBench & Unpruned & SDPA & 1,048,576 & 611.82 & 807 & 1.185 & 11.23 \\
+ & Unpruned & eager & 1,048,576 & 611.82 & 804 & 1.183 & 11.53 \\
+ & VisionZip-70 & eager & 1,048,576 & 427.50 & 713 & 1.338 & 11.53 \\
+ & Resize-70 & eager & 923,462 & 427.46 & 802 & 1.112 & 10.55 \\
+ & Resize-70 & SDPA & 923,462 & 427.46 & 808 & 1.105 & 10.33 \\
+ & VisionZip-50 & eager & 1,048,576 & 305.14 & 666 & 1.344 & 11.53 \\
+ & Resize-50 & eager & 529,983 & 304.80 & 783 & 1.066 & 8.26 \\
+ & Resize-50 & SDPA & 529,983 & 304.80 & 790 & 0.996 & 8.22 \\
+\midrule
+ChartQA & Unpruned & SDPA & 1,048,576 & 584.86 & 83.56 & 0.537 & 11.23 \\
+ & Unpruned & eager & 1,048,576 & 584.86 & 83.48 & 0.480 & 11.53 \\
+ & VisionZip-70 & eager & 1,048,576 & 409.08 & 74.36 & 0.492 & 11.53 \\
+ & Resize-70 & SDPA & 363,397 & 409.07 & 82.32 & 0.416 & 7.66 \\
+ & Resize-50 & SDPA & 253,357 & 287.32 & 79.44 & 0.340 & 7.40 \\
+\midrule
+MME & Unpruned & SDPA & 1,048,576 & 692.14 & 2231.32 & 0.607 & 11.22 \\
+ & Unpruned & eager & 1,048,576 & 692.14 & 2237.69 & 0.485 & 11.52 \\
+ & VisionZip-70 & eager & 1,048,576 & 483.68 & 2004.25 & 0.478 & 11.52 \\
+ & Resize-70 & SDPA & 567,302 & 483.65 & 2233.82 & 0.380 & 8.37 \\
+ & Resize-50 & SDPA & 339,863 & 344.79 & 2234.68 & 0.277 & 7.59 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+On OCRBench, under the same eager attention implementation, Resize-70 and Resize-50
+score 89 and 117 points above pruning, with mean latency lower by 17\% and 21\% and peak
+memory lower by 0.98 and 3.27 GiB, respectively. With SDPA, Resize-70 also scores 7.96
+percentage points above VisionZip-70 on ChartQA and 229.57 official points above it on
+MME, with lower time and memory on both. These last two comparisons change the attention
+implementation as well as the compression method, so they describe the tested
+configurations rather than an isolated resizing effect. At the smaller Resize-50 point,
+MME scores 2234.68 versus 2231.32 for unpruned SDPA with about half the mean visual
+tokens. This is a descriptive comparison, not a test of equivalence. Scores in this section come from these dedicated runs and are not interchangeable with
+those in the selection and routing experiments: for example, VisionZip-70 scores 713 here
+versus 709 in Table~\ref{tab:main}, and the unpruned eager OCRBench score is 804 rather
+than the SDPA score 807 used for routing.
+
+\subsection{Stage-Level Inference Profiling}
+\label{sec:profile}
+We profile 150 evenly spaced OCRBench items at the reference cap. Every timed segment
+is bracketed by CUDA device synchronization, and we record a standalone vision forward,
+generation capped at one new token, and generation capped at 64. The one-token run includes the vision tower,
+selection and merging when enabled, language-model prefill, and first-token generation.
+For each item we subtract this time from the longer run and divide by its actual number
+of additional tokens. Generation can stop before 64, so the result is a per-token
+estimate, not a fixed-length decode benchmark or a directly instrumented kernel time.
+
+\begin{table}[t]
+\centering\small
+\caption{OCRBench profile medians (150 items), in milliseconds. Tower is the standalone
+vision forward; one token is the time through vision, prefill, and the first generated
+token; decode is the estimated time per additional token.}
+\label{tab:profile}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Configuration & Tower & One token & Decode/token \\
+\midrule
+Unpruned, SDPA & 174.9 & 219.5 & 44.6 \\
+Unpruned, eager & 143.7 & 193.9 & 48.9 \\
+VisionZip-70 & 142.2 & 199.0 & 49.3 \\
+VisionZip-50 & 145.6 & 206.1 & 50.1 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The eager vision forward takes 142--146 ms and produces the same mean 603.8 visual
+embeddings before pruning in all configurations. The implementation computes attention
+statistics inside the vision tower but does not shorten the tower's sequence; selection
+and merging are applied before language-model prefill. Neither first-token time nor
+per-token decode time improves over unpruned eager (Table~\ref{tab:profile}). Selection overhead can offset savings from the
+shorter decoder input, but the profile does not isolate these costs. The nearly
+unchanged per-token time is consistent with decoding being dominated by access to the
+model weights rather than by the attention memory saved through pruning; the profile does
+not measure memory bandwidth directly. With eager attention, peak allocation is about
+11.52 GiB with or without pruning; the standalone vision pass already reaches
+11.51--11.52 GiB. A shorter decoder input cannot remove this earlier peak, whereas
+resizing reduces the sequence that enters the vision tower.
+
+\subsection{Scaling the OCRBench Pixel Cap}
+At a 2,097,152-pixel cap, the estimated mean visual sequence before pruning grows
+from 612 to 759 tokens. Table~\ref{tab:context} shows that unpruned SDPA gains only two
+correct items and unpruned eager loses one, while the two pruned configurations lose 10
+and 6 items, respectively. Unpruned SDPA mean generation latency rises from 1.185 to
+1.472 s, and its peak memory more than doubles. At a 4,194,304-pixel cap, unpruned SDPA
+and VisionZip-70 both stop after 442 of 1,000 items, each with a 26.17 GiB allocation
+request in vision attention on the 40 GB A800; the failure occurs in the vision stage,
+before pruning at the language-model input applies. No benchmark scores are reported at
+this cap.
+
+\begin{table}[t]
+\centering\small
+\caption{OCRBench at 1,048,576 and 2,097,152 pixels. Arrows show the change from the
+lower to the higher cap. Scores are correct items out of 1,000.}
+\label{tab:context}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Configuration & Score (1M $\to$ 2M) & Peak GiB (1M $\to$ 2M) \\
+\midrule
+Unpruned, SDPA & $807\to809$ & $11.23\to23.09$ \\
+Unpruned, eager & $804\to803$ & $11.53\to24.47$ \\
+VisionZip-70 & $713\to703$ & $11.53\to24.47$ \\
+VisionZip-50 & $666\to660$ & $11.53\to24.47$ \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
 \section{Limitations and Reproducibility}
-We test one VLM scale, a patched pruning implementation, and a single exact-cost
-operating point. Attention control outcomes use one random-token seed per condition.
-The held-out OCRBench splits overlap, the ChartQA split is example-level, and intervals
-are conditional on the chosen routes rather than obtained by retraining and re-solving
-on each bootstrap sample. The nominal pruning ratios do not model routing overhead,
-vision-tower work, generated sequence length, or hardware memory. We make no claim of
-measured acceleration. P2's label changes were bundled, and the recovery experiments
-address only the tested slot and depth interventions.
+We test one VLM scale, one adapted pruning implementation, and a single family of
+exact-cost replay operating points. Attention control outcomes use one random-token seed
+per condition. The primary OCRBench holdouts overlap; the disjoint-fold replay removes
+that overlap but still reuses the same three fixed-tier answer logs. The ChartQA split is
+example-level, and intervals are conditional on the chosen routes rather than obtained by
+retraining and re-solving on each bootstrap sample. Runtime results cover batch-one
+generation on one GPU and do not measure the cost of a deployed adaptive router or batched
+serving. Composed latencies assembled from fixed-tier logs likewise omit router forward,
+feature extraction, and mixed-tier peak memory. The matched means allow different
+per-image token allocations, and output lengths may differ across methods. The cost
+comparisons are descriptive; they do not establish performance for pruning inside the
+vision tower or for other kernels and hardware. The P2 label changes were bundled, and the
+recovery experiments address only the tested slot and depth interventions.
 
 The project workspace contains prediction logs, feature/checkpoint inputs for routing,
 and the paired-statistics summaries. \path{scripts/bootstrap_ci.py} regenerates fixed-tier
 intervals and \path{scripts/compose_eval.py --freeze-ocrbench} freezes the P1 route.
-\path{scripts/eval_token_cap_ocr.py} recreates the exact-cost replay in the local CPU
-project environment. Its output includes per-item allocations, estimates, seeds, and
-input hashes under \path{eval_results/token_cap_ocr/}. The saved artifacts allow checking
-integer costs and scores without loading the base VLM. Source datasets are the benchmarks
-cited above; the study does not release new human-subject data. Generative AI assistance
+\path{scripts/eval_token_cap_ocr.py} recreates the overlapping exact-cost replay in the
+local CPU project environment. \path{scripts/replay_local.py} rebuilds composed generation
+latencies, the MME image-locked P1 route, and the disjoint-fold exact-cost table under
+\path{eval_results/local_replay/}. The saved artifacts allow checking integer costs and
+scores without loading the base VLM. For the GPU evaluation,
+\path{scripts/remote/compute_caps.py} estimates the token budgets in
+\path{eval_results/cost_round/caps.json}; the benchmark predictions, timing summaries,
+stage profiles, and out-of-memory traces are under \path{eval_results/cap_round/}.
+\path{scripts/remote/cost_profile.py} runs the stage measurements, and
+\path{scripts/remote/verify_cap_round.py} checks the completed run counts. Source datasets
+are the benchmarks cited above; the study does not release new human-subject data.
+Generative AI assistance
 was used for implementation, statistical checking, and language editing of this report.
 
 \section{Conclusion}
-Attention-based selection beats matched random selection at both tested OCRBench tiers
-and at 70\% on ChartQA. The tested frozen relevance fusion does not improve on attention,
-and the learned token selector's historical advantage does not survive corrected mining.
-Sample-level routing is more promising: fixed P1 thresholds help on two benchmarks but
-transfer poorly to MME. At the same estimated OCRBench token cost, the direct-gain router
-beats fixed pruning in point estimates, while its advantage over same-cost P1 remains
-uncertain. The strongest next test would evaluate a prespecified gain router and simple
-rules on independent images under measured token and runtime budgets.
+Attention-based selection outperforms matched random selection at both tested OCRBench
+tiers and at 70\% on ChartQA. The tested frozen relevance fusion does not improve on attention,
+and the learned token selector's historical advantage does not survive the corrected
+supervision.
+Sample-level routing is more promising: fixed P1 thresholds improve results on two
+benchmarks but transfer poorly to MME. At the same estimated OCRBench token cost, the
+direct-gain router outperforms fixed pruning in point estimates on both overlapping and
+disjoint holdouts, while its advantage over same-cost P1 remains uncertain. Composed
+generation latencies from the tier logs do not yet show a reliable speed benefit once
+routing overhead is acknowledged as unmeasured. At comparable mean token counts,
+lower-resolution inference gives a better accuracy, latency, and memory trade-off than the
+tested post-encoder pruning. VisionZip shortens the language-model input but leaves the
+peak allocation in the vision stage largely intact, even at a larger pixel cap. Future work
+should compare a prespecified router with simple resolution rules on independent images
+under measured mixed-tier runtime and memory budgets.
 
 \FloatBarrier
-\begin{thebibliography}{99}\small
-\bibitem{visionzip} S.~Yang et al. VisionZip: Longer is better but not necessary in vision
-language models. \emph{CVPR}, 2025. arXiv:2412.04467.
-\bibitem{qwen25vl} S.~Bai et al. Qwen2.5-VL Technical Report. arXiv:2502.13923, 2025.
-\bibitem{fastv} L.~Chen, H.~Zhao, T.~Liu, S.~Bai, J.~Lin, C.~Zhou, and B.~Chang.
-An image is worth 1/2 tokens after layer 2: Plug-and-play inference acceleration for large
-vision-language models. \emph{ECCV}, 2024. arXiv:2403.06764.
-\bibitem{sparsevlm} Y.~Zhang et al. SparseVLM: Visual token sparsification for efficient
-vision-language model inference. arXiv:2410.04417, 2024.
-\bibitem{visionthink} S.~Yang et al. VisionThink: Smart and Efficient Vision Language Model
-via Reinforcement Learning. arXiv:2507.13348, 2025.
-\bibitem{recoverable} Y.~Chen et al. Recoverable compression: A multimodal vision token
-recovery mechanism guided by text information. arXiv:2409.01179, 2024.
-\bibitem{ocrbench} Y.~Liu et al. OCRBench: On the hidden mystery of OCR in large multimodal
-models. \emph{Science China Information Sciences}, 2024.
-\href{https://doi.org/10.1007/s11432-024-4235-6}{doi:10.1007/s11432-024-4235-6}.
-\bibitem{chartqa} A.~Masry et al. ChartQA: A benchmark for question answering about charts
-with visual and logical reasoning. \emph{Findings of ACL}, 2022.
-\href{https://doi.org/10.18653/v1/2022.findings-acl.177}{doi:10.18653/v1/2022.findings-acl.177}.
-\bibitem{mme} C.~Fu et al. MME: A comprehensive evaluation benchmark for multimodal large
-language models. arXiv:2306.13394, 2023.
-\end{thebibliography}
+{
+\small
+\bibliographystyle{ieeenat_fullname}
+\bibliography{references}
+}
 \end{document}

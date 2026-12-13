@@ -129,7 +129,7 @@ def main():
     parser.add_argument("--ocrbench-parquet", type=Path, required=True)
     parser.add_argument("--heatmaps", action="store_true", help="also recompute spatial maps on CUDA")
     args = parser.parse_args()
-    runs = [("Vanilla", load_scores("a800_vanilla_ocrbench")),
+    runs = [("Unpruned", load_scores("a800_vanilla_ocrbench")),
             ("VisionZip-70%", load_scores("a800_vz70_ocrbench")),
             ("Learned-70%", load_scores("a800_learned70_ocrbench"))]
     table = pq.read_table(args.ocrbench_parquet, columns=["image", "question", "answer", "question_type"])

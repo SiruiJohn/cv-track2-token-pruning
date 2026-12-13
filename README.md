@@ -32,7 +32,8 @@ correct items across three OCRBench holdouts, with only one interval excluding z
 The likelihood-distilled token selector's historical advantage does not survive
 corrected supervision (655 vs 709). Late-layer reinjection does not recover accuracy
 (−21 [−38, −4] vs its same-runner null). See `report/main.pdf` for all protocols
-and caveats.
+and caveats. The report uses the CVPR 2026 two-column visual style only; it is not
+prepared as a CVPR-compliant submission.
 
 ## Repository layout
 
@@ -56,7 +57,7 @@ third_party/VisionZip/   vendored patched VisionZip Qwen2.5-VL port (+ PATCHES.m
 eval_results/            per-item logs (JSONL) and summaries (JSON) for every run
 features/                per-item frozen-feature metadata (JSONL; tensors regenerable)
 models/                  trained routing heads (budget_head.pt, allocator.pt)
-report/                  final report (main.tex / main.pdf / figures)
+report/                  final report (main.tex / main.pdf / figures; CVPR 2026 style files)
 docs/                    project planning and setup notes
 ```
 
@@ -82,7 +83,15 @@ CPU-only, from the committed logs (no GPU needed):
 python scripts/bootstrap_ci.py                 # paired bootstrap intervals (schema v2)
 python scripts/eval_token_cap_ocr.py --self-test
 python scripts/eval_token_cap_ocr.py           # exact-cost OCRBench replay -> eval_results/token_cap_ocr/
+python scripts/replay_local.py                 # composed latency + disjoint-fold / MME image-lock replay
 python scripts/make_figs.py                    # regenerate report figures
+```
+
+Rebuild the report (any TeX Live with BibTeX; the CVPR 2026 style files are vendored
+in `report/`, see `report/TEMPLATE_SOURCE.md`):
+
+```bash
+cd report && pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
 ```
 
 GPU runs (single A800, bf16, greedy, `max_pixels=1048576`):

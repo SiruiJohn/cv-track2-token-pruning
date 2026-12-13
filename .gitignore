@@ -28,6 +28,10 @@ __pycache__/
 
 # ---- LaTeX build byproducts ----
 report/*.aux
+report/*.bbl
+report/*.blg
 report/*.log
 report/*.out
 report/*.synctex.gz
+report/*.fdb_latexmk
+report/*.fls

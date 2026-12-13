@@ -1,0 +1,28 @@
+{
+ "model": "visionzip",
+ "dominant": 0.65,
+ "contextual": 0.05,
+ "attn": "eager",
+ "max_pixels": 2097152,
+ "n": 1000,
+ "final_score_of_1000": 703,
+ "per_category": {
+  "Regular Text Recognition": 46,
+  "Irregular Text Recognition": 43,
+  "Artistic Text Recognition": 44,
+  "Handwriting Recognition": 27,
+  "Digit String Recognition": 29,
+  "Non-Semantic Text Recognition": 42,
+  "Scene Text-centric VQA": 172,
+  "Doc-oriented VQA": 123,
+  "Key Information Extraction": 128,
+  "Handwritten Mathematical Expression Recognition": 49
+ },
+ "latency_s": {
+  "mean": 1.5408178880409833,
+  "median": 0.95839887400507,
+  "p95": 4.0643799460012815,
+  "max": 9.370101681997767
+ },
+ "peak_gib": 24.472264766693115
+}
