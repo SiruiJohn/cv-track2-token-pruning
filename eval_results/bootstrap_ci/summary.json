@@ -364,6 +364,74 @@
       "seed": "15141577277153677809"
     },
     {
+      "comparison": "ocrbench_vz30_vs_rand30",
+      "benchmark": "ocrbench",
+      "a": "ablation_budget/ocr_vz30",
+      "b": "ablation_budget/ocr_rand30",
+      "inputs": [
+        {
+          "path": "eval_results/ablation_budget/ocr_vz30/preds.jsonl",
+          "sha256": "83e2e738cff62dedbce29e1ae6bac12c4a18301ffa2737902514f06e69c5deeb"
+        },
+        {
+          "path": "eval_results/ablation_budget/ocr_rand30/preds.jsonl",
+          "sha256": "efdb06b9a765019e335a99cf5153ea08565f3dc7507656459088fe0a596a6c0e"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 580.0,
+      "score_b": 521.0,
+      "diff": 59.0,
+      "ci95": [
+        29.0,
+        89.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared eval_bench order and idx; question_type checked; logs have no reference answer",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "108673472840809698"
+    },
+    {
+      "comparison": "ocrbench_vz10_vs_rand10",
+      "benchmark": "ocrbench",
+      "a": "ablation_budget/ocr_vz10",
+      "b": "ablation_budget/ocr_rand10",
+      "inputs": [
+        {
+          "path": "eval_results/ablation_budget/ocr_vz10/preds.jsonl",
+          "sha256": "b11a7bea2b2c1fb9d58ad4d4c400295140ace73413406657e290d39096d7c4a4"
+        },
+        {
+          "path": "eval_results/ablation_budget/ocr_rand10/preds.jsonl",
+          "sha256": "52a71c83dd82fdb629e345f88f340a893688205157b288eff8c744d5484ade45"
+        }
+      ],
+      "n": 1000,
+      "unit": "OCRBench score points (out of 1000)",
+      "score_a": 341.0,
+      "score_b": 343.0,
+      "diff": -2.0,
+      "ci95": [
+        -29.0,
+        25.0
+      ],
+      "status": "paired",
+      "alignment": {
+        "rule": "shared eval_bench order and idx; question_type checked; logs have no reference answer",
+        "verified_fields": [
+          "question_type"
+        ]
+      },
+      "resampling_unit": "item",
+      "seed": "180845322754186252"
+    },
+    {
       "comparison": "ocrbench_rand50_vs_rand70",
       "benchmark": "ocrbench",
       "a": "a800_b2rand50_ocrbench",

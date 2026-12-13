@@ -189,7 +189,10 @@ def compare(name, run_a, run_b, benchmark, *, cross_runner=False):
         policy = "range(300) mapped to round(i * 1000 / 300) from eval_ocrbench.py"
     elif benchmark == "ocrbench" and any("ground_truth" not in rows[0] for rows in (a, b)):
         required = ("question_type",)
-        policy = "shared dataset order and idx; historical learned log lacks answer and source fields"
+        if all("ground_truth" not in rows[0] for rows in (a, b)):
+            policy = "shared eval_bench order and idx; question_type checked; logs have no reference answer"
+        else:
+            policy = "shared dataset order and idx; historical learned log lacks answer and source fields"
     elif cross_runner:
         policy = "idx and category order checked across runners; identity unconfirmed"
     indices = list(zip(range(expected), right))
@@ -250,6 +253,8 @@ def main():
         (ocr, "ocrbench_learned70v2_vs_rand70", "a800_learned70v2_ocrbench", "a800_b2rand70_ocrbench"),
         (ocr, "ocrbench_learned50v2_vs_vz50", "a800_learned50v2_ocrbench", "a800_vz50_ocrbench"),
         (ocr, "ocrbench_vz50_vs_rand50", "a800_vz50_ocrbench", "a800_b2rand50_ocrbench"),
+        (ocr, "ocrbench_vz30_vs_rand30", "ablation_budget/ocr_vz30", "ablation_budget/ocr_rand30"),
+        (ocr, "ocrbench_vz10_vs_rand10", "ablation_budget/ocr_vz10", "ablation_budget/ocr_rand10"),
         (ocr, "ocrbench_rand50_vs_rand70", "a800_b2rand50_ocrbench", "a800_b2rand70_ocrbench"),
         (ocr, "ocrbench_learned50v2_vs_rand50", "a800_learned50v2_ocrbench", "a800_b2rand50_ocrbench"),
         ("r1", "r1_null50_vs_uniform50(vz50)", "null50_ocrbench", "a800_vz50_ocrbench"),

@@ -38,7 +38,8 @@ implementation on OCRBench, ChartQA, and MME. At nominal 70\% retention, attenti
 matched random selection by 45 correct OCRBench items and 2.84 percentage points on
 ChartQA; the MME interval includes zero. A matched 50\% random control confirms an
 OCRBench advantage of 50 items. On the same OCRBench pixel limits, nominal 30\% attention
-scores 580 against matched random 521, and nominal 10\% scores 341 against 343.
+scores 580 against matched random 521 ($+59$ $[29,89]$), and nominal 10\% scores 341 against 343
+($-2$ $[-29,25]$).
 Adding frozen question relevance to token selection shows
 no clear benefit on a 300-item OCRBench subset. A learned token scorer also scores below
 VisionZip once its supervision is regenerated with corrected multimodal positions and
@@ -196,8 +197,7 @@ lost by VisionZip-70 relative to the unpruned model (Figure~\ref{fig:cats}). At 
 dominant-token allocation still matters in this OCRBench run. A cross-tier comparison to random-70 would miss that distinction.
 Appendix~\ref{app:lowbudget} uses the same pixel limits at nominal 30\% and 10\%
 ($d=0.25$ and $d=0.05$). Attention scores 580 and 341; the matched random scores are 521 and 343.
-Those differences, $+59$ and $-2$, compare summary totals. Item-level logs for the four runs
-are not in this workspace, so the appendix does not report paired intervals.
+The paired differences are $+59$ $[29,89]$ and $-2$ $[-29,25]$. Only the 30\% interval excludes zero.
 
 \begin{figure}[!htbp]
 \centering
@@ -783,9 +783,8 @@ The same tables list the retained visual-token counts with those timings.
 \subsection{Reproducibility}
 
 The project workspace contains prediction logs, feature/checkpoint inputs for routing,
-and the paired-statistics summaries. The nominal 10\% and 30\% OCRBench totals in
-Appendix~\ref{app:lowbudget} are the evaluation-machine summary scores. Their item logs
-are not archived here, so those two differences stay descriptive.
+and the paired-statistics summaries. The nominal 10\% and 30\% OCRBench item logs are under
+\path{eval_results/ablation_budget/}.
 \path{scripts/bootstrap_ci.py} regenerates fixed-tier
 intervals and \path{scripts/compose_eval.py --freeze-ocrbench} freezes the P1 route.
 \path{scripts/eval_token_cap_ocr.py} recreates the overlapping exact-cost replay in the
@@ -806,8 +805,8 @@ was used for implementation, statistical checking, and language editing of this 
 
 \section{Conclusion}
 Attention-based selection outperforms matched random selection at the 50\% and 70\% OCRBench
-tiers and at 70\% on ChartQA. At 30\% the OCRBench point difference remains positive, and at
-10\% the two scores differ by two items (Appendix~\ref{app:lowbudget}).
+tiers and at 70\% on ChartQA. At 30\% the OCRBench interval excludes zero ($+59$ $[29,89]$); at
+10\% it includes zero ($-2$ $[-29,25]$; Appendix~\ref{app:lowbudget}).
 The tested frozen relevance fusion does not improve on attention,
 and the learned token selector's historical advantage does not survive the corrected
 supervision.
@@ -842,25 +841,27 @@ Random selection is one seed, 1234, and keeps the contextual merge and the slot 
 Mean per-item latency is 1.15\,s and 1.271\,s for attention at 30\% and 10\%, and 1.21\,s and
 1.303\,s for the random runs.
 Table~\ref{tab:lowbudget} gives the totals.
-The differences are summary subtractions, not paired bootstrap intervals.
+The differences are exploratory paired 95\% percentile bootstrap intervals on item scores
+(10{,}000 resamples), the same procedure as Table~\ref{tab:main}.
 At 30\%, document-oriented VQA contributes 40 of the $+59$ items (94 versus 54), scene-text VQA
 contributes 22 (148 versus 126), and key information extraction contributes 10 (80 versus 70).
 At 10\%, scene-text VQA is higher for attention by 14 items, while handwritten expressions and
-non-semantic text are lower by 10 and 9, and the totals differ by 2.
+non-semantic text are lower by 10 and 9. That paired interval includes zero.
 
 \begin{table}[H]
 \centering
 \small
 \caption{OCRBench correct counts out of 1{,}000 at nominal 10\% and 30\% retention.
-Attention minus random is a difference of summary totals.
-The runs are full-set eager evaluations with the pixel limits above and random seed 1234.}
+Attention minus random is an exploratory paired 95\% percentile bootstrap interval
+(10{,}000 item resamples). The runs are full-set eager evaluations with the pixel limits above
+and random seed 1234.}
 \label{tab:lowbudget}
 \begin{tabular}{@{}lccc@{}}
 \toprule
 Budget & Attention & Random & Difference \\
 \midrule
-30\% ($d=0.25$) & 580 & 521 & $+59$ \\
-10\% ($d=0.05$) & 341 & 343 & $-2$ \\
+30\% ($d=0.25$) & 580 & 521 & $+59$ $[29,89]$ \\
+10\% ($d=0.05$) & 341 & 343 & $-2$ $[-29,25]$ \\
 \bottomrule
 \end{tabular}
 \end{table}
