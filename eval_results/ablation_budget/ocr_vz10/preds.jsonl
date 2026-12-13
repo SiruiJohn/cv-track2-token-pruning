@@ -1,0 +1,1000 @@
+{"idx": 0, "latency_s": 1.68, "pred": "The text in the image reads \"Certi.\"", "score": 0, "question_type": "Regular Text Recognition"}
+{"idx": 1, "latency_s": 0.53, "pred": "The text in the image reads \"Friend.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 2, "latency_s": 0.53, "pred": "The text in the image reads \"Chain.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 3, "latency_s": 0.52, "pred": "The text in the image reads \"CLOSE.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 4, "latency_s": 0.56, "pred": "The text in the image reads \"MARKET\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 5, "latency_s": 0.57, "pred": "The text in the image reads \"EXTRA.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 6, "latency_s": 0.57, "pred": "The text in the image reads \"mobi\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 7, "latency_s": 0.61, "pred": "The text in the image reads \"COTTAGE.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 8, "latency_s": 0.57, "pred": "The text in the image reads \"AHEAD.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 9, "latency_s": 0.61, "pred": "The text in the image reads \"TIMES\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 10, "latency_s": 0.54, "pred": "The text in the image reads \"aires\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 11, "latency_s": 0.58, "pred": "The text in the image reads \"Kari.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 12, "latency_s": 0.59, "pred": "The text in the image reads \"VOTE.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 13, "latency_s": 0.86, "pred": "The text in the image reads \"WONDER.\"", "score": 0, "question_type": "Regular Text Recognition"}
+{"idx": 14, "latency_s": 0.55, "pred": "The text in the image reads \"GROUP\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 15, "latency_s": 0.54, "pred": "The text in the image reads \"UNDER\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 16, "latency_s": 0.55, "pred": "The text in the image reads \"Palace.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 17, "latency_s": 0.51, "pred": "The text in the image reads \"HIGH.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 18, "latency_s": 0.59, "pred": "The text in the image reads \"GROCERY\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 19, "latency_s": 0.58, "pred": "The text in the image reads \"GALLERY\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 20, "latency_s": 0.71, "pred": "The text in the image reads \"MOTORSPORTS.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 21, "latency_s": 0.6, "pred": "The text in the image reads \"UNITED\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 22, "latency_s": 0.56, "pred": "The text in the image reads \"WESTERN.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 23, "latency_s": 0.51, "pred": "The text in the image reads \"Colorado.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 24, "latency_s": 0.63, "pred": "The text in the image reads \"HOLLYWOOD.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 25, "latency_s": 0.6, "pred": "The text in the image reads \"AVENUE\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 26, "latency_s": 0.5, "pred": "The text in the image reads \"ZERO\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 27, "latency_s": 0.6, "pred": "The text in the image reads \"COLLEGE\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 28, "latency_s": 0.56, "pred": "The text in the image reads \"Zula.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 29, "latency_s": 0.55, "pred": "The text in the image reads \"Fitting.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 30, "latency_s": 0.67, "pred": "The text in the image reads \"FAHRENHEIT.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 31, "latency_s": 0.74, "pred": "The text in the image appears to be \"C4180\".", "score": 0, "question_type": "Regular Text Recognition"}
+{"idx": 32, "latency_s": 0.7, "pred": "The text in the image reads \"Richtungsangabe.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 33, "latency_s": 0.57, "pred": "The text in the image reads \"TIMES\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 34, "latency_s": 0.6, "pred": "The text in the image reads \"Tawney.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 35, "latency_s": 0.57, "pred": "The text in the image reads \"NATIONAL\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 36, "latency_s": 0.57, "pred": "The text in the image reads \"Contractors.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 37, "latency_s": 0.57, "pred": "The text in the image reads \"CANARY\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 38, "latency_s": 0.56, "pred": "The text in the image reads \"EUP\".", "score": 0, "question_type": "Regular Text Recognition"}
+{"idx": 39, "latency_s": 0.53, "pred": "The text in the image reads \"Students.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 40, "latency_s": 0.6, "pred": "The text in the image reads \"COPES\".", "score": 0, "question_type": "Regular Text Recognition"}
+{"idx": 41, "latency_s": 0.6, "pred": "The text in the image reads \"Vollmar.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 42, "latency_s": 0.6, "pred": "The text in the image reads \"PIGEONS.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 43, "latency_s": 0.61, "pred": "The text in the image reads \"GELD\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 44, "latency_s": 0.53, "pred": "The text in the image reads \"music.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 45, "latency_s": 0.56, "pred": "The text in the image reads \"systems\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 46, "latency_s": 0.52, "pred": "The text in the image reads \"lead.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 47, "latency_s": 0.53, "pred": "The text in the image reads \"Under.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 48, "latency_s": 0.53, "pred": "The text in the image reads \"orange.\"", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 49, "latency_s": 0.56, "pred": "The text in the image reads \"Borough\".", "score": 1, "question_type": "Regular Text Recognition"}
+{"idx": 50, "latency_s": 0.56, "pred": "The text in the image reads \"JOINT\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 51, "latency_s": 0.52, "pred": "The text in the image reads \"Thank.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 52, "latency_s": 0.53, "pred": "The text in the image reads \"coffee.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 53, "latency_s": 0.61, "pred": "The text in the image appears to be \"Experience.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 54, "latency_s": 0.66, "pred": "The word \"SALE\" is written in the image.", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 55, "latency_s": 0.56, "pred": "The text in the image reads \"exciting\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 56, "latency_s": 1.58, "pred": "I'm sorry, but I can't see any image attached to your question. Could you please provide more information or rephrase your question so that I can assist you better?", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 57, "latency_s": 0.6, "pred": "The text in the image reads \"CLOSING\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 58, "latency_s": 0.58, "pred": "The text in the image reads \"THREE.\"", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 59, "latency_s": 0.57, "pred": "The text in the image reads \"WORLD\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 60, "latency_s": 0.56, "pred": "The text in the image reads \"CARROLL\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 61, "latency_s": 0.56, "pred": "The text in the image reads \"Parliament.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 62, "latency_s": 0.64, "pred": "The word \"FITNESS\" is written in the image.", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 63, "latency_s": 0.52, "pred": "The text in the image reads \"Allen.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 64, "latency_s": 0.6, "pred": "The text in the image appears to be \"rent.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 65, "latency_s": 0.67, "pred": "The text in the image reads \"METHOIST.\"", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 66, "latency_s": 0.52, "pred": "The text in the image reads \"Triple.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 67, "latency_s": 0.55, "pred": "The text in the image reads \"ARTETA.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 68, "latency_s": 0.71, "pred": "The text in the image reads \"HUTCHINSON.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 69, "latency_s": 0.69, "pred": "The text in the image reads \"BIEERHOFF.\"", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 70, "latency_s": 0.53, "pred": "The text in the image reads \"TABLE\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 71, "latency_s": 0.52, "pred": "The text in the image reads \"mobile.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 72, "latency_s": 0.56, "pred": "The text in the image reads \"INVEST\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 73, "latency_s": 0.6, "pred": "The text in the image reads \"WIGAN.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 74, "latency_s": 0.6, "pred": "The text in the image reads \"DAIRY\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 75, "latency_s": 0.53, "pred": "The text in the image says \"SHOW\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 76, "latency_s": 0.53, "pred": "The text in the image reads \"Virgin.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 77, "latency_s": 0.56, "pred": "The text in the image reads \"ATTACK\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 78, "latency_s": 0.56, "pred": "The text in the image reads \"Payton.\"", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 79, "latency_s": 0.64, "pred": "The text in the image reads \"2019\".", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 80, "latency_s": 1.78, "pred": "The text in the image appears to be \"I'm sorry, but I can't see any text or image in this particular image. Could you please provide more details or rephrase your question?\"", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 81, "latency_s": 0.62, "pred": "The text in the image reads \"OVERNITE.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 82, "latency_s": 0.73, "pred": "The text in the image appears to be \"K10s\".", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 83, "latency_s": 0.53, "pred": "The text in the image reads \"this\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 84, "latency_s": 0.64, "pred": "The text in the image reads \"ANTONIO'S\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 85, "latency_s": 0.62, "pred": "The text in the image reads \"TELEPHONE.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 86, "latency_s": 0.63, "pred": "The text in the image reads \"CORNERS.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 87, "latency_s": 0.56, "pred": "The text in the image reads \"COUNTY\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 88, "latency_s": 0.73, "pred": "The text in the image reads \"TOREADOR DOMESTIC.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 89, "latency_s": 0.6, "pred": "The text in the image reads \"GAMBA\".", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 90, "latency_s": 0.53, "pred": "The text in the image reads \"Coffee.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 91, "latency_s": 0.61, "pred": "The text in the image reads \"LITTLETON.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 92, "latency_s": 0.61, "pred": "The text in the image reads \"AIHENS\".", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 93, "latency_s": 1.02, "pred": "The text in the image reads \"CORONADO\" and \"海之梦\" (Sea Dream).", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 94, "latency_s": 0.53, "pred": "The text in the image reads \"SUPER.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 95, "latency_s": 0.53, "pred": "The text in the image reads \"Security.\"", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 96, "latency_s": 1.17, "pred": "The text in the image appears to be \"HECHT\" followed by some smaller text that is not fully legible.", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 97, "latency_s": 0.53, "pred": "The text in the image reads \"S\".", "score": 0, "question_type": "Irregular Text Recognition"}
+{"idx": 98, "latency_s": 0.28, "pred": "BAKERY", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 99, "latency_s": 0.58, "pred": "The text in the image reads \"BRIDGE\".", "score": 1, "question_type": "Irregular Text Recognition"}
+{"idx": 100, "latency_s": 0.58, "pred": "The text in the image reads \"Marily\".", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 101, "latency_s": 0.57, "pred": "The text in the image reads \"Sutton.\"", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 102, "latency_s": 0.53, "pred": "The text in the image says \"Home.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 103, "latency_s": 0.57, "pred": "The text in the image reads \"WORLD.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 104, "latency_s": 0.54, "pred": "The text in the image reads \"巴\".", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 105, "latency_s": 0.6, "pred": "The text in the image reads \"Rustic.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 106, "latency_s": 0.65, "pred": "The word \"teach\" is written in the image.", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 107, "latency_s": 0.57, "pred": "The text in the image reads \"Jasmine.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 108, "latency_s": 0.57, "pred": "The text in the image reads \"LOVE\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 109, "latency_s": 0.57, "pred": "The text in the image reads \"Thankful.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 110, "latency_s": 0.53, "pred": "The text in the image reads \"LINE\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 111, "latency_s": 0.63, "pred": "The text in the image reads \"NEWSAGENCY\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 112, "latency_s": 0.62, "pred": "The text in the image reads \"WOODZILLA\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 113, "latency_s": 0.62, "pred": "The text in the image reads \"Playin'.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 114, "latency_s": 0.6, "pred": "The text in the image reads \"Poppi.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 115, "latency_s": 0.53, "pred": "The text in the image reads \"Times.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 116, "latency_s": 0.61, "pred": "The text in the image reads \"Wedding.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 117, "latency_s": 0.65, "pred": "The text in the image says \"appetit.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 118, "latency_s": 0.57, "pred": "The text in the image says \"Christmas.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 119, "latency_s": 0.58, "pred": "The text in the image reads \"FOOD.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 120, "latency_s": 0.56, "pred": "The text in the image says \"Soul.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 121, "latency_s": 0.53, "pred": "The text in the image reads \"GOOD.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 122, "latency_s": 0.57, "pred": "The text in the image reads \"Legins.\"", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 123, "latency_s": 0.58, "pred": "The text in the image says \"Chaos.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 124, "latency_s": 0.62, "pred": "The text in the image reads \"BOGUS.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 125, "latency_s": 0.52, "pred": "The text in the image reads \"GOOD.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 126, "latency_s": 0.63, "pred": "The text in the image reads \"CONDENSED.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 127, "latency_s": 0.52, "pred": "The text in the image reads \"YOUR\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 128, "latency_s": 1.13, "pred": "The text in the image appears to be \"GARF\" followed by some other characters that are not fully visible.", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 129, "latency_s": 0.88, "pred": "The text in the image reads \"Lion.\"", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 130, "latency_s": 3.08, "pred": "The text in the image appears to be \"Fucks\" with a stylized leaf or plant element next to it. The word \"Fucks\" is likely meant to be a misspelling of \"Fucks,\" which could be referring to the word \"fuck\" or another similar term. The leaf or plant element adds a decorative touch to the text.", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 131, "latency_s": 0.58, "pred": "The text in the image reads \"Willie.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 132, "latency_s": 0.53, "pred": "The text in the image says \"Christmas.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 133, "latency_s": 0.67, "pred": "The text in the image reads \"Together.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 134, "latency_s": 0.57, "pred": "The text in the image reads \"LIVE.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 135, "latency_s": 0.8, "pred": "The word \"Welcome\" is written in cursive script on a wooden surface.", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 136, "latency_s": 0.52, "pred": "The text in the image says \"Order\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 137, "latency_s": 0.66, "pred": "The text in the image reads \"Friday.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 138, "latency_s": 0.71, "pred": "The word \"CHARTS\" is written in the image.", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 139, "latency_s": 0.57, "pred": "The text in the image reads \"CRUNCH.\"", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 140, "latency_s": 0.59, "pred": "The text in the image reads \"NAILS\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 141, "latency_s": 0.55, "pred": "The text in the image reads \"KERN\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 142, "latency_s": 0.54, "pred": "The text in the image reads \"When.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 143, "latency_s": 0.6, "pred": "The text in the image reads \"BEFORE\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 144, "latency_s": 0.57, "pred": "The text in the image reads \"CLUB\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 145, "latency_s": 0.61, "pred": "The text in the image reads \"Rainbow.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 146, "latency_s": 0.58, "pred": "The text in the image reads \"Spring.\"", "score": 0, "question_type": "Artistic Text Recognition"}
+{"idx": 147, "latency_s": 0.53, "pred": "The text in the image says \"Face\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 148, "latency_s": 0.54, "pred": "The text in the image reads \"Fear.\"", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 149, "latency_s": 0.57, "pred": "The text in the image reads \"BOOTS\".", "score": 1, "question_type": "Artistic Text Recognition"}
+{"idx": 150, "latency_s": 0.58, "pred": "The text in the image reads \"Communities\".", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 151, "latency_s": 0.55, "pred": "The text in the image reads \"their\".", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 152, "latency_s": 0.55, "pred": "The text in the image reads \"bread.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 153, "latency_s": 0.54, "pred": "The text in the image reads \"playing.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 154, "latency_s": 0.76, "pred": "The text in the image appears to be \"6000\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 155, "latency_s": 0.61, "pred": "The text in the image reads \"gimly\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 156, "latency_s": 0.73, "pred": "The text in the image appears to be \"b_04\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 157, "latency_s": 0.74, "pred": "The text in the image appears to be \"m82e\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 158, "latency_s": 0.54, "pred": "The text in the image reads \"medium.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 159, "latency_s": 0.63, "pred": "The text in the image appears to be \"brought.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 160, "latency_s": 1.31, "pred": "The text in the image appears to be \"0ng\" followed by a small number or symbol, which could be a digit or a letter.", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 161, "latency_s": 0.52, "pred": "The text in the image reads \"Charles\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 162, "latency_s": 0.53, "pred": "The image contains the text \"hnd\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 163, "latency_s": 0.57, "pred": "The text in the image reads \"Ellen\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 164, "latency_s": 0.53, "pred": "The text in the image reads \"think\".", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 165, "latency_s": 0.61, "pred": "The text in the image reads \"Cotter.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 166, "latency_s": 0.57, "pred": "The text in the image reads \"TALK.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 167, "latency_s": 0.56, "pred": "The text in the image reads \"vcm\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 168, "latency_s": 0.59, "pred": "The text in the image reads \"experiments.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 169, "latency_s": 0.63, "pred": "The text in the image appears to be \"construction.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 170, "latency_s": 0.64, "pred": "The text in the image appears to be \"w.s.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 171, "latency_s": 0.56, "pred": "The text in the image reads \"abuse.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 172, "latency_s": 1.43, "pred": "The text in the image appears to be \"w\" followed by a small circle (indicating a lowercase 'w' with a subscript or superscript).", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 173, "latency_s": 0.72, "pred": "The text in the image appears to be \"Sho Chik.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 174, "latency_s": 0.61, "pred": "The text in the image reads \"thoroughly.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 175, "latency_s": 1.49, "pred": "I'm sorry, but I cannot see any image attached to your question. Please provide an image or a description of what you would like me to do with it.", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 176, "latency_s": 0.53, "pred": "The text in the image reads \"would\".", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 177, "latency_s": 0.69, "pred": "The text in the image appears to be \"609\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 178, "latency_s": 0.66, "pred": "The text in the image appears to be \"jup.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 179, "latency_s": 0.64, "pred": "The text in the image reads \"quarrel.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 180, "latency_s": 0.61, "pred": "The text in the image reads \"MCLD\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 181, "latency_s": 0.57, "pred": "The text in the image reads \"planned.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 182, "latency_s": 0.69, "pred": "The text in the image appears to be \"hewv\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 183, "latency_s": 0.53, "pred": "The text in the image reads \"red\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 184, "latency_s": 0.52, "pred": "The text in the image reads \"through.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 185, "latency_s": 0.56, "pred": "The text in the image reads \"evey\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 186, "latency_s": 0.6, "pred": "The text in the image appears to be \"service.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 187, "latency_s": 0.6, "pred": "The text in the image appears to be \"while\".", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 188, "latency_s": 0.6, "pred": "The text in the image appears to be \"most.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 189, "latency_s": 0.48, "pred": "The image contains the text \"fall\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 190, "latency_s": 0.51, "pred": "The text in the image reads \"facts.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 191, "latency_s": 1.53, "pred": "I'm sorry, but I cannot see any image attached to your question. Could you please provide more information or rephrase your question so that I can assist you better?", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 192, "latency_s": 0.58, "pred": "The text in the image reads \"underland\".", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 193, "latency_s": 0.64, "pred": "The text in the image appears to be \"hne.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 194, "latency_s": 0.54, "pred": "The text in the image reads \"Dover.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 195, "latency_s": 0.54, "pred": "The text in the image reads \"homage.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 196, "latency_s": 0.59, "pred": "The text in the image reads \"Nahrad.\"", "score": 0, "question_type": "Handwriting Recognition"}
+{"idx": 197, "latency_s": 0.53, "pred": "The text in the image reads \"male\".", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 198, "latency_s": 0.61, "pred": "The text in the image appears to be \"said.\"", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 199, "latency_s": 0.56, "pred": "The text in the image reads \"introduced\".", "score": 1, "question_type": "Handwriting Recognition"}
+{"idx": 200, "latency_s": 0.59, "pred": "The number in the image is 543.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 201, "latency_s": 0.63, "pred": "The number in the image is 1056.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 202, "latency_s": 0.55, "pred": "The number in the image is 20.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 203, "latency_s": 0.63, "pred": "The number in the image is 8178.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 204, "latency_s": 0.63, "pred": "The number in the image is 2580.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 205, "latency_s": 0.63, "pred": "The number in the image is 5603.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 206, "latency_s": 0.66, "pred": "The number in the image is 3818.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 207, "latency_s": 0.65, "pred": "The number in the image is 1684.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 208, "latency_s": 0.6, "pred": "The number in the image is 170.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 209, "latency_s": 0.68, "pred": "The number in the image is 92548.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 210, "latency_s": 0.67, "pred": "The number in the image is 25100.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 211, "latency_s": 0.59, "pred": "The number in the image is 725.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 212, "latency_s": 0.64, "pred": "The number in the image is 4053.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 213, "latency_s": 0.59, "pred": "The number in the image is 626.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 214, "latency_s": 0.62, "pred": "The number in the image is 3872.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 215, "latency_s": 0.66, "pred": "The number in the image is 33779.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 216, "latency_s": 0.67, "pred": "The number in the image is 52860.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 217, "latency_s": 0.68, "pred": "The number in the image is 13584.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 218, "latency_s": 0.68, "pred": "The number in the image is 10972.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 219, "latency_s": 0.63, "pred": "The number in the image is 5063.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 220, "latency_s": 0.67, "pred": "The number in the image is 10698.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 221, "latency_s": 0.6, "pred": "The number in the image is 207.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 222, "latency_s": 0.6, "pred": "The number in the image is 557.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 223, "latency_s": 0.65, "pred": "The number in the image is 6776.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 224, "latency_s": 0.65, "pred": "The number in the image is 8440.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 225, "latency_s": 0.59, "pred": "The number in the image is 189.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 226, "latency_s": 0.64, "pred": "The number in the image is 7936.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 227, "latency_s": 0.6, "pred": "The number in the image is 492.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 228, "latency_s": 0.69, "pred": "The number in the image is 10806.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 229, "latency_s": 0.65, "pred": "The number in the image is 1711.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 230, "latency_s": 0.6, "pred": "The number in the image is 800.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 231, "latency_s": 0.61, "pred": "The number in the image is 254.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 232, "latency_s": 0.68, "pred": "The number in the image is 15950.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 233, "latency_s": 0.64, "pred": "The number in the image is 4950.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 234, "latency_s": 0.64, "pred": "The number in the image is 1570.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 235, "latency_s": 0.64, "pred": "The number in the image is 1416.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 236, "latency_s": 0.65, "pred": "The number in the image is 1911.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 237, "latency_s": 0.64, "pred": "The number in the image is 7500.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 238, "latency_s": 0.59, "pred": "The number in the image is 796.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 239, "latency_s": 0.68, "pred": "The number in the image is 27299.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 240, "latency_s": 0.57, "pred": "The number in the image is 39.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 241, "latency_s": 0.63, "pred": "The number in the image is 3420.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 242, "latency_s": 0.64, "pred": "The number in the image is 8452.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 243, "latency_s": 0.6, "pred": "The number in the image is 123.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 244, "latency_s": 0.57, "pred": "The number in the image is 17.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 245, "latency_s": 0.64, "pred": "The number in the image is 2019.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 246, "latency_s": 0.64, "pred": "The number in the image is 1357.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 247, "latency_s": 0.65, "pred": "The number in the image is 7694.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 248, "latency_s": 0.6, "pred": "The number in the image is 300.", "score": 0, "question_type": "Digit String Recognition"}
+{"idx": 249, "latency_s": 0.7, "pred": "The number in the image is 280272.", "score": 1, "question_type": "Digit String Recognition"}
+{"idx": 250, "latency_s": 0.54, "pred": "The text in the image reads \"espt\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 251, "latency_s": 0.59, "pred": "The text in the image reads \"caionr\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 252, "latency_s": 0.64, "pred": "The text in the image reads \"DOINVSDA\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 253, "latency_s": 0.64, "pred": "The text in the image reads \"NLIADOG\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 254, "latency_s": 0.63, "pred": "The text in the image reads \"ianCpgm\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 255, "latency_s": 0.59, "pred": "The text in the image reads \"habiJ\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 256, "latency_s": 0.63, "pred": "The text in the image reads \"IISNAD\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 257, "latency_s": 0.6, "pred": "The text in the image reads \"OALFR\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 258, "latency_s": 0.55, "pred": "The text in the image reads \"tpt\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 259, "latency_s": 0.6, "pred": "The text in the image reads \"ANKBNIG\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 260, "latency_s": 0.6, "pred": "The text in the image reads \"idUnte\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 261, "latency_s": 0.6, "pred": "The text in the image reads \"FZZU\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 262, "latency_s": 0.65, "pred": "The text in the image reads \"ntishgwi\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 263, "latency_s": 0.6, "pred": "The text in the image reads \"fitnuf\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 264, "latency_s": 0.58, "pred": "The text in the image reads \"RIDE\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 265, "latency_s": 0.6, "pred": "The text in the image reads \"TISPP.\"", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 266, "latency_s": 0.57, "pred": "The text in the image reads \"VESREE\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 267, "latency_s": 0.61, "pred": "The text in the image reads \"yruo\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 268, "latency_s": 0.57, "pred": "The text in the image reads \"mae\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 269, "latency_s": 0.56, "pred": "The text in the image reads \"wenarr\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 270, "latency_s": 0.61, "pred": "The text in the image reads \"rievesec\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 271, "latency_s": 0.57, "pred": "The text in the image reads \"llac\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 272, "latency_s": 0.61, "pred": "The text in the image reads \"akwrit.\"", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 273, "latency_s": 0.61, "pred": "The text in the image reads \"hetha.\"", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 274, "latency_s": 0.66, "pred": "The text in the image reads \"sourcian\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 275, "latency_s": 0.57, "pred": "The text in the image reads \"ewek\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 276, "latency_s": 0.57, "pred": "The text in the image reads \"anbk\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 277, "latency_s": 0.61, "pred": "The text in the image reads \"tniU\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 278, "latency_s": 0.56, "pred": "The text in the image reads \"coloca.\"", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 279, "latency_s": 0.61, "pred": "The text in the image reads \"melted.\"", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 280, "latency_s": 0.61, "pred": "The text in the image reads \"cstuk\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 281, "latency_s": 0.68, "pred": "The text in the image reads \"oCwts\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 282, "latency_s": 0.57, "pred": "The text in the image reads \"PEACE\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 283, "latency_s": 0.57, "pred": "The text in the image reads \"beab\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 284, "latency_s": 0.61, "pred": "The text in the image reads \"TREBE.\"", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 285, "latency_s": 0.57, "pred": "The text in the image reads \"eeew\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 286, "latency_s": 0.61, "pred": "The text in the image reads \"NABK\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 287, "latency_s": 0.61, "pred": "The text in the image reads \"LEANDER\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 288, "latency_s": 0.55, "pred": "The text in the image reads \"TAEST\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 289, "latency_s": 0.55, "pred": "The text in the image reads \"east\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 290, "latency_s": 0.64, "pred": "The text in the image reads \"eergdanle\".", "score": 1, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 291, "latency_s": 0.61, "pred": "The text in the image reads \"00K\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 292, "latency_s": 0.69, "pred": "The text in the image reads \"iRaeenl\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 293, "latency_s": 0.59, "pred": "The text in the image reads \"eoorG\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 294, "latency_s": 0.57, "pred": "The text in the image reads \"nose\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 295, "latency_s": 0.65, "pred": "The text in the image reads \"CVREIIG\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 296, "latency_s": 0.62, "pred": "The text in the image reads \"TNEPS\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 297, "latency_s": 0.68, "pred": "The text in the image reads \"arcihttnu\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 298, "latency_s": 0.61, "pred": "The text in the image reads \"NGTIE\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 299, "latency_s": 0.69, "pred": "The text in the image appears to be \"i elv\".", "score": 0, "question_type": "Non-Semantic Text Recognition"}
+{"idx": 300, "latency_s": 2.27, "pred": "The Mosman Manly exit is an exit from the Sydney Harbour Bridge in Australia. It provides access to the Manly area of Sydney, which is located on the northern side of the harbour. The exit is named after the nearby suburbs of Mosman and Manly.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 301, "latency_s": 1.95, "pred": "The aircraft in the picture is a British Airways Airbus A320. The registration number \"G-MAZJ\" can be seen on the fuselage, which corresponds to the aircraft's registration for British Airways.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 302, "latency_s": 0.66, "pred": "The photo was taken by a person named \"matt\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 303, "latency_s": 1.38, "pred": "The bike in the picture appears to be a Honda. The distinctive badge on the front fender and the overall design suggest it's a Honda motorcycle.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 304, "latency_s": 3.4, "pred": "The image does not provide enough context to determine the title of the book. It appears to be a casual photo with a person wearing glasses and a shirt that has some text on it, but without more specific details or a clearer view of the book cover, I cannot identify the title. If you have any additional information about the book or its cover, please share it so I can assist you better.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 305, "latency_s": 0.86, "pred": "The word \"Cafe\" is printed three times on the building in the image.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 306, "latency_s": 0.81, "pred": "The text on the woman's shirt reads \"HAPPY BIRTHDAY\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 307, "latency_s": 0.7, "pred": "The sign at the top of the post indicates \"Beauty Clinic.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 308, "latency_s": 0.64, "pred": "The image shows a street sign indicating \"5th Avenue.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 309, "latency_s": 0.83, "pred": "The word \"Sony\" is visible under the screen on the device in the image.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 310, "latency_s": 1.23, "pred": "The logo on the tank says \"Aerobell.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 311, "latency_s": 0.85, "pred": "The building in the picture has the address \"1025\" on it.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 312, "latency_s": 3.48, "pred": "The aircraft in the picture is a Eurofighter Typhoon, which is a multirole fighter aircraft developed by Eurofighter GmbH, a joint venture between Airbus Military and BAE Systems. The Eurofighter Typhoon is known for its advanced avionics, stealth capabilities, and high performance. It is used by several countries around the world, including the United Kingdom, Germany, Spain, Italy, France, and the Netherlands.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 313, "latency_s": 0.73, "pred": "The number on the train in the picture is 102.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 314, "latency_s": 1.62, "pred": "The image shows a yellow taxi, but it does not provide any specific information about a number or license plate. Therefore, I cannot determine the exact number of the taxi in the image.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 315, "latency_s": 1.68, "pred": "The label indicates that the device is designed to work with Microsoft Windows XP operating system and Intel Centrino Mobile Technology.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 316, "latency_s": 1.89, "pred": "The image contains text that states, \"Photograph permission by Becky Moody 2013.\" This indicates that the photograph was taken in 2013 and that Becky Moody has granted permission for its use.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 317, "latency_s": 0.64, "pred": "The first name on the tag is \"Tianoto\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 318, "latency_s": 0.95, "pred": "The chairs at the bottom of the image have the word \"Babolat\" printed on them.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 319, "latency_s": 1.05, "pred": "The company that owns Vodafone is Vodafone Group plc, which is headquartered in London, United Kingdom.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 320, "latency_s": 1.32, "pred": "The name visible in the white text inside the square is \"Healthy Choice.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 321, "latency_s": 0.56, "pred": "The name on the bus is \"Bobus.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 322, "latency_s": 0.64, "pred": "The first word on the sign is \"CARRAIL.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 323, "latency_s": 0.83, "pred": "The headline on the poster is \"DEAD MATERIALS AND SAFE DRIVING MIX.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 324, "latency_s": 1.38, "pred": "The company on the wall that is likely a camera manufacturer is Canon. The logo and text \"Canon\" are visible on the wall behind the tennis player.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 325, "latency_s": 0.74, "pred": "The text at the bottom says \"300 300\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 326, "latency_s": 5.15, "pred": "The guitar in the picture appears to be an acoustic guitar, specifically a classical guitar. This can be identified by several key features:\n\n1. **Body Shape**: The body shape is typical of classical guitars, which have a larger, more rounded soundhole and a wider neck.\n2. **Fretboard**: The fretboard is made of spruce or other wood, which is common for classical guitars.\n3. **Bridge**: The bridge is typically a saddle bridge, which is designed to allow the strings to vibrate freely.\n\nClassical guitars are known for their warm, resonant sound and are often used in classical music and flamenco", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 327, "latency_s": 0.6, "pred": "The name of the website is \"Orange Shop Graphics.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 328, "latency_s": 2.41, "pred": "The mushrooms in the picture appear to be button mushrooms (also known as cremini or gruyère mushrooms). They have a smooth, round cap and a white color with a slightly brownish tinge. Button mushrooms are commonly used in various dishes for their mild flavor and firm texture.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 329, "latency_s": 2.13, "pred": "The image shows a tennis player in action on a court, but it does not provide specific information about the location of the tournament. To determine where the tournament is taking place, you would need additional context or details about the venue and the event.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 330, "latency_s": 0.81, "pred": "The clock in the picture shows the time as 10:10.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 331, "latency_s": 3.3, "pred": "The image shows a close-up of a product label with the text \"LOW SODIUM\" and \"JUERNEAL CORR.\" However, it does not provide information about the weight of the product. To determine the weight, you would need to see the specific weight listed on the packaging or label.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 332, "latency_s": 0.7, "pred": "The first word on the television screen is \"INSPIRED.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 333, "latency_s": 0.62, "pred": "The word \"American\" is written on the airplane.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 334, "latency_s": 0.89, "pred": "The text \"All Those Details\" is written in the top left corner of the image.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 335, "latency_s": 3.36, "pred": "The boat in the picture appears to be a small, recreational fishing boat. It has a cabin and a motor at the stern. The specific make and model of the boat cannot be determined from the image alone without more detailed features or branding visible. If you have any additional details about the boat, such as its size, color, or any logos, I might be able to provide more specific information.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 336, "latency_s": 2.41, "pred": "The image does not provide enough information to determine which state's State Fair is being held. The sign only mentions \"U.S. Presented by,\" but does not specify the location or the specific fair. To identify the state, you would need additional context or details about the event.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 337, "latency_s": 0.94, "pred": "The largest sticker on the skateboard has the text \"FREEDOM\" written on it.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 338, "latency_s": 1.39, "pred": "The full name of the store with the red background is \"TIP-Top Barber\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 339, "latency_s": 0.93, "pred": "The number code written on the train car is \"GVR 28816\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 340, "latency_s": 0.48, "pred": "The bottom sign says \"ONE WAY.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 341, "latency_s": 2.32, "pred": "The team in the picture is from Melbourne, Australia. The bus in the background has \"Melbourne\" written on it, and the team's jersey features the colors yellow and black, which are associated with the Melbourne Football Club (also known as the \"Crows\").", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 342, "latency_s": 0.95, "pred": "The store name is \"Charles\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 343, "latency_s": 0.72, "pred": "The last name of the doctor on the sign is Dr. Wong.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 344, "latency_s": 0.83, "pred": "The snake in the picture has the word \"SNAKE\" written on it.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 345, "latency_s": 0.88, "pred": "The store name on the right side of the image is \"Pizza Hut.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 346, "latency_s": 0.55, "pred": "The airplane tail has the logo of Southwest Airlines.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 347, "latency_s": 1.05, "pred": "The picture in the image is credited to Becky Moody, and it was taken in 2013.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 348, "latency_s": 1.53, "pred": "The airplane in the picture belongs to Transavia, which is a Dutch low-cost airline. The logo and branding on the plane indicate that it is operated by Transavia.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 349, "latency_s": 0.73, "pred": "The name on the back of the device is \"X Cingular.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 350, "latency_s": 0.9, "pred": "The restaurant in the picture is called \"The Fillmore.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 351, "latency_s": 2.21, "pred": "The coffee in the image is labeled as \"Espresso Dark Star Coffee Beer.\" It appears to be a unique blend that combines elements of espresso and beer, likely intended for those who enjoy both coffee and beer.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 352, "latency_s": 0.88, "pred": "The country mentioned in the image is Canada.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 353, "latency_s": 1.36, "pred": "It looks like the device is currently in the process of connecting to a network, as indicated by the \"Connecting\" status on both screens.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 354, "latency_s": 3.67, "pred": "The post box in the image has the word \"POST OFFICE\" on it, which indicates that it is a post office box. However, without any visible postal code or number, I cannot determine the specific post office number for this particular post box. If you have more context or additional details about the location, I might be able to help further.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 355, "latency_s": 1.2, "pred": "The text \"LUX\" is displayed in large white font at the top of the image.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 356, "latency_s": 1.74, "pred": "This image appears to be taken in a store that sells electronics, likely a Best Buy or a similar retailer. The signage and products visible suggest it is an electronics store.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 357, "latency_s": 2.16, "pred": "The watch in the picture is an Invicta. The brand name \"INVICTA\" is visible on the watch face, and the design and style are characteristic of Invicta watches.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 358, "latency_s": 1.16, "pred": "The first word of the name on the wine bottle is \"Bergerac.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 359, "latency_s": 1.32, "pred": "The product in the pink box at the bottom left of the image is \"Infant Milk Formula.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 360, "latency_s": 1.78, "pred": "The aircraft in the picture belongs to German airline Lufthansa. The logo and livery of the aircraft clearly indicate that it is a Lufthansa airplane.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 361, "latency_s": 3.15, "pred": "\"Open Minds\" is a book written by John Quigley. It was published in 2013 and discusses the concept of open-mindedness and its importance in various aspects of life, including politics, economics, and social issues. The book explores how embracing different perspectives and ideas can lead to more informed and effective decision-making.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 362, "latency_s": 1.87, "pred": "Yes, the store with white illuminated letters is likely a clothing store. The design and layout suggest it could be a clothing store or a department store that sells clothing items.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 363, "latency_s": 2.3, "pred": "The event mentioned in the image is \"Mousetale,\" which took place on Wednesday, 27th March 2019. The poster indicates that it was held at 5 Moredunvale Place, Edinburgh.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 364, "latency_s": 0.8, "pred": "The correct answer is 1.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 365, "latency_s": 4.68, "pred": "The text in the image appears to be related to \"Rory Wood,\" who is known for his work with the band \"RCS Wood.\" The phrase \"A Box of Chatter\" suggests that it might be a reference to a song or album by this artist. However, without more context, it's difficult to determine the exact origin or country associated with this text. If you have any additional information about the artist or the specific work being referred to, I'd be happy to help further.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 366, "latency_s": 0.81, "pred": "The cup can measure both cups and ounces.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 367, "latency_s": 1.11, "pred": "The author of \"Dancers of Arun\" is Elly A. Lynn.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 368, "latency_s": 2.46, "pred": "The shirt in the picture appears to be from the German sports team, FC Bayern Munich. The logo on the shirt is the iconic blue circle with the white \"FC\" and \"BAYERN\" text, which is associated with the club.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 369, "latency_s": 0.85, "pred": "The word circ below the graph is \"cycle.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 370, "latency_s": 1.61, "pred": "The jersey in the picture has the text \"LEAGUE CHAMPS\" on it, indicating that the team has won a league championship.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 371, "latency_s": 2.98, "pred": "The image shows several bags stacked together, but there is no visible text or writing on them. The bags appear to be of different sizes and colors, with some being white and others being darker shades. The background includes a tent-like structure and some other items, but no specific text is discernible from the image provided.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 372, "latency_s": 4.9, "pred": "The image you provided is a vintage comic book cover featuring a horror theme. The title \"Witches Tales\" suggests that the stories within this comic book are likely to be supernatural or eerie in nature, possibly involving witches and other supernatural entities. The cover art includes a dramatic scene with a large figure holding a smaller figure by the neck, which is typical of horror and thriller genres. The price of 10 cents indicates that this is an older comic book, likely from the Golden Age of Comic Books (1938-1956).", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 373, "latency_s": 0.98, "pred": "The button printed in red on the key fob says \"PANIC.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 374, "latency_s": 1.04, "pred": "The percentage shown in the image is 7.34%.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 375, "latency_s": 2.53, "pred": "This is a bottle of Amarone della Valpolicella, an Italian red wine. It is made from the Corvina grape variety and is typically aged for at least three years in oak barrels. The Amarone is known for its rich, concentrated flavor profile and high alcohol content.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 376, "latency_s": 1.45, "pred": "The number to call for Seasons of Fun is 888-888-8888.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 377, "latency_s": 2.07, "pred": "The book with the gray cover in the image is titled \"Neither Poverty nor Riches: A Biblical Theology of Possessions\" by Craig L. Blomberg.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 378, "latency_s": 4.09, "pred": "To purchase tickets for the event advertised on the billboard, you can visit the official website of the theater or venue where the show is taking place. The website will likely provide information on how to buy tickets and any available options such as online sales, phone reservations, or in-person ticket purchases. It's important to check the specific details provided on the billboard, as they may include the name of the theater or venue and any additional information needed to make a reservation.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 379, "latency_s": 1.09, "pred": "The website mentioned in the image is www.phare-conference.eu.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 380, "latency_s": 5.88, "pred": "The poster you provided appears to be for the \"KOMPUTER CAST\" series, which seems to be related to vintage computers and technology. The images in the poster show different models of early personal computers:\n\n1. **Top Left**: A Z80-based computer, likely a Z80-based system.\n2. **Top Right**: An Amstrad CPC 464, a popular home computer from the 1980s.\n3. **Bottom Left**: A PET (Personal Electronic Transactor) computer, a popular home computer from the 1970s.\n4. **Bottom Right**: An", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 381, "latency_s": 1.16, "pred": "The airline in the image is United Airlines, as indicated by the logo on the aircraft.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 382, "latency_s": 1.51, "pred": "The author of \"Best Sex Writing 2010\" is Rachel Kramer Bussel.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 383, "latency_s": 1.32, "pred": "The name of the beer advertised in the image is \"Otter Bitter\" from Otter Brewery.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 384, "latency_s": 2.39, "pred": "The blue sign on the far left appears to be in Arabic script, but without more context or translation, it's difficult to determine its exact meaning. It could potentially be a business name, a street sign, or some other form of signage.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 385, "latency_s": 1.19, "pred": "The license plate number on the car in the picture is \"07 NL\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 386, "latency_s": 1.44, "pred": "The author of the book \"Pascariu, Gabriela Carmen\" is Gabriela Carmen Pascariu.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 387, "latency_s": 1.15, "pred": "The company that made the game and character in the image is Steve Jackson Games.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 388, "latency_s": 2.43, "pred": "The photographs in the image appear to be from the 1897 Brisbane Exhibition. This can be inferred from the text in the image, which mentions \"1897 Brisbane Exhibition\" and references motion pictures that were shown at this event.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 389, "latency_s": 1.38, "pred": "The author of the book \"The Greek\" is Nikos Kazantzakis.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 390, "latency_s": 1.76, "pred": "The laptop in the picture appears to be a MacBook Air. The design, including the keyboard layout and the trackpad, is characteristic of MacBook Air models.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 391, "latency_s": 0.75, "pred": "The company name is \"Bertram.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 392, "latency_s": 3.35, "pred": "The game you're referring to is called \"Blobo.\" It's an indie puzzle game developed by 424 Studios and published by Nintendo for the Nintendo Switch. The game features a simple yet engaging gameplay where players control a small, floating character named Blobo as they navigate through various levels filled with obstacles and challenges.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 393, "latency_s": 3.99, "pred": "The doughnuts in the picture appear to be from \"Voodoo Doughnut,\" a popular chain known for its unique and creative doughnuts. The packaging is distinctive, featuring a pink box with a cartoon character and the brand name prominently displayed. Voodoo Doughnut is based in Portland, Oregon, and is famous for its variety of doughnuts, including the iconic \"Voodoo Doughnut\" which is shaped like a donut hole.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 394, "latency_s": 1.17, "pred": "The quote at the top of the drawing says, \"I'm Lionpig!\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 395, "latency_s": 3.07, "pred": "The sign in the picture shows \"Route 66,\" which is a famous road in the United States. Route 66 was once one of the most important highways in the country, connecting major cities and towns from Chicago to Los Angeles. It played a significant role in the development of the American automobile industry and tourism.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 396, "latency_s": 2.22, "pred": "The watch in the picture is a Panerai Minor Rina. The \"Minor Rina\" refers to a specific model within the Panerai collection, which is known for its high-quality craftsmanship and luxurious design.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 397, "latency_s": 1.19, "pred": "The sign indicates that the new series starts on Monday, January 10th.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 398, "latency_s": 1.35, "pred": "The little guy in the picture is wearing a blue jersey with the word \"CYCLONES\" written on it.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 399, "latency_s": 1.0, "pred": "The water in the picture is Glaceau Smartwater.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 400, "latency_s": 0.69, "pred": "The food item written on the sign is \"Hot Wraps.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 401, "latency_s": 0.92, "pred": "The email address being watermarked on the image is \"sam@camonmac.co.uk\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 402, "latency_s": 0.61, "pred": "The text on the bull reads \"The Bull Shop.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 403, "latency_s": 1.09, "pred": "The word written in white is \"love.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 404, "latency_s": 1.33, "pred": "The town of Jarvis was established in 1833.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 405, "latency_s": 0.44, "pred": "The carving reads \"Ritter.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 406, "latency_s": 0.66, "pred": "The text on the wall reads \"LUMBER CO.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 407, "latency_s": 1.07, "pred": "The text under the red avatar reads \"PONTIAC.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 408, "latency_s": 0.69, "pred": "The sign has the word \"Auto\" written in white letters.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 409, "latency_s": 0.81, "pred": "The street sign in the picture shows the name \"ST BOWIE.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 410, "latency_s": 0.43, "pred": "The sign says \"APPLE\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 411, "latency_s": 2.88, "pred": "The sign in the image has the letter \"A\" on it, which typically indicates an area or direction related to the letter \"A.\" However, without more context, it's difficult to determine the exact meaning of this sign. It could be pointing to a specific location, direction, or area related to the letter \"A.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 412, "latency_s": 0.93, "pred": "The number on the front of the locomotive in the picture is 7501.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 413, "latency_s": 0.48, "pred": "The bottom sign says \"Hard Drive.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 414, "latency_s": 0.69, "pred": "The text on the blue t-shirt says \"Bradley.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 415, "latency_s": 0.66, "pred": "The text between the two red triangles is \"SUN.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 416, "latency_s": 0.93, "pred": "The license plate number on the car in the picture is \"ANP 123\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 417, "latency_s": 1.17, "pred": "The text on the blue sign reads \"Domino's.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 418, "latency_s": 3.0, "pred": "This image shows the exterior of a building with the word \"GARAGE\" prominently displayed on its facade. The address \"1130\" is also visible below the word \"GARAGE.\" This appears to be the entrance or signage for a garage or parking facility.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 419, "latency_s": 0.62, "pred": "The photo was taken in 2018.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 420, "latency_s": 0.5, "pred": "The name of the street is Wallace.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 421, "latency_s": 1.99, "pred": "The image shows a street sign indicating \"Nikola Tesla Way.\" This suggests that the location is named after Nikola Tesla, a renowned inventor and electrical engineer who made significant contributions to the development of alternating current (AC) electricity.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 422, "latency_s": 0.99, "pred": "The boarding counter for the flight with the code \"A4\" is currently showing as \"A4\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 423, "latency_s": 1.13, "pred": "This is the logo of Amazon, an American multinational technology company that operates an online retail business and provides cloud computing services.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 424, "latency_s": 2.53, "pred": "This is the sign for \"Cyber Cafe.\" It appears to be located in a building, possibly an office or commercial space, given the context of the sign. The term \"Cyber Cafe\" suggests that it might offer internet access and possibly other services related to technology or digital activities.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 425, "latency_s": 1.3, "pred": "The image shows a door sign that reads \"Administration.\" This indicates that the location is likely an administrative office or department within an organization.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 426, "latency_s": 0.68, "pred": "The sign indicates that you should turn left to enter the street.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 427, "latency_s": 1.96, "pred": "This image is a photograph of a street sign in New Jersey, USA. The text on the sign reads \"New Jersey Ave.\" There is no indication that the copyright belongs to any specific individual or entity in the image itself.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 428, "latency_s": 2.31, "pred": "The image provided does not contain any blue sign or text that can be read. Therefore, I cannot determine what is written on it. If you have more information about the sign or context in which it appears, please provide additional details so I can assist you better.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 429, "latency_s": 2.27, "pred": "The sign in the picture appears to be blurred, making it difficult to read the text clearly. However, based on the visible letters and symbols, it seems to be a stop sign. The word \"STOP\" is partially visible at the top of the sign.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 430, "latency_s": 0.94, "pred": "The first count from the left in the image is the \"M\" sign on the building.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 431, "latency_s": 3.61, "pred": "The image you provided appears to be a cropped or partial view of a sign with the word \"me\" visible. The copyright information is not directly visible in the cropped portion of the image. However, if you have more context or another part of the image that shows the full text or logo, it would be easier to determine the ownership of the copyright.\n\nIf you can provide additional details or the full image, I can assist you further.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 432, "latency_s": 4.6, "pred": "The image you provided appears to be a screenshot of a software interface, likely related to a project management or document editing tool. The visible elements include:\n\n- A menu bar with options like \"View,\" \"Screenshots,\" and others.\n- A list of items under the \"Traveler\" section, which includes:\n  - None\n  - Wall\n  - Traveler\n\nThe \"Traveler\" section seems to be incomplete or not fully populated.\n\nIf you have any specific questions about this interface or need further assistance, feel free to ask!", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 433, "latency_s": 0.74, "pred": "The word \"women\" is closest to the woman in the image.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 434, "latency_s": 0.8, "pred": "The sign in the picture has the word \"STOP\" written on it.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 435, "latency_s": 1.38, "pred": "The text on the plaque mentions the number \"10\" twice: \"PASAMOS POR LUCHA\" and \"NUESTRO.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 436, "latency_s": 1.68, "pred": "The sign in the picture reads \"MÉTRO.\" This indicates that it is related to the metro system, which is a common public transportation system found in many cities around the world.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 437, "latency_s": 0.92, "pred": "The trademark on the red coffee cup in the image is \"Nescafé.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 438, "latency_s": 0.7, "pred": "The text on the black line is \"KENWORTH.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 439, "latency_s": 0.67, "pred": "The text outside the plane reads \"F-PRPR.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 440, "latency_s": 0.83, "pred": "The watermark in the image reads \"Droits réservés CABARET.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 441, "latency_s": 0.55, "pred": "The text in the image says \"JOBS\".", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 442, "latency_s": 1.12, "pred": "The name of the folder is \"Microsoft Office.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 443, "latency_s": 1.4, "pred": "The text on the black sign reads \"FAMILY\" in large, white letters.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 444, "latency_s": 0.7, "pred": "Chef Greg Leon's email address is chefgregleon@gmail.com.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 445, "latency_s": 1.24, "pred": "The name of the store is \"Calvin Klein Underwear.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 446, "latency_s": 2.08, "pred": "The location that is a quarter mile (0.25 miles) away from the given point on Cochrane Road 2, which is 2 miles east of Cochrane Road 1, is Cochrane Road 3.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 447, "latency_s": 0.8, "pred": "The text on the sign reads \"LEGANS U.S. ARMY Blvd.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 448, "latency_s": 0.79, "pred": "The name of the road written on the sign is \"OXFORD ST.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 449, "latency_s": 0.79, "pred": "The text in red says \"Working for no hours is not 'training'.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 450, "latency_s": 2.13, "pred": "The book \"Big Grid Organizer\" is based on the #1 National Bestseller. The author of this book is not explicitly mentioned in the image, but it is likely that the content and design were inspired by or adapted from the original bestseller.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 451, "latency_s": 1.69, "pred": "The text in the image is not clear enough to determine who wrote it. However, if you provide more context or clarify the source of the text, I can help you identify the author.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 452, "latency_s": 0.52, "pred": "The author of the text is Angie Daily.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 453, "latency_s": 2.47, "pred": "The image does not provide enough information to determine the title of the calendar. It only shows a close-up of a dog lying down, which could be a Golden Retriever or another breed, but without more context, it's impossible to identify the specific breed or the title of the calendar.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 454, "latency_s": 0.92, "pred": "The author of \"Treehouses 2014\" by Pete Nelson is Pete Nelson.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 455, "latency_s": 3.09, "pred": "The image you provided does not show any specific title or content that can be identified as a book, movie, or other media. It appears to be an image of a treehouse with a ladder and some greenery in the background. If you have more context or if there's a specific title you're referring to, please provide additional details so I can assist you better.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 456, "latency_s": 1.05, "pred": "The title of the book is \"Floyd Wright's Dream Houses 2001 Deluxe Engagement Book.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 457, "latency_s": 0.77, "pred": "The title of the book is \"2006 Taschen Diary.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 458, "latency_s": 0.56, "pred": "This is the 2011 calendar.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 459, "latency_s": 0.81, "pred": "The year printed on the calendar in the image is 2023.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 460, "latency_s": 0.98, "pred": "The book \"The Place\" by John Gavrilis was published in 2015.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 461, "latency_s": 0.69, "pred": "The author of the 2016 calendar is Dan.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 462, "latency_s": 0.68, "pred": "The title of the calendar is \"2016 Calendar.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 463, "latency_s": 2.31, "pred": "This image does not appear to be a calendar, but rather an advertisement or promotional material for the Lamborghini Veneno, a high-performance sports car. The Lamborghini logo and the text \"Lamborghini\" suggest that it is related to the brand of luxury sports cars.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 464, "latency_s": 0.84, "pred": "The 2013 Classic Boating calendar was written by Classic Boating.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 465, "latency_s": 1.0, "pred": "The title of the book or publication in the image is \"Classic Boating 2013.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 466, "latency_s": 0.68, "pred": "This is the 2013 Classic Boating calendar.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 467, "latency_s": 0.63, "pred": "The title of the book is \"Hiking with Kids.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 468, "latency_s": 0.89, "pred": "The title of the book is \"A Fill-in-the-Blanks Goodie Bag.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 469, "latency_s": 0.79, "pred": "The title of the book cover you're referring to is \"Bittinger.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 470, "latency_s": 3.32, "pred": "The genre of the book cover you provided is not explicitly clear from the text alone. However, based on the title \"Bittinger,\" it could potentially be related to mathematics or science, as these fields often use similar types of covers with titles that include words like \"bittinger.\" If you have more context about the book's content or subject matter, I can provide a more accurate classification.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 471, "latency_s": 1.22, "pred": "The author of the book \"Calendars for Texas School for the Blind and Visually Impaired\" is Robyn Hackney.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 472, "latency_s": 0.68, "pred": "The title of the book is \"Kitchen: A Modern Cook.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 473, "latency_s": 4.16, "pred": "This image appears to be the cover of a calendar, but it does not provide any specific year information. The text \"A MODERN COOK\" and \"ILLUSTRATIONS BY JAN SKACELÁČEK\" suggests that this might be related to a cookbook or a series of cookbooks, but without more context, I cannot determine the exact year or the specific publication year of this calendar. If you have additional details about the calendar or the content, I would be happy to help further.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 474, "latency_s": 0.95, "pred": "The title of the calendar in the image is \"365 Days of Beer Daily Calendar.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 475, "latency_s": 0.57, "pred": "This is the 2013 calendar.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 476, "latency_s": 0.68, "pred": "The year printed on the calendar is 2014.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 477, "latency_s": 0.8, "pred": "The author of the book \"Quilt Engagement\" is Klaude Hansen.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 478, "latency_s": 3.94, "pred": "The author of the 2016 \"Joys Yours\" calendar is not explicitly mentioned in the provided information. However, based on the title and the style of the cover, it appears to be a collection of joyful quotes or sayings that are meant to bring happiness and positivity into people's lives throughout the year. The calendar likely features various inspirational messages and uplifting phrases that are designed to inspire and motivate individuals as they navigate through the challenges and joys of everyday life.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 479, "latency_s": 0.9, "pred": "The author of the book \"A Day by Day Pregnancy\" is Julie B. Carr.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 480, "latency_s": 0.95, "pred": "The title of the book is \"The Art of the Garden: A Guide to Creating Beautiful Gardens.\"", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 481, "latency_s": 3.16, "pred": "The author of \"Radiographs: 16-Month Engagement Planner\" is not explicitly mentioned in the text you provided. It appears to be a title or a placeholder for the author's name. If you have more information about the book, such as its publisher or a specific section where the author's name is listed, I would be happy to help you find it.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 482, "latency_s": 1.67, "pred": "The \"Jim Dent Files\" series is written by Jim Zub, with art by Philip Marquie and color by John McCrea. The series is published by Dynamite Entertainment.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 483, "latency_s": 0.83, "pred": "The author of the book \"Dams\" is Dorothy L. Sayers.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 484, "latency_s": 0.74, "pred": "The novel \"Playing Pizza\" was written by John Grisham.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 485, "latency_s": 5.34, "pred": "The title of the book is \"The Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the Art of the", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 486, "latency_s": 0.7, "pred": "The year printed on the calendar is 2015.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 487, "latency_s": 2.58, "pred": "The image you provided appears to be related to the \"iZombie\" TV show, which is an animated series based on the comic book character of the same name. The text \"iZombie\" and \"OMG\" suggest that it might be a fan-made or promotional image for the show.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 488, "latency_s": 0.96, "pred": "The book \"A Cherokee Calendar: A Handbook of Ancient American\" is written by Raven Hail.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 489, "latency_s": 0.68, "pred": "The year printed on the calendar is 2015.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 490, "latency_s": 2.65, "pred": "The author of \"Joining: A Handbook\" is not explicitly mentioned in the image description. However, based on the title and context, it appears to be related to joining the United States Navy or a similar military service. The content likely provides guidance and information for individuals interested in joining the armed forces.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 491, "latency_s": 2.82, "pred": "The author of the book \"Butterfly Davis\" is not specified in the text provided. It appears to be a title or a fictional work, but without more context, I cannot determine the author's identity. If you have any additional information about the book or its creator, please provide it so I can assist you better.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 492, "latency_s": 0.83, "pred": "This is the 2016 calendar for \"The Legend of Zelda.\"", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 493, "latency_s": 0.74, "pred": "The author of the book \"ScoreExam PT\" is Scott M.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 494, "latency_s": 0.69, "pred": "The year printed on the calendar is 2016.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 495, "latency_s": 0.98, "pred": "The author of \"Wiley GAAP Book and Application Set\" is Joanne M. Flood.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 496, "latency_s": 0.69, "pred": "The year printed on the calendar is 2016.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 497, "latency_s": 0.81, "pred": "The year printed on the calendar in the image is 2019.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 498, "latency_s": 3.52, "pred": "The text you provided appears to be the title of a comic book series called \"Hellboy: Flesh and Stone.\" The creators of this series are:\n\n- James Mignone (writer)\n- James A. C. Yee (artist)\n\nThese two artists have worked together on various Hellboy projects, including \"Flesh and Stone,\" which is part of the Hellboy comic book series published by Dark Horse Comics.", "score": 0, "question_type": "Scene Text-centric VQA"}
+{"idx": 499, "latency_s": 0.8, "pred": "The calendar in the image is for the year 2016.", "score": 1, "question_type": "Scene Text-centric VQA"}
+{"idx": 500, "latency_s": 5.99, "pred": "To determine the total intrinsic value of options exercised in 2008, we need to follow these steps:\n\n1. Identify the number of options exercised in 2008.\n2. Determine the exercise price for those options.\n3. Calculate the intrinsic value by multiplying the number of options exercised by their exercise price.\n\nFrom the table provided, we can see that:\n- The number of options exercised in 2008 is 6,135.\n- The exercise price for these options is $58.66.\n\nNow, let's calculate the total intrinsic value:\n\n\\[\n\\text{Total In", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 501, "latency_s": 1.9, "pred": "The Luau Pacifica, located at 819 Front Street in Lahaina, Hawaii, specializes in giving dance pageant entertainment.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 502, "latency_s": 2.38, "pred": "The image does not provide information about where the matches are sourced from. It only mentions that Classmate is expanding its stationery range to include non-matching crayons, erasers, and sharpeners.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 503, "latency_s": 3.28, "pred": "The text provided does not contain any information about the enactment of the Act or its specific year. It appears to be discussing financial reporting and asset management, but does not mention the Act in question. If you have more context or details about which Act you are referring to, I would be happy to help further.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 504, "latency_s": 1.52, "pred": "The payment amount is $41,141,709.19.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 505, "latency_s": 3.27, "pred": "The document you provided does not mention any breakfast event or meeting. It appears to be an agenda for a meeting on June 6th, with topics related to cigarette sales and marketing strategies. If you need information about a specific breakfast event, you may want to check the full document or contact the relevant organization directly.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 506, "latency_s": 1.67, "pred": "The total cost for the \"GROUP III MARKET SCHEDULE\" is $161,351.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 507, "latency_s": 1.24, "pred": "The document communicates \"Food, Drug, and Cosmetic Announcements.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 508, "latency_s": 2.13, "pred": "The text does not specify who is required to pay the license fee. It only mentions that the license fee is payable by the party seeking to use the licensed processes or products.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 509, "latency_s": 1.41, "pred": "The advisory board meeting was scheduled for October 8, 1961.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 510, "latency_s": 2.24, "pred": "The meeting of the committee is planned to be held at 11:00 AM on Monday, July 17th, at the Holiday Inn in St. Louis, Missouri.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 511, "latency_s": 1.83, "pred": "The y-axis in the graph represents \"age at menarche,\" and it ranges from 11 to 15 years.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 512, "latency_s": 1.29, "pred": "The document is dated September 9, 1960.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 513, "latency_s": 1.63, "pred": "The shop that features sporting and casual attire is the one located at 599 UH Beach Hotel.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 514, "latency_s": 1.77, "pred": "The sales for the year 2013, as shown in the table, are $18,987.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 515, "latency_s": 1.29, "pred": "The title of the document is \"HEALTHY ANIMALS\".", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 516, "latency_s": 3.02, "pred": "Amy Grant and Vince Gill are celebrating the holiday season with their song \"A Moment's Peace.\" The song is a beautiful and heartfelt tribute to the season, featuring a mix of traditional holiday music and contemporary arrangements. It's a perfect way to bring joy and warmth to your holiday celebrations!", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 517, "latency_s": 2.3, "pred": "Geigy Industrial Chemicals was a division of the Swiss chemical company Ciba-Geigy, which later became part of Novartis. The company was headquartered in Basel, Switzerland.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 518, "latency_s": 1.14, "pred": "The venue name is \"New York, Inc.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 519, "latency_s": 1.43, "pred": "The value on the Y-axis is labeled as \"THOUSAND ($'s)\".", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 520, "latency_s": 1.68, "pred": "The name and year mentioned in the row numbered '22' is:\n\n- Walsh, 1998", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 521, "latency_s": 3.05, "pred": "The schedule does not specify any event or activity for 7:00 PM. The provided time slots and events listed in the document end at 6:15 PM, with \"Lunch\" scheduled from 12:15 to 1:30 PM.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 522, "latency_s": 2.01, "pred": "The speaker for the 14th annual meeting of FPC (Food and Drug Administration) and the Liaison Panel was Dr. Frederick Coon.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 523, "latency_s": 1.14, "pred": "The fax is dated 5-24.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 524, "latency_s": 1.34, "pred": "The admin assistant listed in the document is Dorothy C. Glennyik.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 525, "latency_s": 1.91, "pred": "The text does not provide information about the closure of Club Jetty. It only mentions that the club is open on Saturdays and Sundays.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 526, "latency_s": 1.7, "pred": "The photograph given at the bottom of the page is of Eileen Amoff, who is described as \"a freshman.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 527, "latency_s": 4.36, "pred": "The note below the table states:\n\n\"(1) All items given are conditional to payment by the depositor, First American Bank acts as agent for collection, and the bank is not responsible for any loss or damage to the depositors property.\"\n\nThis note clarifies that the items given are conditional on payment by the depositor, and that the bank acts as an agent for collection but is not responsible for any loss or damage to the depositor's property.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 528, "latency_s": 2.0, "pred": "Lila E. Nachtigall, M.D., works in the Department of Obstetrics and Gynecology at New York University School of Medicine.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 529, "latency_s": 2.86, "pred": "The company that has vacancies for the post of General Manager and Operating Engineer is not mentioned in the given text. The text only provides information about job openings at United States Cold, a division of United States Cold, and mentions two individuals who have applied for these positions.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 530, "latency_s": 1.31, "pred": "The Y-axis of the graph represents \"ton of C per toe.\"", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 531, "latency_s": 1.9, "pred": "The postal stamp in the image is from South Africa. The design and text on the stamp indicate that it belongs to the Republic of South Africa.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 532, "latency_s": 3.23, "pred": "The text you provided does not contain any brackets or additional information that would indicate what is written inside them. The text appears to be a legal document discussing the licensing of patent rights and processes. If you have a specific question about this document, please provide more details, and I'll be happy to help further.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 533, "latency_s": 4.51, "pred": "The information provided in the image does not specify the category to which Nan belongs. The document appears to be an expense report for the Center for Nutrition at the General Foods Fund, Inc., listing various expenses and amounts associated with different categories such as \"Operating\" and \"Sub-Category.\" However, there is no mention of Nan or any specific category for Nan's affiliation. Therefore, based on the given information, it is not possible to determine to which category Nan belongs.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 534, "latency_s": 1.03, "pred": "The handwritten time at the bottom of the page is \"12-2-80\".", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 535, "latency_s": 1.25, "pred": "The dates of the meeting are not specified in the provided text.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 536, "latency_s": 2.55, "pred": "The specifications for the material are given in the following excerpt:\n\n```\n* STORAGE REQUIREMENTS *\nMAXIMUM STORAGE LIMITS : 360\nSTORAGE DATE : GLYCERIN USP TYPE : NO\n```", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 537, "latency_s": 1.71, "pred": "The total cholesterol content in butter, as shown in the table, is 1.1 mg per gram of fat.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 538, "latency_s": 1.14, "pred": "The project number is #8700.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 539, "latency_s": 3.25, "pred": "The expenses at Cosmos Club on May 25 are as follows:\n\n- R.R.: $17.73\n- Travel expenses: $17.73\n- Meals: $3.50\n- Taxi: $1.00\n\nTotal: $39.96", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 540, "latency_s": 1.31, "pred": "The Chain Contact/Title for the form you provided is \"Bill.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 541, "latency_s": 4.26, "pred": "Under the Director of the Office of Editorial and Information Services, there are several key positions listed:\n\n1. Federation Policy Committee\n2. Publications Policy Committee\n3. Editor-in-Chief (E.I.C.)\n4. Associate Editor in Chief (A.J.C.N.)\n5. Journal Editor (J.N.)\n6. Asst. Dir., Office of Editorial and Information Services\n\nThese positions are part of the editorial and information services organization.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 542, "latency_s": 2.87, "pred": "The document does not provide specific figures for the amount spent on promotions meetings and events in 1988. It only mentions that AAFP identified issues related to pharmaceutical trends and will be through proprietary research system to put up new ideas and promote professional practices.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 543, "latency_s": 5.89, "pred": "The period of observation for \"bilateral arthroplasty\" is not explicitly stated in the provided text. However, based on the context and typical medical documentation, it can be inferred that the period of observation likely refers to the time from the initial surgery until the end of the follow-up period.\n\nIn general, the follow-up period for such procedures might range from 1 year to several years, depending on the specific guidelines and recommendations set by the healthcare provider or institution. For example:\n\n- **1-year follow-up**: Commonly used for early postoperative outcomes.\n- **3-year follow-up**: Often recommended for mid-term outcomes.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 544, "latency_s": 4.05, "pred": "The name of the company or organization that produced this document is not explicitly stated in the provided text. However, based on the context and the mention of \"Campaign Water Analysis,\" it can be inferred that this document is likely related to a water quality analysis for a campaign or project. The document appears to be from a laboratory or analytical department, as indicated by the reference to \"Laboratory\" at the bottom.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 545, "latency_s": 2.62, "pred": "The criteria for recruiting consumers in this project include:\n\n- Ages 25 to 34\n- Must be non-smokers\n\nSo, the age limit for the criteria is 25 to 34 years old.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 546, "latency_s": 1.23, "pred": "The department mentioned in the form is \"Eclipse Brand.\"", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 547, "latency_s": 1.63, "pred": "The study of Standard & Poor's DRI was for the U.S. Department of Energy (DOE).", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 548, "latency_s": 1.76, "pred": "The title of the table is \"Baseline plasma, Fetal plasma, Amniotic fluid (mean umol/dl).\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 549, "latency_s": 0.78, "pred": "Journal", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 550, "latency_s": 5.35, "pred": "To determine which company is predicted to have the highest gross profit margin, we need to compare the values for 2016 and 2017 for each company.\n\nHere are the values provided:\n\n- **Baker**: 60% (2016), 60% (2017)\n- **Boohoo**: 58% (2016), 58% (2017)\n- **Inditex**: 55% (2016), 55% (2017)\n- **H&M**: 57%", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 551, "latency_s": 5.32, "pred": "Based on the data provided in the graph, Germany has the highest percentage of collected plastics bottles and plastics (combined) among the countries shown:\n\n- Germany: 76% for plastics bottles and 56% for plastics overall\n\nThis is significantly higher than the other countries listed:\n\n- UK: 44% for plastics bottles and 38% for plastics overall\n- Spain: 29% for plastics bottles and 31% for plastics overall\n- Italy: 40% for plastics bottles and 44% for plastics overall\n\nSo, Germany leads in both categories with the highest percentages of collected plastics", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 552, "latency_s": 1.4, "pred": "The most popular social media platform for women, according to the data provided, is Instagram, with 21% of women using it.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 553, "latency_s": 1.76, "pred": "According to the pie chart, the platform with the largest share of the Tizen operating system was \"Tizen\" itself, which accounted for 22% of the market share.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 554, "latency_s": 1.62, "pred": "According to the data provided, the value of equity investment in Sweden in 2016 was approximately 1,741.1 million euros.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 555, "latency_s": 0.98, "pred": "The value for sales in 2019 is 112.7.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 556, "latency_s": 1.35, "pred": "According to the table, Vodafone's revenue in Italy in 2015 was 5,828 million euros.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 557, "latency_s": 1.12, "pred": "In 2019, there were 26,238 physicians employed in Norway.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 558, "latency_s": 1.42, "pred": "Based on the information provided in the image, Nash Pons had 16.88 million followers in January 2017.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 559, "latency_s": 1.38, "pred": "According to the data provided, the tight oil production in the US in 2020 was approximately 23 trillion cubic feet.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 560, "latency_s": 1.15, "pred": "The sales value of the casual segment in 2015 was $6,011 million.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 561, "latency_s": 3.03, "pred": "According to the data provided, the exchange rate from Singapore dollars (SGD) to Indian rupees (INR) in 2020 was approximately 67.53 INR per SGD. This means that one Singapore dollar could be exchanged for about 67.53 Indian rupees in 2020.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 562, "latency_s": 5.83, "pred": "To determine how many patients came from the state of Mexico, we need to look at the data provided in the table and identify any entries that specifically mention \"Mexico\" or indicate it as a source.\n\nThe table shows the number of patients from various states in Mexico:\n\n- Baja California: 1,470\n- Baja California Sur: 911\n- Chihuahua: 63\n- Coahuila: 148\n- Durango: 385\n- Guanajuato: 14\n- Hidalgo: 162\n- Jalisco", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 563, "latency_s": 1.66, "pred": "The career leader for the Kansas City Chiefs in terms of rushing yards is Tony Rice, with 7,306 yards.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 564, "latency_s": 5.34, "pred": "To determine which group accounted for the second most deaths due to terrorist attacks, we need to look at the data provided in the chart and identify the top two groups based on the number of attacks.\n\nThe chart shows the following data:\n\n1. Al-Shabaab: 864 attacks\n2. Houthi: 750 attacks\n3. Boko Haram: 690 attacks\n4. Taliban: 600 attacks\n5. ISIS: 500 attacks\n\nFrom this data, we can see that Al-Shabaab had the highest number of attacks with 864, followed", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 565, "latency_s": 1.6, "pred": "According to the data provided, in 2019 there were 25.4 HIV-infected individuals on antiretroviral therapy (ART).", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 566, "latency_s": 1.22, "pred": "The average ticket price for Hurricanes games in 2005/06 was $37.95.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 567, "latency_s": 2.49, "pred": "According to the CDC, in 2019, there were 5,040 child deaths from abuse and neglect in the United States. This means that approximately 13.8 children died each day from abuse and neglect in 2019.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 568, "latency_s": 0.77, "pred": "The generation that lost weight during the lockdown is Generation Z.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 569, "latency_s": 1.08, "pred": "The population of Panama in 2020 was approximately 4.22 million people.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 570, "latency_s": 0.51, "pred": "891.59", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 571, "latency_s": 5.66, "pred": "To determine which country recorded the highest number of deaths from COVID-19 per 100,000 population, we need to look at the data for each country and compare their death rates.\n\nHere is a list of countries with their respective death rates (deaths per 100,000 population):\n\n1. United States: 1,243.5\n2. Brazil: 867.2\n3. Russia: 784.8\n4. Mexico: 730.8\n5. India: 694.2\n6. South", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 572, "latency_s": 1.63, "pred": "The share of household households with access to internet has increased from 78% in 2007 to 95% in 2020.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 573, "latency_s": 2.04, "pred": "The death rate from HIV among African Americans in 2019 was approximately 16.1 per 100,000 population. This data is based on the CDC's report for that year.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 574, "latency_s": 1.71, "pred": "According to the data provided, the infant mortality rate in Vietnam in 2019 was 15.9 deaths per 1,000 live births.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 575, "latency_s": 5.34, "pred": "To determine which country was Honduras' most important export partner in 2019, we need to look at the data provided in the bar chart. The chart shows the share of total exports for different countries.\n\nHere are the steps to identify the most important export partner:\n\n1. **Identify the countries listed on the x-axis**: These are the countries that have been exported to by Honduras.\n   - United States\n   - El Salvador\n   - Guatemala\n   - Nicaragua\n\n2. **Observe the heights of the bars**:\n   - The bar for the United States is the tallest, indicating it has the highest share", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 576, "latency_s": 1.44, "pred": "According to the data provided, in 2019, Slovakia's average annual wage was approximately 14,536 euros.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 577, "latency_s": 1.07, "pred": "The value of the Tampa Bay Rays in 2011 was $331 million.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 578, "latency_s": 1.28, "pred": "The prize pool for the 2019 D championship was $34,330,000.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 579, "latency_s": 4.18, "pred": "I apologize, but I don't have access to real-time data or specific information about the sales figures for Freedom Foods in 2019. The graph you provided shows sales data from 2010 to 2018, and it doesn't include any information for 2019. To get accurate sales figures for Freedom Foods in 2019, you would need to refer to their official financial reports or contact them directly for that year's data.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 580, "latency_s": 5.36, "pred": "To determine the number of metric tons of soybeans produced worldwide in the 2020/2021 crop year, we need to look at the data provided in the table. The table shows the production of various agricultural products in million metric tons for different years.\n\nFrom the table, we can see that the production of soybeans in the 2020/2021 crop year is listed as 492.87 million metric tons.\n\nTherefore, the number of metric tons of soybeans produced worldwide in the 2020/2021 crop year is \\boxed{4", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 581, "latency_s": 1.17, "pred": "The average cost per mile for truck trucking in 2018 was $1.82.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 582, "latency_s": 2.91, "pred": "The image provided does not contain any information about the GDP of the United States. It appears to be a chart showing the GDP of various countries, but the United States is not included in this specific data set. Therefore, I cannot determine the GDP of the United States from the information given in this image.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 583, "latency_s": 1.76, "pred": "According to the graph provided, the turnover turnover of jewelry, silverware, plates, watches, and clocks in 2016 was 5,051 million yuan.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 584, "latency_s": 1.27, "pred": "According to the data provided, the Gini coefficient in Chile in 2017 was 45.8.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 585, "latency_s": 1.15, "pred": "The turnover of the Calzedonia Group in 2019 was approximately €2.3 billion.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 586, "latency_s": 3.45, "pred": "I'm sorry, but I don't have enough information to answer your question accurately. The provided data only shows the net sales of the fashion and luxury goods company Kering from 2010 to 2018, not their global revenue for 2020. If you could provide more context or clarify your question, I would be happy to try and help further.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 587, "latency_s": 2.38, "pred": "I'm sorry, but I cannot provide real-time data or information about specific years like 2011. However, you can find this information by searching for \"Finland GDP\" and \"Finland budget\" on a reliable financial website or database.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 588, "latency_s": 1.03, "pred": "The unemployment rate in Chile in 2000 was 10.47%.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 589, "latency_s": 5.75, "pred": "To determine which country received the largest amount of oil subsidies in 2016, we need to look at the data provided for each country and compare the values.\n\nHere is the data for each country:\n\n- **India**: Natural Oil Subsidy = 742.95, Oil Subsidy = 1025.43\n- **China**: Natural Oil Subsidy = 426.27, Oil Subsidy = 1025.43\n- **Russia**: Natural Oil Subsidy = 9, Oil Subsidy = 426", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 590, "latency_s": 1.2, "pred": "The expected revenue from clinical IT systems by 2022 is $103.3 million.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 591, "latency_s": 1.74, "pred": "According to the data provided, in 2016, the B2C e-commerce sales revenue in China increased by 35.7% compared to the previous year.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 592, "latency_s": 1.41, "pred": "According to the data provided, the debt-to-GDP ratio for Malaysia in 2019 was approximately 57.1%.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 593, "latency_s": 1.76, "pred": "The total amount of advertising spending in Sweden from January to December 2020 was 4,315.94 million Swedish kronor.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 594, "latency_s": 1.12, "pred": "According to the data provided, 92% of Skymark Airlines' flights were on time.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 595, "latency_s": 1.48, "pred": "The region with the second largest number of COVID-19 cases is Vitebsk Oblast, with 1,935 cases.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 596, "latency_s": 1.35, "pred": "The most popular name for boys in 2018 was Raphaël, with 4,591 occurrences.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 597, "latency_s": 4.19, "pred": "I'm sorry, but I don't have enough information to answer your question accurately. The data you provided is about the number of likes for different TV shows on Facebook, but it doesn't include any information about The Sopranos or its Facebook page. Additionally, the data was collected in August 2014, which is over a decade ago and may not reflect current trends or numbers. Without more specific information, I can't provide an accurate answer to your question.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 598, "latency_s": 1.29, "pred": "According to the data provided, there were 34.07 million households in Mexico in 2017.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 599, "latency_s": 1.11, "pred": "According to the chart, 1.4% of malware-infected files were distributed as HTML code.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 600, "latency_s": 3.73, "pred": "The difference in value between the green bar (which represents \"Low income\") and the orange bar (which represents \"Cameroon\") is 0.19. The green bar has a value of 0.71, while the orange bar has a value of 0.52. Therefore, the difference is \\( 0.71 - 0.52 = 0.19 \\).", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 601, "latency_s": 5.4, "pred": "To calculate the total demand for computing and wireless in 2014, you would need to add the values for \"Computing\" and \"Wireless\" from the given data.\n\nFrom the graph:\n- The value for \"Computing\" in 2014 is 105.\n- The value for \"Wireless\" in 2014 is 107.\n\nAdding these two values together:\n\n105 (Computing) + 107 (Wireless) = 212\n\nSo, the total demand for computing and wireless in 2014 is 2", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 602, "latency_s": 1.35, "pred": "The year with the lowest number of deaths according to the provided data is 2021, with 827 deaths.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 603, "latency_s": 5.43, "pred": "To determine which year has the highest total market value, we need to sum up the values for both the new car market and the used car market for each year from 2005 to 2013.\n\nHere is the data for each year:\n\n- **2005:**\n  - New Car Market: $33.4 billion\n  - Used Car Market: $60.6 billion\n  - Total: $33.4 + $60.6 = $94.0 billion\n\n- **2006:**\n  - New Car Market: $33.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 604, "latency_s": 1.79, "pred": "According to the data provided, in the 2018/19 academic year, there were 93,904 girls participating in US high school lacrosse.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 605, "latency_s": 2.48, "pred": "Based on the graph provided, Zambia appears to have a higher death rate from air pollution compared to New Zealand over the years 2005 to 2014. The line for Zambia is consistently above the line for New Zealand throughout this period.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 606, "latency_s": 3.18, "pred": "The difference in the number of employees between August 2020 and July 2020 is:\n\n119.94 - 116.55 = 3.39\n\nSo, there were approximately 3.39 more employees in July 2020 compared to August 2020.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 607, "latency_s": 5.36, "pred": "To determine how many times Germany's expenditure on government services is larger than Greece's, we need to compare the percentages given in the chart.\n\nFrom the chart:\n- Germany: 13.4%\n- Greece: 7.1%\n\nTo find out how many times larger Germany's expenditure is compared to Greece's, we divide Germany's percentage by Greece's percentage:\n\n\\[ \\frac{13.4\\%}{7.1\\%} = 1.875 \\]\n\nSo, Germany's expenditure on government services is approximately 1.875 times larger than Greece's.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 608, "latency_s": 5.49, "pred": "To find the difference between the highest and lowest unemployment rates, we need to identify these values from the given data.\n\nThe data provided is:\n\n- 1999: 14.5%\n- 2000: 13.0%\n- 2001: 16.17%\n- 2002: 16.66%\n- 2003: 7.28%\n- 2004: 6.25%\n- 2005: 6.6%\n- 2006:", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 609, "latency_s": 1.8, "pred": "The year that recorded the highest concentration of Nitrous Oxide is 1990, with a concentration of approximately 285 parts per billion (ppb).", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 610, "latency_s": 0.71, "pred": "The two lines meet in 1984.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 611, "latency_s": 1.33, "pred": "According to the graph, there were 10,335 male non-male offender offenders in 2020.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 612, "latency_s": 5.37, "pred": "To solve this problem, we need to follow these steps:\n\n1. Identify the largest bar value from the given data.\n2. Divide that value by 2.\n\nFrom the provided data:\n- Moschino: 252,007\n- Pollini: 39,920\n- Alberta Ferretti: 14,863\n- Philosophy: 2,844\n- Other: 8,588\n\nThe largest bar value is 252,007 (Moschino).\n\nNow, we divide this value by 2:\n\n\\[ \\", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 613, "latency_s": 5.49, "pred": "To calculate the average percentage of girls through grade 8 to 10 who report being fat, we need to follow these steps:\n\n1. Identify the percentages for girls in grades 8 and 10.\n2. Add these two percentages together.\n3. Divide the sum by 2 to get the average.\n\nFrom the data provided:\n- Percentage of girls in grade 8 who report being fat: 10%\n- Percentage of girls in grade 10 who report being fat: 10%\n\nStep 1: Add the percentages\n\\[ 10\\% + 10\\% = 20", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 614, "latency_s": 2.01, "pred": "The light blue color in the graph typically represents the \"Confirmed\" category. This is often used to distinguish between different types of data or categories in a chart, such as confirmed cases, deaths, or recoveries.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 615, "latency_s": 5.31, "pred": "To find the average of the last three values in the graph, we need to identify those values and then calculate their average.\n\nThe last three values on the graph are:\n- 2013: 7.2%\n- 2014: 7.5%\n- 2015: 7.8%\n\nNow, let's calculate the average:\n\n\\[\n\\text{Average} = \\frac{7.2 + 7.5 + 7.8}{3}\n\\]\n\n\\[\n\\text{Average} = \\frac{22.5}{3}\n\\]\n\n\\", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 616, "latency_s": 5.6, "pred": "To determine the per capita real GDP of Montana in 2007, we need to follow these steps:\n\n1. **Identify the relevant data**: We need the per capita real GDP for Montana in 2007.\n\n2. **Locate the data source**: The data is provided by Statista, which is a reputable source for economic data.\n\n3. **Extract the specific value**: According to Statista, the per capita real GDP of Montana in 2007 was $45,689.\n\nTherefore, the per capita real GDP of Montana in 2007 was $45", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 617, "latency_s": 0.85, "pred": "The red line in the graph represents data for Spain.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 618, "latency_s": 4.7, "pred": "To add the higher two main values from the given bar chart, we need to identify the highest and second-highest values.\n\nFrom the chart:\n- The highest value is 2000 (Facebook).\n- The second-highest value is 1300 (WeChat).\n\nAdding these two values together:\n\n\\[ 2000 + 1300 = 3300 \\]\n\nSo, the sum of the higher two main values is **3300 million users**.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 619, "latency_s": 3.89, "pred": "The graph shows data for several countries, but it is not clear which specific country Moldova refers to. The graph title mentions \"Duration of Duration,\" which is likely a typo and should be \"Duration of.\" Without more context or a clearer title, it's difficult to determine which country Moldova represents. If you can provide additional information or clarify the title, I can help you better understand the data shown in the graph.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 620, "latency_s": 1.16, "pred": "The country with an export value of 6.02 million GBP is the United States (United States).", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 621, "latency_s": 5.55, "pred": "To find the sum of the two middle bars in the given bar chart, we need to identify which bars represent the countries with the second and third highest production values.\n\nThe chart shows the production values (in production tons) for several countries:\n\n1. India: 6,423\n2. China: 5,908\n3. Brazil: 2,915\n4. Uzbekistan: 1,352\n5. Turkey: 342\n\nThe two middle bars correspond to China and Brazil. Adding these values together:\n\n5,908 (China) + 2", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 622, "latency_s": 1.4, "pred": "The color bar representing the country with the highest share of women aged 15-49 years old with obesity is blue.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 623, "latency_s": 5.38, "pred": "To find the percentage share of the 0-14 years group in the total population for 2016, you can use the following steps:\n\n1. Identify the number of people in the 0-14 years group in 2016.\n2. Identify the total population in 2016.\n3. Divide the number of people in the 0-14 years group by the total population and multiply by 100 to get the percentage.\n\nFrom the graph or data provided:\n- The number of people in the 0-14 years group in 2016 is", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 624, "latency_s": 1.59, "pred": "The 4th most popular emotion, according to the chart, is \"Lonely,\" with a net score of 49.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 625, "latency_s": 1.51, "pred": "The most popular mode of transportation shown in the chart is \"Passenger cars,\" which accounts for 71.0% of the total.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 626, "latency_s": 1.52, "pred": "According to the data provided, the highest life expectancy at birth for males in the given years was 86.3 years in 2016.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 627, "latency_s": 1.88, "pred": "According to the graph, 40.5% of the deaths caused by coronavirus in Italy were among people aged 80 years and above as of June 8, 2021.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 628, "latency_s": 5.37, "pred": "To find the average of the bottom two air pollutants (Sulfur oxides, SO₂), we need to follow these steps:\n\n1. Identify the values for each pollutant:\n   - Nitrogen oxides (NOx): 51.2\n   - Sulfur oxides (SO₂): 16.2\n\n2. Add the values together:\n   \\[\n   51.2 + 16.2 = 67.4\n   \\]\n\n3. Divide the sum by the number of pollutants (which is 2 in this case):\n   \\[\n   \\frac{", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 629, "latency_s": 1.11, "pred": "The marital group with the highest number of individuals is \"Married,\" with 524 people.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 630, "latency_s": 4.77, "pred": "The difference between the light blue bar (representing \"Aged 18-34 years\") and the dark blue bar (representing \"All investors\") is greatest in the year 2019. In 2019, the light blue bar shows a share of 5%, while the dark blue bar shows a share of 5%. Therefore, the difference between these two bars is 0%.\n\nHowever, if you meant to compare the shares for different age groups, please provide more context or specify which age group you are comparing.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 631, "latency_s": 0.5, "pred": "The most common option is \"Important.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 632, "latency_s": 5.22, "pred": "To find the average of all \"No confidence\" data points, we need to follow these steps:\n\n1. Identify all the \"No confidence\" data points from the given chart.\n2. Sum up all the \"No confidence\" data points.\n3. Divide the sum by the number of \"No confidence\" data points.\n\nLet's go through each step in detail:\n\n### Step 1: Identify All \"No Confidence\" Data Points\n\nFrom the chart:\n- Xi: 52%\n- Putin: 70%\n\nSo, there are two \"No confidence\" data points: 52% and 70%.\n\n###", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 633, "latency_s": 1.16, "pred": "In 2024, the percentage of 4G and 5G is 95%.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 634, "latency_s": 4.75, "pred": "To determine how many times Norway's data is larger than Italy's, we need to compare the percentages given for each country.\n\nFrom the graph:\n- Norway: 38%\n- Italy: 22%\n\nTo find out how many times Norway's percentage is larger than Italy's, we divide Norway's percentage by Italy's percentage:\n\n\\[ \\frac{38\\%}{22\\%} = 1.727 \\]\n\nSo, Norway's data is approximately 1.727 times larger than Italy's.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 635, "latency_s": 5.23, "pred": "To find the ratio of the least value of the light brown graph to the leftmost value of the dark brown graph, we need to identify these values from the given data.\n\nFrom the image:\n- The light brown graph (presumably representing the percentage of registered adults who support the president) has its least value at approximately 30%.\n- The dark brown graph (presumably representing the percentage of registered adults who oppose the president) has its leftmost value at approximately 25%.\n\nThe ratio is calculated as follows:\n\n\\[\n\\text{Ratio} = \\frac{\\text{Least value of light brown graph}}{\\text", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 636, "latency_s": 0.81, "pred": "The least popular game type among adults according to the chart is \"Role sport.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 637, "latency_s": 1.61, "pred": "I'm sorry, but I cannot see any chart or image attached to your question. Could you please provide more information or rephrase your question so that I can assist you better?", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 638, "latency_s": 5.48, "pred": "To determine the difference in age between the highest and lowest age groups for suicidal deaths, we need to identify these two groups from the given data.\n\nFrom the chart:\n- The highest age group for suicidal deaths is 50 years old.\n- The lowest age group for suicidal deaths is 15 years old.\n\nNow, we calculate the difference:\n\n\\[ \\text{Difference} = \\text{Highest age} - \\text{Lowest age} \\]\n\\[ \\text{Difference} = 50 - 15 \\]\n\\[ \\text{Difference} = 35 \\]\n\nSo, the difference in age between", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 639, "latency_s": 1.13, "pred": "The sum of 2010 and 2055 is 4065.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 640, "latency_s": 0.35, "pred": "Western Europe", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 641, "latency_s": 1.19, "pred": "The price reached its peak in April, when it was $1,290 per U.S. dollar.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 642, "latency_s": 5.41, "pred": "To determine which country has the lowest access to electricity over the years, we need to analyze the data points on the graph. The x-axis represents the year, and the y-axis represents the share of the population with access to electricity.\n\nHere is a step-by-step analysis:\n\n1. **Identify the countries**: The countries mentioned in the graph are Jamaica, Haiti, and the Dominican Republic.\n2. **Plot the data points**: Each country will have a data point corresponding to each year from 1990 to 2015.\n3. **Compare the data points**: Look at the y-values for each country across", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 643, "latency_s": 5.43, "pred": "To find the difference in value between Jamaica and Zimbabwe, we need to subtract the value for Jamaica from the value for Zimbabwe.\n\nFrom the bar graph:\n\n- The value for Jamaica is 4.9.\n- The value for Zimbabwe is 38.7.\n\nThe difference is calculated as follows:\n\n\\[ \\text{Difference} = \\text{Value for Zimbabwe} - \\text{Value for Jamaica} \\]\n\\[ \\text{Difference} = 38.7 - 4.9 \\]\n\\[ \\text{Difference} = 33.8 \\]\n\nSo, the difference in value between Jamaica and Zimbabwe is", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 644, "latency_s": 5.43, "pred": "To determine which payment method shows the smallest difference between how consumers can pay and how providers can receive payments, we need to compare the values for each method.\n\nHere are the values provided:\n\n- Cash: 41% (How consumers can pay) - 38% (How providers can receive payments)\n- Account: 15% (How consumers can pay) - 20% (How providers can receive payments)\n- Mobile: 46% (How consumers can pay) - 20% (How providers can receive payments)\n- PayPal: 31% (How consumers can pay) - 3", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 645, "latency_s": 1.09, "pred": "The value for Czechia in the Agriculture Index (AI) is 0.69.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 646, "latency_s": 0.98, "pred": "The market share of KLA in 2016 was 8.2%.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 647, "latency_s": 2.15, "pred": "The red bar in the graph represents Russia. The graph shows the share of the population with intellectual disability from 1990 to 2004, and the red bar indicates the data for Russia during this period.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 648, "latency_s": 1.36, "pred": "The country with the longest bar in the graph is Asia, which has a production of 16 million tons of sugar beet.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 649, "latency_s": 1.9, "pred": "The year with the lowest percentage of the population aged 15 and below in Guinea is 1994, with approximately 0.9% of the population falling into this age group.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 650, "latency_s": 5.89, "pred": "The next step after drawing the ascender and descender is to set up your writing space. This involves creating a base line and setting the correct angle for your pen. Here’s how you can do it:\n\n1. **Create a Base Line**: Place your ruler parallel to the bottom edge of your paper. Mark the top edge of the ruler as your base line.\n\n2. **Draw the Ascender and Descender**: From the base line, draw an ascender (the part of the letter that goes above the base line) and a descender (the part of the letter that goes below the base line). Make sure both are", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 651, "latency_s": 1.58, "pred": "According to the infographic, email marketing resulted in a 4000% return on investment.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 652, "latency_s": 2.8, "pred": "The youngest gold medalist in the Olympic Games is Larisa Latynina, who won a gold medal at the 1952 Summer Olympics in Helsinki, Finland. She was 17 years old at the time of her victory.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 653, "latency_s": 2.57, "pred": "The second wicketkeeper-batsman to score 15 test centuries in ODIs is Gary Kirsten. He achieved this milestone in 2009, becoming the first player to do so in Test cricket.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 654, "latency_s": 3.61, "pred": "The image does not provide specific information about the total number of fans who attended the Ladbrokes Challenge Cup final. It only mentions that 8,056 fans were present in the UK and that 14,289 fans watched the match on TV. The exact number of fans who attended the game itself is not listed.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 655, "latency_s": 2.48, "pred": "The second last reason in the list of top 5 reasons why executives use social media, according to the infographic, is \"They fear it will be used strategically and put energy into energy away altogether.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 656, "latency_s": 1.43, "pred": "The average salary for individuals with preferences for water quality improvement is £44.2k.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 657, "latency_s": 1.33, "pred": "According to the Special Olympics Report, there were 53,600 training and competition events held in 2011.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 658, "latency_s": 5.74, "pred": "Lithography was invented in the 19th century, specifically in the mid-1800s. The earliest known use of lithography dates back to 1796 when the French inventor Joseph Nicéphore Niépce created the first lithographic print using a stone. However, it wasn't until the late 1820s and early 1830s that the process became widely used. The invention of lithography by Alois Senefelder in 1796 is often cited as the starting point of this technology.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 659, "latency_s": 1.79, "pred": "The Federal monetary system was established in 1781, as indicated by the timeline in the infographic.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 660, "latency_s": 3.85, "pred": "The image does not provide information about the electricity generation for any specific year, let alone the third-highest year. It only shows a graph with data points for 2008 and 2035, which is not enough to determine the third-highest year's electricity generation. To answer this question accurately, we would need more detailed data on electricity generation over time.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 661, "latency_s": 3.44, "pred": "The infographic does not provide information about the number of people who are social based on average friend requests per member. It focuses on statistics related to internet usage, social media, and advice-giving habits among Americans. To answer your question accurately, you would need additional data or sources that specifically measure social activity and friend requests per user.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 662, "latency_s": 3.38, "pred": "The infographic does not provide specific information about the percentage of Americans who plan to party Easter. It focuses on other statistics related to Easter, such as the number of jelly beans consumed and the types of candy preferred. To get accurate data on partying Easter, you would need to refer to a different source or survey that specifically asks about this topic.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 663, "latency_s": 1.28, "pred": "1,000,000", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 664, "latency_s": 1.64, "pred": "The second-best method to learn Graphic Design, according to the infographic, is \"Stock Photography.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 665, "latency_s": 1.9, "pred": "According to the map, South Asia has more confirmed cases than Africa. Specifically, South Asia has 2,835 confirmed cases, while Africa has 1,046 confirmed cases.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 666, "latency_s": 1.84, "pred": "According to the data provided, Italy has more confirmed cases than Iran. Italy has 10,537 confirmed cases, while Iran has 9,246 confirmed cases.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 667, "latency_s": 2.82, "pred": "The total cost for Emergency and First home, taken together, is $12,897. This can be calculated by adding the individual costs of Emergency ($5,493) and First home ($7,404).", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 668, "latency_s": 1.74, "pred": "The city of Chelsea, Massachusetts, was incorporated as a city on March 10, 1877.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 669, "latency_s": 5.57, "pred": "Based on the information provided in the image, it appears that Sachin Tendulkar reached the Guinness World Record for scoring 10,000 runs in Test cricket in March 2006. The image mentions \"Sachin's 1st World Cup 2007\" and \"Tendulkar's 50th Test,\" which likely refers to his 50th Test match as captain of the Indian team. However, the specific date of reaching 10,000 runs is not explicitly stated in the image.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 670, "latency_s": 1.62, "pred": "India beat Sri Lanka in the quarterfinals of the 2011 ICC Cricket World Cup.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 671, "latency_s": 1.59, "pred": "The infographic shows that each solar panel has a size of 60\" x 39\".", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 672, "latency_s": 4.37, "pred": "Based on the information provided in the infographic, the ad medium that saw an increase from the first quarter of 2011 to the second quarter of 2011, other than digital/digital, is:\n\n**Online Advertising**\n\nThe infographic shows that online advertising increased by 4% from Q1 2011 to Q2 2011, while digital/digital saw a decrease of 5%.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 673, "latency_s": 1.48, "pred": "The most popular day for men making online purchases, according to the infographic, is Monday.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 674, "latency_s": 1.48, "pred": "The number of delivery workers employed by DHL is 3,500.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 675, "latency_s": 1.91, "pred": "The country with the highest number of COVID-19 cases as of March 30, 2020, is England.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 676, "latency_s": 3.52, "pred": "The image does not provide information about a specific design for treating COVID-19 patients. It appears to be an informational graphic about the U.S. Army Corps of Engineers' involvement in COVID-19 response efforts, including data on projects completed and contracts awarded. The graphic does not mention any particular design or layout for treating patients.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 677, "latency_s": 1.2, "pred": "The type of waste that is listed fourth among the types of waste that can be recycled in the image is \"glass.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 678, "latency_s": 3.54, "pred": "The symbol \"Swans\" in Doodles represents creativity and imagination. It is often used to represent the idea of being able to think outside the box and come up with innovative solutions. Swans are also known for their grace and elegance, which can be associated with the idea of being able to express oneself in a beautiful and refined way.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 679, "latency_s": 1.32, "pred": "The fifth Kaggle problem listed in the infographic is \"Taxi\".", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 680, "latency_s": 5.98, "pred": "The image provides data on the effectiveness of eye protection in reducing the risk of infection from COVID-19, but it does not directly answer the question about the percentage chance of infection for those not wearing masks. However, based on the information provided:\n\n- The true effect of eye protection (eye masks) is close to 12.8%.\n- The true effect of eye protection combined with face masks is close to 5.5%.\n\nThese figures suggest that eye protection can reduce the risk of infection, but the exact percentage chance of infection without any protective measures is not specified in the image. For more precise information, you would", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 681, "latency_s": 2.17, "pred": "It seems there was an error in the instruction. The correct answer should be \"Yes, M.S. Dhoni was encouraged by his coach to try his hand at cricket.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 682, "latency_s": 3.08, "pred": "The surrender of General John Burgoyne to the Continental Army took place on October 17, 1777, at Saratoga, New York. This event is considered one of the most significant in American history because it marked the turning point of the Revolutionary War and led to the eventual victory of the Continental Army over the British forces.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 683, "latency_s": 3.15, "pred": "The image does not provide information about the type of communication practiced in Canada. It appears to be an infographic about business etiquette and dress codes in various countries, but it does not mention Canada specifically. Therefore, I cannot determine from this image whether business etiquette or dress codes are practiced in Canada.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 684, "latency_s": 2.04, "pred": "The image does not provide information about the number of items purchased from Amazon. It only shows statistics related to various services and features, such as video calls, app messages, and photo updates.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 685, "latency_s": 3.19, "pred": "The infographic does not provide specific information about when feathered trees were used. It focuses on the history of artificial Christmas trees, but does not mention feathered trees. If you need more detailed information about feathered trees, you may want to look for additional sources or consult a Christmas tree historian.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 686, "latency_s": 4.97, "pred": "If an asymptomatic person can infect 1.25 people within 5 days, then reducing interactions by 50% would mean that they could infect half as many people.\n\nSo, if they can infect 1.25 people at 100%, they would infect:\n\n\\[ \\frac{1.25}{2} = 0.625 \\]\n\npeople at 50%.\n\nTherefore, if they reduce their interactions by 50%, they would infect 0.625 people.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 687, "latency_s": 1.11, "pred": "The country with the highest circulation in 2009 is Brazil, with a circulation of +5.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 688, "latency_s": 1.6, "pred": "The third way listed to get recruited into a company, according to the infographic, is \"Referrals.\"", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 689, "latency_s": 2.75, "pred": "The character who appears in both \"Knock Knock\" and \"IT\" is Pennywise the Dancing Clown. He is a central figure in Stephen King's \"It\" series, known for his terrifying appearance and ability to control children's minds.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 690, "latency_s": 1.63, "pred": "According to the infographic, there are 24,900 fans of rugby league in the UK.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 691, "latency_s": 4.11, "pred": "According to the infographic, 28% of businesses reported that they approved measures to implement physical distancing in their workplace due to the COVID-19 pandemic. This includes:\n\n- 7% said they were approved to lay off staff\n- 21% said they were approved to reduce staff hours\n\nSo, the total percentage of businesses that either laid off staff or reduced staff hours is 28%.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 692, "latency_s": 1.31, "pred": "The infographic states that 26.2% of rape victims reported being raped by an intimate partner.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 693, "latency_s": 5.0, "pred": "Based on the information provided in the infographic, the most influential first and second women are:\n\n1. **First**: The woman with the highest percentage of \"obstructed\" factor.\n2. **Second**: The woman with the second-highest percentage of \"obstructed\" factor.\n\nThe exact percentages for each woman are not provided in the given text, so I cannot determine their specific rankings. However, if you have access to the full infographic or additional data, you can compare the percentages to identify the top two influencers.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 694, "latency_s": 3.62, "pred": "The image does not provide information about the percentage of Indonesia's economy that falls under a specific sector. It only shows data on unemployment rates and economic growth from 2009 to 2012, but does not break down the sectors of the economy. To determine the percentage of Indonesia's economy in a specific sector, you would need additional data or sources that provide such breakdowns.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 695, "latency_s": 1.29, "pred": "The majority of the drug store food shoppers reside in the urban area.", "score": 1, "question_type": "Doc-oriented VQA"}
+{"idx": 696, "latency_s": 2.35, "pred": "The symbol \"Fruit\" in Doodles represents life, growth, and abundance. It can also symbolize creativity, inspiration, and the ability to produce something valuable or useful.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 697, "latency_s": 2.41, "pred": "The image does not provide information about when the website or service it represents was founded. It appears to be an infographic about social media and technology trends, but does not mention any specific company or its founding date.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 698, "latency_s": 2.57, "pred": "The image does not provide any information about the percentage change in circulation in Japan. The data shown is for various countries, but Japan is not included in the list of countries with their respective changes. Therefore, it is not possible to determine the percentage change in circulation in Japan from this image alone.", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 699, "latency_s": 4.83, "pred": "The image does not provide specific information about the top 10% income earned by medical assistants in the U.S. It appears to be an infographic about various healthcare professions and their earnings, but it does not include data on the top 10% income for medical assistants. For accurate and up-to-date information, you would need to refer to official labor statistics or reports from organizations like the Bureau of Labor Statistics (BLS) or the National Association of Medical Assistants (NAMA).", "score": 0, "question_type": "Doc-oriented VQA"}
+{"idx": 700, "latency_s": 1.09, "pred": "PERMAS JAYA JUSCO", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 701, "latency_s": 1.21, "pred": "TOILET PAPER SDN BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 702, "latency_s": 1.06, "pred": "04 APR 2018", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 703, "latency_s": 1.8, "pred": "102, JALAN TAMAN MAJU 50480 KUALA LUMPUR", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 704, "latency_s": 1.11, "pred": "06 JUN 2018", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 705, "latency_s": 1.19, "pred": "NO.7019 HARDWARE", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 706, "latency_s": 1.0, "pred": "203.00", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 707, "latency_s": 1.12, "pred": "2A, JALAN KUALA LUMPUR", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 708, "latency_s": 1.07, "pred": "UNIHAKKA SDN BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 709, "latency_s": 0.91, "pred": "10/02/2017", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 710, "latency_s": 1.04, "pred": "14/10", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 711, "latency_s": 1.17, "pred": "24.06.2013", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 712, "latency_s": 0.48, "pred": "KUALA LUMPUR", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 713, "latency_s": 0.88, "pred": "DELICIOUS FLOOR (KL) BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 714, "latency_s": 1.07, "pred": "RM 262.00", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 715, "latency_s": 1.19, "pred": "BAR WANG RICE@PERMAS JAYA", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 716, "latency_s": 2.11, "pred": "BEG SENG THO HARDWARE, NO.70 No.70 SINGKAMPING BATU KUALA LUMPUR", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 717, "latency_s": 0.97, "pred": "119.87", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 718, "latency_s": 0.94, "pred": "10.00", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 719, "latency_s": 0.85, "pred": "18.00", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 720, "latency_s": 0.9, "pred": "13, 475 SUBANG JAYA,", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 721, "latency_s": 1.19, "pred": "43.40 litre Pump # 11", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 722, "latency_s": 2.1, "pred": "IKEANO TEBRAU BHD 33, JALAN HARMONIUM 81100 JOHOR BAHRU", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 723, "latency_s": 1.13, "pred": "JAMBAN GROCERY SDN BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 724, "latency_s": 1.19, "pred": "BHPETROL PERMAS JAYA 2", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 725, "latency_s": 1.07, "pred": "UNIHAKKA SDN BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 726, "latency_s": 0.88, "pred": "PETRON BKT LANJAN SB", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 727, "latency_s": 0.81, "pred": "12HRS", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 728, "latency_s": 0.83, "pred": "BDN SDN BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 729, "latency_s": 0.99, "pred": "01/18", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 730, "latency_s": 0.95, "pred": "155.66", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 731, "latency_s": 0.92, "pred": "IBUFLEX TABLET", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 732, "latency_s": 0.76, "pred": "41.90", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 733, "latency_s": 1.04, "pred": "23/1, 09/202", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 734, "latency_s": 1.21, "pred": "29/12/2017", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 735, "latency_s": 0.99, "pred": "GSTINVOICE", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 736, "latency_s": 0.68, "pred": "26.58", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 737, "latency_s": 1.0, "pred": "4.30", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 738, "latency_s": 1.01, "pred": "UNIHORSE INTERNATIONAL BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 739, "latency_s": 1.62, "pred": "GLOMAC, A JAI6/5A, PUSAT GLOMAC, JAYA,", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 740, "latency_s": 1.04, "pred": "27/06/18", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 741, "latency_s": 1.28, "pred": "14/02/2020", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 742, "latency_s": 0.64, "pred": "01/09/2017", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 743, "latency_s": 0.94, "pred": "28.90", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 744, "latency_s": 1.33, "pred": "JALAN AIR PANAS, KUALA LUMPUR", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 745, "latency_s": 1.0, "pred": "1714.20", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 746, "latency_s": 1.52, "pred": "69 JALAN NOVA, 82000 KUALA LUMPUR", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 747, "latency_s": 0.92, "pred": "21.00", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 748, "latency_s": 1.64, "pred": "NO. 1909, JALAN AIR KUALA LUMPUR, SETPAK,", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 749, "latency_s": 1.01, "pred": "10.60", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 750, "latency_s": 0.92, "pred": "4000 BUNJONG", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 751, "latency_s": 1.17, "pred": "SEGAYA GROUP SDN BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 752, "latency_s": 0.93, "pred": "70.56", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 753, "latency_s": 1.11, "pred": "19/02/2019", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 754, "latency_s": 1.14, "pred": "UNIKAKKA INTERNATIONAL SDN BHD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 755, "latency_s": 1.11, "pred": "17/02/2019", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 756, "latency_s": 1.42, "pred": "5560 CHERAS, KUALA LUMPUR", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 757, "latency_s": 1.19, "pred": "17100 KUALA LUMPUR", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 758, "latency_s": 0.89, "pred": "27.5", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 759, "latency_s": 0.45, "pred": "0.94", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 760, "latency_s": 1.05, "pred": "YONG TAT HARDWARE TRADING", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 761, "latency_s": 1.26, "pred": "PASARAN BUDAYA PASIR RAYA", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 762, "latency_s": 1.21, "pred": "SYED AHMAD SEKSI U3 ALAM", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 763, "latency_s": 0.91, "pred": "62.00", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 764, "latency_s": 0.71, "pred": "31.89", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 765, "latency_s": 1.02, "pred": "10.41", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 766, "latency_s": 1.0, "pred": "281, JALAN", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 767, "latency_s": 0.67, "pred": "R.G. Ryan", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 768, "latency_s": 0.62, "pred": "100", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 769, "latency_s": 0.71, "pred": "1_of_88", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 770, "latency_s": 0.59, "pred": "KAT", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 771, "latency_s": 0.71, "pred": "1_of_88", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 772, "latency_s": 0.67, "pred": "RJRTST", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 773, "latency_s": 0.71, "pred": "1_of_88", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 774, "latency_s": 1.39, "pred": "Wartnick, Chaber, Chabow, Robinson v. Raybeston Company, et al.", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 775, "latency_s": 0.72, "pred": "July 1998", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 776, "latency_s": 0.69, "pred": "LORILLARD'S", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 777, "latency_s": 0.9, "pred": "THRU 3/31/97", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 778, "latency_s": 0.96, "pred": "THRU 12/31/96", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 779, "latency_s": 0.79, "pred": "684-515", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 780, "latency_s": 0.54, "pred": "Associate", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 781, "latency_s": 0.72, "pred": "1996", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 782, "latency_s": 0.7, "pred": "21205", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 783, "latency_s": 0.62, "pred": "Environmental Protection Agency", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 784, "latency_s": 0.78, "pred": "2/10/90", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 785, "latency_s": 0.66, "pred": "MK-90", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 786, "latency_s": 0.58, "pred": "27", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 787, "latency_s": 0.64, "pred": "Triumph", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 788, "latency_s": 0.64, "pred": "Triumph", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 789, "latency_s": 0.64, "pred": "25", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 790, "latency_s": 0.6, "pred": "Walgreens Drug", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 791, "latency_s": 0.6, "pred": "144", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 792, "latency_s": 0.73, "pred": "1/7/97", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 793, "latency_s": 0.73, "pred": "1/7/97", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 794, "latency_s": 1.27, "pred": "Wartnick, Chaber, Harowicz, Sellers v. Raybestos & Mannan", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 795, "latency_s": 1.19, "pred": "Lorillard Superion v. Raybestos Manhattan No. 9963", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 796, "latency_s": 0.65, "pred": "LORICCN", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 797, "latency_s": 0.9, "pred": "LORICCN WASHING MORTORS", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 798, "latency_s": 0.66, "pred": "Fassillard Tobacco", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 799, "latency_s": 0.73, "pred": "FAX TRANSMISSION", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 800, "latency_s": 0.85, "pred": "DM to RSM 1st of Month", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 801, "latency_s": 0.68, "pred": "APPAREL", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 802, "latency_s": 0.72, "pred": "8600", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 803, "latency_s": 0.69, "pred": "L. STEVENS", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 804, "latency_s": 0.77, "pred": "10/4/99", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 805, "latency_s": 0.69, "pred": "07099", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 806, "latency_s": 0.58, "pred": "N/A", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 807, "latency_s": 0.73, "pred": "07281A", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 808, "latency_s": 0.73, "pred": "07281A", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 809, "latency_s": 0.61, "pred": "Clear brown liquid", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 810, "latency_s": 0.58, "pred": "New York", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 811, "latency_s": 0.67, "pred": "1015", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 812, "latency_s": 0.57, "pred": "Hopkins", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 813, "latency_s": 0.91, "pred": "LOT 1: T07281A", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 814, "latency_s": 0.52, "pred": "X", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 815, "latency_s": 0.68, "pred": "R. J. Ryan", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 816, "latency_s": 0.52, "pred": "1", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 817, "latency_s": 0.61, "pred": "10%", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 818, "latency_s": 0.77, "pred": "1/28/96", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 819, "latency_s": 0.68, "pred": "R. J. Ryan", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 820, "latency_s": 0.56, "pred": "MSA", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 821, "latency_s": 0.66, "pred": "ALUMINUM", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 822, "latency_s": 0.65, "pred": "LORILLARD", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 823, "latency_s": 0.53, "pred": "X", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 824, "latency_s": 0.56, "pred": "Ray David", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 825, "latency_s": 0.68, "pred": "NORFOLK", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 826, "latency_s": 0.52, "pred": "Jack", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 827, "latency_s": 0.89, "pred": "1/95 THROUGH 3/96", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 828, "latency_s": 0.68, "pred": "HALL RODEO", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 829, "latency_s": 0.56, "pred": "Ray David", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 830, "latency_s": 0.53, "pred": "GOOD", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 831, "latency_s": 0.52, "pred": "X", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 832, "latency_s": 0.67, "pred": "1015", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 833, "latency_s": 0.27, "pred": "25", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 834, "latency_s": 0.28, "pred": "120", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 835, "latency_s": 0.34, "pred": "0.6g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 836, "latency_s": 0.33, "pred": "5.0g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 837, "latency_s": 0.33, "pred": "1.0g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 838, "latency_s": 0.34, "pred": "1.3g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 839, "latency_s": 0.34, "pred": "2.9g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 840, "latency_s": 0.3, "pred": "271", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 841, "latency_s": 0.37, "pred": "21.7g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 842, "latency_s": 0.38, "pred": "51.0g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 843, "latency_s": 0.33, "pred": "190g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 844, "latency_s": 0.34, "pred": "4.0g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 845, "latency_s": 0.34, "pred": "250mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 846, "latency_s": 0.29, "pred": "230", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 847, "latency_s": 0.33, "pred": "174 g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 848, "latency_s": 0.37, "pred": "6.0g;", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 849, "latency_s": 0.29, "pred": "20g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 850, "latency_s": 0.31, "pred": "12g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 851, "latency_s": 0.29, "pred": "25mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 852, "latency_s": 0.28, "pred": "230", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 853, "latency_s": 0.37, "pred": "200kcal", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 854, "latency_s": 0.37, "pred": "15.9g", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 855, "latency_s": 0.45, "pred": "213 kcal21 g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 856, "latency_s": 0.86, "pred": "2.5g", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 857, "latency_s": 0.34, "pred": "<20g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 858, "latency_s": 0.3, "pred": "230", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 859, "latency_s": 0.32, "pred": "510mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 860, "latency_s": 0.37, "pred": "58.1g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 861, "latency_s": 0.29, "pred": "12g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 862, "latency_s": 0.28, "pred": "25mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 863, "latency_s": 0.24, "pred": "0%", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 864, "latency_s": 0.31, "pred": "3.5g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 865, "latency_s": 0.33, "pred": "2.3g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 866, "latency_s": 0.33, "pred": "1.5g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 867, "latency_s": 0.39, "pred": "<0.5g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 868, "latency_s": 0.34, "pred": "318mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 869, "latency_s": 0.25, "pred": "1 cup", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 870, "latency_s": 0.33, "pred": "9.9 g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 871, "latency_s": 0.25, "pred": "0g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 872, "latency_s": 0.29, "pred": "15g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 873, "latency_s": 0.24, "pred": "2g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 874, "latency_s": 0.34, "pred": "250mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 875, "latency_s": 0.32, "pred": "1.0g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 876, "latency_s": 0.38, "pred": "244kcal", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 877, "latency_s": 0.28, "pred": "12g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 878, "latency_s": 0.4, "pred": "0mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 879, "latency_s": 0.24, "pred": "9g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 880, "latency_s": 0.32, "pred": "109 g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 881, "latency_s": 0.32, "pred": "0.7g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 882, "latency_s": 0.33, "pred": "158g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 883, "latency_s": 0.25, "pred": "7g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 884, "latency_s": 0.32, "pred": "3.2g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 885, "latency_s": 0.29, "pred": "42g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 886, "latency_s": 0.28, "pred": "13 g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 887, "latency_s": 0.33, "pred": "4.5g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 888, "latency_s": 0.35, "pred": "5.0g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 889, "latency_s": 0.3, "pred": "52g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 890, "latency_s": 0.24, "pred": "5 g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 891, "latency_s": 0.29, "pred": "9.5", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 892, "latency_s": 0.33, "pred": "144g", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 893, "latency_s": 0.32, "pred": "355mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 894, "latency_s": 0.33, "pred": "250mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 895, "latency_s": 0.29, "pred": "80g", "score": 1, "question_type": "Key Information Extraction"}
+{"idx": 896, "latency_s": 0.37, "pred": "18.8g", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 897, "latency_s": 0.28, "pred": "963", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 898, "latency_s": 0.25, "pred": "0mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 899, "latency_s": 0.3, "pred": "31mg", "score": 0, "question_type": "Key Information Extraction"}
+{"idx": 900, "latency_s": 0.65, "pred": "$$y _ { 2 } = - 1$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 901, "latency_s": 1.28, "pred": "$$x _ { 1 } = \\frac { - 2 + \\sqrt { 2 } } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 902, "latency_s": 2.79, "pred": "$$V = \\frac { 7 . 8 \\times 1 0 ^ { 2 } \\times 1 0 ^ { 3 } } { 0 . 9 } = 0 . 9 \\times 1 0 ^ { 6 } m ^ { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 903, "latency_s": 0.7, "pred": "$$3 2 + 5 = 3 7$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 904, "latency_s": 2.12, "pred": "$$I _ { 2 } = \\frac { U _ { 2 } } { R _ { 2 } } = \\frac { 6 V } { 1 0 \\Omega } = 0 . A$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 905, "latency_s": 0.99, "pred": "$$x = \\frac { 3 } { 2 } - 3 + 4$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 906, "latency_s": 1.17, "pred": "$$\\frac { 8 } { x } = \\frac { 1 . 7 } { 4 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 907, "latency_s": 0.97, "pred": "$$x ^ { 4 } + 4 ( x + 1 ) = 5$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 908, "latency_s": 1.26, "pred": "$$1 0 \\div \\frac { 2 } { 5 } = 1 2 5 ( g )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 909, "latency_s": 1.21, "pred": "$$\\angle A O = \\angle B O _ { 1 } + \\angle A O _ { 1 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 910, "latency_s": 0.73, "pred": "$$x = \\frac { 1 } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 911, "latency_s": 1.27, "pred": "$$2 S _ { 3 } = 5 S _ { 1 } + 2 S _ { 2 }$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 912, "latency_s": 1.25, "pred": "$$x = \\frac { 3 } { 6 } \\div \\frac { 1 } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 913, "latency_s": 0.84, "pred": "$$( 3 x + y ) ( 3 x - y )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 914, "latency_s": 2.86, "pred": "$$( x \\neq 1 ) \\frac { x ^ { 2 } - 1 } { x - 1 } = \\frac { ( x + 1 ) ( x - 1 ) } { x - 1 } + \\frac { x + 1 } { x - 1 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 915, "latency_s": 1.54, "pred": "$$\\lambda ^ { 2 } [ \\frac { n } { n ^ { 2 } + n + 1 } ] ^ { m x }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 916, "latency_s": 0.76, "pred": "$$x > - \\frac { 1 } { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 917, "latency_s": 1.44, "pred": "$$\\sqrt { 1 + \\frac { 4 } { 2 5 } } = \\frac { 7 } { 5 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 918, "latency_s": 1.17, "pred": "$$9 . 3 \\times 5 . 6 = 5 1 ( m ^ { 2 } )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 919, "latency_s": 0.96, "pred": "$$\\frac { 1 } { 2 } m + 3 = 1$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 920, "latency_s": 0.58, "pred": "$$b = \\sqrt { 3 }$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 921, "latency_s": 1.02, "pred": "$$\\dot { \\gamma } ( t ) = 3 + \\dot { \\gamma }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 922, "latency_s": 0.86, "pred": "$$( E = \\frac { 1 } { 2 } C F$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 923, "latency_s": 0.9, "pred": "$$9 0 \\div 4 = 2 2 \\cdot ( m )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 924, "latency_s": 0.41, "pred": "$$a b = c$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 925, "latency_s": 0.94, "pred": "$$3 / 2 + \\frac { 1 } { 2 } p m$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 926, "latency_s": 1.74, "pred": "$$\\frac { 1 } { 5 } \\times \\frac { 2 4 } { 2 5 } = 0 . 1 9 2$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 927, "latency_s": 0.91, "pred": "$$y = \\frac { 1 } { 3 } x + 2$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 928, "latency_s": 0.7, "pred": "$$D F = 4 \\sqrt { 5 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 929, "latency_s": 2.35, "pred": "$$1 5 0 0 \\times \\frac { 1 } { 5 } = \\frac { 1 0 0 \\times 1 } { 5 } = \\frac { 3 0 0 } { 5 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 930, "latency_s": 0.82, "pred": "$$a = \\frac { 1 } { 9 8 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 931, "latency_s": 0.88, "pred": "$$A = 0 ( \\overrightarrow { O B } = 0 )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 932, "latency_s": 0.64, "pred": "$$3 5 \\div 7 = 5$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 933, "latency_s": 0.99, "pred": "$$5 0 0 \\sqrt { 3 } + 5 0 0$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 934, "latency_s": 0.66, "pred": "$$2 0 \\div 5 = 4$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 935, "latency_s": 0.8, "pred": "$$\\alpha = - \\frac { 1 } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 936, "latency_s": 1.47, "pred": "$$c ^ { 2 } m g = \\frac { 1 } { 2 } m v _ { 0 } ^ { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 937, "latency_s": 1.61, "pred": "$$\\angle E B F = \\frac { 1 } { 2 } 7 0 ^ { \\circ } = 3 5 ^ { \\circ }$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 938, "latency_s": 0.91, "pred": "$$\\Delta \\beta = \\frac { 1 } { 2 } m v$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 939, "latency_s": 0.76, "pred": "$$\\bigcup A E \\subseteq \\Delta ( S A )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 940, "latency_s": 0.84, "pred": "$$\\sqrt [ 2 ] { ( \\pi + 2 ) }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 941, "latency_s": 1.2, "pred": "$$4 x ^ { 2 } + ( 4 n - 4 ) x + n ^ { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 942, "latency_s": 0.89, "pred": "$$[ \\sqrt [ 3 ] { 8 } , \\pi ]$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 943, "latency_s": 1.13, "pred": "$$\\frac { E G } { B D } = \\frac { A F } { A D }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 944, "latency_s": 2.18, "pred": "$$- 2 ^ { 3 } \\div ( - \\frac { 1 } { 2 } ) ^ { 2 } \\times - ( \\frac { 2 } { 3 } ) ^ { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 945, "latency_s": 0.77, "pred": "$$x = - \\frac { 7 } { 7 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 946, "latency_s": 0.95, "pred": "$$x _ { 1 } = - 5 , x _ { 2 } =$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 947, "latency_s": 1.18, "pred": "$$\\frac { 3 } { - x } + \\frac { 1 } { x } = 3$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 948, "latency_s": 1.28, "pred": "$$C D S C = \\frac { c ^ { 2 } - c ^ { 2 } } { a }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 949, "latency_s": 0.52, "pred": "$$1 4 . a / c$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 950, "latency_s": 0.9, "pred": "$$\\forall x \\in U , R \\notin \\mathcal { B }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 951, "latency_s": 0.76, "pred": "$$3 \\sqrt { 6 4 } = - 4$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 952, "latency_s": 0.82, "pred": "$$1 > p > \\frac { 1 } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 953, "latency_s": 0.92, "pred": "$$y = - \\frac { 1 9 } { 2 } x +$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 954, "latency_s": 1.55, "pred": "$$\\sqrt { 7 } - \\sqrt { 2 } = ( \\sqrt { 5 } - \\sqrt { 4 } ) = 1$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 955, "latency_s": 3.58, "pred": "$$P = \\frac { m } { V } = \\frac { 2 . 5 \\times 1 0 ^ { - 3 } m ^ { 3 } } { 8 0 0 k g / m ^ { 3 } } = 3 . 1 2 5 \\times 1 0 ^ { - 4 } m ^ { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 956, "latency_s": 1.91, "pred": "$$( \\sin \\alpha - \\cos \\alpha ) ^ { 2 } = 1 + \\frac { 1 } { 9 } = \\frac { 10 } { 9 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 957, "latency_s": 0.86, "pred": "$$\\angle B C D = 9 0 ^ { \\circ }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 958, "latency_s": 1.66, "pred": "$$\\angle B D = 9 0 ^ { \\circ } - 6 0 ^ { \\circ } = 3 0 ^ { \\circ }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 959, "latency_s": 2.36, "pred": "$$\\angle B E ^ { \\prime } = \\frac { 1 } { 2 } ( 9 0 ^ { \\circ } - 3 0 ^ { \\circ } ) = 3 0 ^ { \\circ }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 960, "latency_s": 1.61, "pred": "$$= P ( 1 - \\frac { 2 } { 3 } ) 1 P 1 = \\frac { 1 } { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 961, "latency_s": 0.89, "pred": "$$O B = 3 \\sqrt { 1 } B = 4$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 962, "latency_s": 1.04, "pred": "$$\\chi _ { 3 } = - 2 + \\sqrt { 1 0 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 963, "latency_s": 1.26, "pred": "$$y _ { 2 } = - \\frac { 1 - \\sqrt { 5 } } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 964, "latency_s": 1.32, "pred": "$$x ^ { - \\frac { 1 } { 2 } } = \\frac { 8 } { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 965, "latency_s": 1.09, "pred": "$$\\frac { A D } { D G } = \\frac { B D } { A D }$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 966, "latency_s": 0.4, "pred": "$$0 = k x$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 967, "latency_s": 1.59, "pred": "$$A C B _ { 1 } : A C = \\sqrt { A ^ { 2 } - B ^ { 2 } } = 9 ( m$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 968, "latency_s": 0.97, "pred": "$$= ( x ^ { 2 } ) + 2 ( x + 3 )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 969, "latency_s": 1.69, "pred": "$$\\angle G O \\dot { B } + \\angle E G + \\angle A \\dot { E } = 1 8 0 ^ { \\circ }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 970, "latency_s": 0.62, "pred": "$$x _ { 1 } = 0$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 971, "latency_s": 1.33, "pred": "$$x ^ { 4 } + 1 4 \\overline { { { a } } } - 2 5 x$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 972, "latency_s": 0.75, "pred": "$$j = \\frac { 3 } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 973, "latency_s": 1.06, "pred": "$$0 . 3 x + 0 . 2 x = - 0 . 4 x$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 974, "latency_s": 1.85, "pred": "$$( \\frac { 2 } { 3 } ) ^ { 2 } \\cdot \\frac { 1 } { 3 } = \\frac { 4 } { 9 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 975, "latency_s": 2.0, "pred": "$$- 5 n ( x + \\frac { 2 } { 3 } ) + \\sqrt { 3 } = \\frac { 1 } { 2 } + \\sqrt { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 976, "latency_s": 1.1, "pred": "$$\\frac { q } { \\beta } = \\frac { 2 l } { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 977, "latency_s": 1.37, "pred": "$$S _ { n } = \\frac { \\sqrt { 2 } \\cdot \\sqrt { 7 } } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 978, "latency_s": 0.82, "pred": "$$n \\geq \\frac { 2 } { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 979, "latency_s": 0.64, "pred": "$$m \\neq \\sqrt { 2 }$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 980, "latency_s": 1.62, "pred": "$$1 0 \\times 1 0 + 1 0 \\times 2 0 = 8 0 ( c m ^ { 3 } )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 981, "latency_s": 0.95, "pred": "$$4 \\times 1 7 . 2 = 6 8 . 8$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 982, "latency_s": 1.21, "pred": "$$\\frac { B M } { M N } = \\frac { A M } { M E } = 1$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 983, "latency_s": 0.73, "pred": "$$x > \\frac { 1 } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 984, "latency_s": 1.54, "pred": "$$\\frac { 3 } { 2 } \\times 4 2 + \\frac { 1 } { 7 } \\times 4 2$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 985, "latency_s": 0.71, "pred": "$$, - \\frac { 1 } { 2 }$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 986, "latency_s": 1.08, "pred": "$${ \\mathrm { ~ D ~ } } _ { 1 } \\perp A B$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 987, "latency_s": 2.42, "pred": "$$( 2 ) - ( \\frac { 2 } { 5 } ) ^ { 4 } \\times ( \\frac { 1 } { 4 } ) ^ { 6 } \\times ( - 1 ) ^ { 4 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 988, "latency_s": 1.42, "pred": "$$N _ { a } C O _ { 3 } ( 4 ) H _ { 2 } S O _ { 4 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 989, "latency_s": 1.48, "pred": "$$\\frac { 3 } { x } - y ^ { 2 } - \\frac { 1 } { 2 } = 0$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 990, "latency_s": 0.85, "pred": "$$- \\frac { 3 } { 4 } x = 1$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 991, "latency_s": 1.41, "pred": "$$\\% = \\frac { 8 } { 1 0 0 } \\times 1 0 \\% = 2 \\%$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 992, "latency_s": 1.55, "pred": "$$\\neq \\frac { 4 \\times 3 } { 1 \\times 3 } = \\frac { 2 } { 3 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 993, "latency_s": 0.89, "pred": "$$f ( - 1 ) \\cdot f ( 1 ) < 0$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 994, "latency_s": 1.12, "pred": "$$\\frac { 1 } { x + y } = \\frac { 1 } { 2 }$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 995, "latency_s": 1.27, "pred": "$$( 1 - x ^ { 2 } ) x ^ { 2 } + 2 x - 2 =$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 996, "latency_s": 0.92, "pred": "$$T _ { n } \\leq 1 ( n + 4 )$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 997, "latency_s": 0.71, "pred": "$$x > \\frac { 1 } { 2 }$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 998, "latency_s": 1.07, "pred": "$$\\angle B A C = \\frac { 1 } { 2 } \\angle B O C$$", "score": 1, "question_type": "Handwritten Mathematical Expression Recognition"}
+{"idx": 999, "latency_s": 1.14, "pred": "$$B C = C H = \\frac { 9 - 1 } { 2 } = 4$$", "score": 0, "question_type": "Handwritten Mathematical Expression Recognition"}
